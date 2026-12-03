@@ -1,0 +1,776 @@
+{
+  "n_prompts": 1696,
+  "n_zero": 848,
+  "n_few": 848,
+  "contains_factorial": true,
+  "optional_fresh_n_prompts": 96,
+  "demo_count": 3,
+  "demos": {
+    "en": [
+      {
+        "note": "Nine days of dexpanthenol use had elapsed when it was stopped. Use of calcium carbonate spanned two days.",
+        "drug": "calcium carbonate",
+        "answer": "2 days",
+        "role": "target_second",
+        "entities": [
+          "dexpanthenol",
+          "calcium carbonate"
+        ]
+      },
+      {
+        "note": "The recorded six-week treatment consists of ferrous gluconate; zinc sulfate was used over three days.",
+        "drug": "ferrous gluconate",
+        "answer": "6 weeks",
+        "role": "target_first",
+        "entities": [
+          "ferrous gluconate",
+          "zinc sulfate"
+        ]
+      },
+      {
+        "note": "Sodium alginate remains on the treatment list. The onset of nausea was five days before this visit.",
+        "drug": "sodium alginate",
+        "answer": "NONE",
+        "role": "absent_with_symptom_time",
+        "entities": [
+          "sodium alginate"
+        ]
+      }
+    ],
+    "bg": [
+      {
+        "note": "До спирането на декспантенол са минали девет дни от началото на употребата му. Използването на калциев карбонат е продължило два дни.",
+        "drug": "калциев карбонат",
+        "answer": "2 дни",
+        "role": "target_second",
+        "entities": [
+          "декспантенол",
+          "калциев карбонат"
+        ]
+      },
+      {
+        "note": "Шестседмичното лечение в документа е с железен глюконат; цинков сулфат е използван в течение на три дни.",
+        "drug": "железен глюконат",
+        "answer": "6 седмици",
+        "role": "target_first",
+        "entities": [
+          "железен глюконат",
+          "цинков сулфат"
+        ]
+      },
+      {
+        "note": "Натриев алгинат фигурира сред текущите лекарства. Гаденето е започнало пет дни преди този преглед.",
+        "drug": "натриев алгинат",
+        "answer": "NONE",
+        "role": "absent_with_symptom_time",
+        "entities": [
+          "натриев алгинат"
+        ]
+      }
+    ]
+  },
+  "counts": [
+    {
+      "cohort": "factorial",
+      "lang": "bg",
+      "condition": "A",
+      "family": "local",
+      "shot": 0,
+      "n_notes": 32,
+      "n_prompts": 64,
+      "target_slots": {
+        "0": 32,
+        "1": 32
+      },
+      "amounts": {
+        "4": 32,
+        "7": 32
+      }
+    },
+    {
+      "cohort": "factorial",
+      "lang": "bg",
+      "condition": "A",
+      "family": "local",
+      "shot": 3,
+      "n_notes": 32,
+      "n_prompts": 64,
+      "target_slots": {
+        "0": 32,
+        "1": 32
+      },
+      "amounts": {
+        "4": 32,
+        "7": 32
+      }
+    },
+    {
+      "cohort": "factorial",
+      "lang": "bg",
+      "condition": "C",
+      "family": "clause",
+      "shot": 0,
+      "n_notes": 16,
+      "n_prompts": 32,
+      "target_slots": {
+        "0": 16,
+        "1": 16
+      },
+      "amounts": {
+        "4": 16,
+        "7": 16
+      }
+    },
+    {
+      "cohort": "factorial",
+      "lang": "bg",
+      "condition": "C",
+      "family": "clause",
+      "shot": 3,
+      "n_notes": 16,
+      "n_prompts": 32,
+      "target_slots": {
+        "0": 16,
+        "1": 16
+      },
+      "amounts": {
+        "4": 16,
+        "7": 16
+      }
+    },
+    {
+      "cohort": "factorial",
+      "lang": "bg",
+      "condition": "C",
+      "family": "ordinal",
+      "shot": 0,
+      "n_notes": 16,
+      "n_prompts": 32,
+      "target_slots": {
+        "0": 16,
+        "1": 16
+      },
+      "amounts": {
+        "4": 16,
+        "7": 16
+      }
+    },
+    {
+      "cohort": "factorial",
+      "lang": "bg",
+      "condition": "C",
+      "family": "ordinal",
+      "shot": 3,
+      "n_notes": 16,
+      "n_prompts": 32,
+      "target_slots": {
+        "0": 16,
+        "1": 16
+      },
+      "amounts": {
+        "4": 16,
+        "7": 16
+      }
+    },
+    {
+      "cohort": "factorial",
+      "lang": "bg",
+      "condition": "P",
+      "family": "owner_nearest",
+      "shot": 0,
+      "n_notes": 32,
+      "n_prompts": 64,
+      "target_slots": {
+        "0": 32,
+        "1": 32
+      },
+      "amounts": {
+        "4": 32,
+        "7": 32
+      }
+    },
+    {
+      "cohort": "factorial",
+      "lang": "bg",
+      "condition": "P",
+      "family": "owner_nearest",
+      "shot": 3,
+      "n_notes": 32,
+      "n_prompts": 64,
+      "target_slots": {
+        "0": 32,
+        "1": 32
+      },
+      "amounts": {
+        "4": 32,
+        "7": 32
+      }
+    },
+    {
+      "cohort": "factorial",
+      "lang": "bg",
+      "condition": "Q",
+      "family": "third_nearest",
+      "shot": 0,
+      "n_notes": 32,
+      "n_prompts": 64,
+      "target_slots": {
+        "0": 32,
+        "1": 32
+      },
+      "amounts": {
+        "4": 32,
+        "7": 32
+      }
+    },
+    {
+      "cohort": "factorial",
+      "lang": "bg",
+      "condition": "Q",
+      "family": "third_nearest",
+      "shot": 3,
+      "n_notes": 32,
+      "n_prompts": 64,
+      "target_slots": {
+        "0": 32,
+        "1": 32
+      },
+      "amounts": {
+        "4": 32,
+        "7": 32
+      }
+    },
+    {
+      "cohort": "factorial",
+      "lang": "en",
+      "condition": "A",
+      "family": "local",
+      "shot": 0,
+      "n_notes": 32,
+      "n_prompts": 64,
+      "target_slots": {
+        "0": 32,
+        "1": 32
+      },
+      "amounts": {
+        "4": 32,
+        "7": 32
+      }
+    },
+    {
+      "cohort": "factorial",
+      "lang": "en",
+      "condition": "A",
+      "family": "local",
+      "shot": 3,
+      "n_notes": 32,
+      "n_prompts": 64,
+      "target_slots": {
+        "0": 32,
+        "1": 32
+      },
+      "amounts": {
+        "4": 32,
+        "7": 32
+      }
+    },
+    {
+      "cohort": "factorial",
+      "lang": "en",
+      "condition": "C",
+      "family": "clause",
+      "shot": 0,
+      "n_notes": 16,
+      "n_prompts": 32,
+      "target_slots": {
+        "0": 16,
+        "1": 16
+      },
+      "amounts": {
+        "4": 16,
+        "7": 16
+      }
+    },
+    {
+      "cohort": "factorial",
+      "lang": "en",
+      "condition": "C",
+      "family": "clause",
+      "shot": 3,
+      "n_notes": 16,
+      "n_prompts": 32,
+      "target_slots": {
+        "0": 16,
+        "1": 16
+      },
+      "amounts": {
+        "4": 16,
+        "7": 16
+      }
+    },
+    {
+      "cohort": "factorial",
+      "lang": "en",
+      "condition": "C",
+      "family": "ordinal",
+      "shot": 0,
+      "n_notes": 16,
+      "n_prompts": 32,
+      "target_slots": {
+        "0": 16,
+        "1": 16
+      },
+      "amounts": {
+        "4": 16,
+        "7": 16
+      }
+    },
+    {
+      "cohort": "factorial",
+      "lang": "en",
+      "condition": "C",
+      "family": "ordinal",
+      "shot": 3,
+      "n_notes": 16,
+      "n_prompts": 32,
+      "target_slots": {
+        "0": 16,
+        "1": 16
+      },
+      "amounts": {
+        "4": 16,
+        "7": 16
+      }
+    },
+    {
+      "cohort": "factorial",
+      "lang": "en",
+      "condition": "P",
+      "family": "owner_nearest",
+      "shot": 0,
+      "n_notes": 32,
+      "n_prompts": 64,
+      "target_slots": {
+        "0": 32,
+        "1": 32
+      },
+      "amounts": {
+        "4": 32,
+        "7": 32
+      }
+    },
+    {
+      "cohort": "factorial",
+      "lang": "en",
+      "condition": "P",
+      "family": "owner_nearest",
+      "shot": 3,
+      "n_notes": 32,
+      "n_prompts": 64,
+      "target_slots": {
+        "0": 32,
+        "1": 32
+      },
+      "amounts": {
+        "4": 32,
+        "7": 32
+      }
+    },
+    {
+      "cohort": "factorial",
+      "lang": "en",
+      "condition": "Q",
+      "family": "third_nearest",
+      "shot": 0,
+      "n_notes": 32,
+      "n_prompts": 64,
+      "target_slots": {
+        "0": 32,
+        "1": 32
+      },
+      "amounts": {
+        "4": 32,
+        "7": 32
+      }
+    },
+    {
+      "cohort": "factorial",
+      "lang": "en",
+      "condition": "Q",
+      "family": "third_nearest",
+      "shot": 3,
+      "n_notes": 32,
+      "n_prompts": 64,
+      "target_slots": {
+        "0": 32,
+        "1": 32
+      },
+      "amounts": {
+        "4": 32,
+        "7": 32
+      }
+    },
+    {
+      "cohort": "original",
+      "lang": "bg",
+      "condition": "A",
+      "family": "local",
+      "shot": 0,
+      "n_notes": 32,
+      "n_prompts": 64,
+      "target_slots": {
+        "0": 32,
+        "1": 32
+      },
+      "amounts": {
+        "4": 32,
+        "7": 32
+      }
+    },
+    {
+      "cohort": "original",
+      "lang": "bg",
+      "condition": "A",
+      "family": "local",
+      "shot": 3,
+      "n_notes": 32,
+      "n_prompts": 64,
+      "target_slots": {
+        "0": 32,
+        "1": 32
+      },
+      "amounts": {
+        "4": 32,
+        "7": 32
+      }
+    },
+    {
+      "cohort": "original",
+      "lang": "bg",
+      "condition": "C",
+      "family": "clause",
+      "shot": 0,
+      "n_notes": 16,
+      "n_prompts": 32,
+      "target_slots": {
+        "0": 16,
+        "1": 16
+      },
+      "amounts": {
+        "4": 16,
+        "7": 16
+      }
+    },
+    {
+      "cohort": "original",
+      "lang": "bg",
+      "condition": "C",
+      "family": "clause",
+      "shot": 3,
+      "n_notes": 16,
+      "n_prompts": 32,
+      "target_slots": {
+        "0": 16,
+        "1": 16
+      },
+      "amounts": {
+        "4": 16,
+        "7": 16
+      }
+    },
+    {
+      "cohort": "original",
+      "lang": "bg",
+      "condition": "C",
+      "family": "ordinal",
+      "shot": 0,
+      "n_notes": 16,
+      "n_prompts": 32,
+      "target_slots": {
+        "0": 16,
+        "1": 16
+      },
+      "amounts": {
+        "4": 16,
+        "7": 16
+      }
+    },
+    {
+      "cohort": "original",
+      "lang": "bg",
+      "condition": "C",
+      "family": "ordinal",
+      "shot": 3,
+      "n_notes": 16,
+      "n_prompts": 32,
+      "target_slots": {
+        "0": 16,
+        "1": 16
+      },
+      "amounts": {
+        "4": 16,
+        "7": 16
+      }
+    },
+    {
+      "cohort": "original",
+      "lang": "en",
+      "condition": "A",
+      "family": "local",
+      "shot": 0,
+      "n_notes": 32,
+      "n_prompts": 64,
+      "target_slots": {
+        "0": 32,
+        "1": 32
+      },
+      "amounts": {
+        "4": 32,
+        "7": 32
+      }
+    },
+    {
+      "cohort": "original",
+      "lang": "en",
+      "condition": "A",
+      "family": "local",
+      "shot": 3,
+      "n_notes": 32,
+      "n_prompts": 64,
+      "target_slots": {
+        "0": 32,
+        "1": 32
+      },
+      "amounts": {
+        "4": 32,
+        "7": 32
+      }
+    },
+    {
+      "cohort": "original",
+      "lang": "en",
+      "condition": "C",
+      "family": "clause",
+      "shot": 0,
+      "n_notes": 16,
+      "n_prompts": 32,
+      "target_slots": {
+        "0": 16,
+        "1": 16
+      },
+      "amounts": {
+        "4": 16,
+        "7": 16
+      }
+    },
+    {
+      "cohort": "original",
+      "lang": "en",
+      "condition": "C",
+      "family": "clause",
+      "shot": 3,
+      "n_notes": 16,
+      "n_prompts": 32,
+      "target_slots": {
+        "0": 16,
+        "1": 16
+      },
+      "amounts": {
+        "4": 16,
+        "7": 16
+      }
+    },
+    {
+      "cohort": "original",
+      "lang": "en",
+      "condition": "C",
+      "family": "ordinal",
+      "shot": 0,
+      "n_notes": 16,
+      "n_prompts": 32,
+      "target_slots": {
+        "0": 16,
+        "1": 16
+      },
+      "amounts": {
+        "4": 16,
+        "7": 16
+      }
+    },
+    {
+      "cohort": "original",
+      "lang": "en",
+      "condition": "C",
+      "family": "ordinal",
+      "shot": 3,
+      "n_notes": 16,
+      "n_prompts": 32,
+      "target_slots": {
+        "0": 16,
+        "1": 16
+      },
+      "amounts": {
+        "4": 16,
+        "7": 16
+      }
+    },
+    {
+      "cohort": "single_archive",
+      "lang": "bg",
+      "condition": "single_explicit",
+      "family": "explicit",
+      "shot": 0,
+      "n_notes": 20,
+      "n_prompts": 20,
+      "target_slots": {
+        "0": 20
+      },
+      "amounts": {
+        "5": 1,
+        "3": 3,
+        "4": 2,
+        "7": 1,
+        "2": 6,
+        "24": 1,
+        "48": 1,
+        "12": 1,
+        "6": 2,
+        "1": 2
+      }
+    },
+    {
+      "cohort": "single_archive",
+      "lang": "bg",
+      "condition": "single_explicit",
+      "family": "explicit",
+      "shot": 3,
+      "n_notes": 20,
+      "n_prompts": 20,
+      "target_slots": {
+        "0": 20
+      },
+      "amounts": {
+        "5": 1,
+        "3": 3,
+        "4": 2,
+        "7": 1,
+        "2": 6,
+        "24": 1,
+        "48": 1,
+        "12": 1,
+        "6": 2,
+        "1": 2
+      }
+    },
+    {
+      "cohort": "single_archive",
+      "lang": "bg",
+      "condition": "single_none",
+      "family": "deleted",
+      "shot": 0,
+      "n_notes": 20,
+      "n_prompts": 20,
+      "target_slots": {
+        "0": 20
+      },
+      "amounts": {
+        "None": 20
+      }
+    },
+    {
+      "cohort": "single_archive",
+      "lang": "bg",
+      "condition": "single_none",
+      "family": "deleted",
+      "shot": 3,
+      "n_notes": 20,
+      "n_prompts": 20,
+      "target_slots": {
+        "0": 20
+      },
+      "amounts": {
+        "None": 20
+      }
+    },
+    {
+      "cohort": "single_archive",
+      "lang": "en",
+      "condition": "single_explicit",
+      "family": "explicit",
+      "shot": 0,
+      "n_notes": 20,
+      "n_prompts": 20,
+      "target_slots": {
+        "0": 20
+      },
+      "amounts": {
+        "5": 1,
+        "3": 3,
+        "4": 2,
+        "7": 1,
+        "2": 6,
+        "24": 1,
+        "48": 1,
+        "12": 1,
+        "6": 2,
+        "1": 2
+      }
+    },
+    {
+      "cohort": "single_archive",
+      "lang": "en",
+      "condition": "single_explicit",
+      "family": "explicit",
+      "shot": 3,
+      "n_notes": 20,
+      "n_prompts": 20,
+      "target_slots": {
+        "0": 20
+      },
+      "amounts": {
+        "5": 1,
+        "3": 3,
+        "4": 2,
+        "7": 1,
+        "2": 6,
+        "24": 1,
+        "48": 1,
+        "12": 1,
+        "6": 2,
+        "1": 2
+      }
+    },
+    {
+      "cohort": "single_archive",
+      "lang": "en",
+      "condition": "single_none",
+      "family": "deleted",
+      "shot": 0,
+      "n_notes": 20,
+      "n_prompts": 20,
+      "target_slots": {
+        "0": 20
+      },
+      "amounts": {
+        "None": 20
+      }
+    },
+    {
+      "cohort": "single_archive",
+      "lang": "en",
+      "condition": "single_none",
+      "family": "deleted",
+      "shot": 3,
+      "n_notes": 20,
+      "n_prompts": 20,
+      "target_slots": {
+        "0": 20
+      },
+      "amounts": {
+        "None": 20
+      }
+    }
+  ],
+  "expected_format": "amount integer and canonical singular unit, or NONE",
+  "rule": "Greedy from exact prompt ending colon, no forced answer token"
+}

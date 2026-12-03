@@ -1,0 +1,23 @@
+{
+  "n_directions": 256,
+  "n_notes": 128,
+  "n_group_frames": 32,
+  "roles": [
+    "all_positions",
+    "query_name",
+    "post_query",
+    "answer_label",
+    "answer_colon",
+    "answer_space"
+  ],
+  "n_senders": 91,
+  "n_receivers": 235,
+  "n_legal_same_position_edges": 10342,
+  "audit": {
+    "clean_reference_margin_abs_error": 2.09808349609375e-05,
+    "corrupt_reference_margin_abs_error": 2.09808349609375e-05,
+    "upstream_pre_query_writer_max_abs_delta": 0.0,
+    "upstream_pre_query_head_max_abs_delta": 0.0
+  },
+  "explanation": "Gradient at opposite-query corrupted endpoint; direction is clean minus corrupt sender write, objective fixed to clean requested digit minus rival. Each A/C bilingual frame contributes a counterbalanced paired note. GQA receiver paths have shared K/V weights but gradients separated after head use by explicit equal copies. Writer vectors are native whole-branch-RMS normalized head projections; edge scoring does not make these edge labels literal independently existing wires. Before earliest changed query token, the causal prefix cannot contain any sender differences. A zero attribution there is not evidence that the note-token route is unnecessary."
+}

@@ -1,0 +1,10 @@
+{
+  "n_arms": 64,
+  "audit": {
+    "reference": 1.52587890625e-05,
+    "head_mixture": 1.430511474609375e-06,
+    "symmetric_decomposition": 1.7881393432617188e-07,
+    "prefix_value_delta": 0.0
+  },
+  "method": "At the answer position, each exact delta to a head's native weighted-value mixture is decomposed by source token. Symmetric product rule: (p_clean-p_corrupt)*mean(V) + mean(p)*(V_clean-V_corrupt). Each summand is projected through the corrupted endpoint gradient at the same head output. This explains the local linearized write effect, not independent source-token causality."
+}

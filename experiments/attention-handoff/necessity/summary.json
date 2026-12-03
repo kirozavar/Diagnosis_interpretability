@@ -1,0 +1,1882 @@
+{
+  "interpretation": "Hard -infinity masking at already-causally-masked pre-Softmax scores; surviving keys renormalize; this is not V zeroing.",
+  "clean_reference_margin_absmax": 0.0,
+  "no_op_full_vocab_max": 0.0,
+  "baseline_mean_margin": 3.8523988723754883,
+  "baseline_margins": [
+    4.840394973754883,
+    2.875030517578125,
+    1.7813701629638672,
+    4.622325897216797,
+    5.338459014892578,
+    3.2953529357910156,
+    3.175996780395508,
+    4.427249908447266,
+    4.073389053344727,
+    2.9283924102783203,
+    3.5871047973632812,
+    4.778392791748047,
+    4.876167297363281,
+    3.1638107299804688,
+    3.181926727294922,
+    4.693017959594727
+  ],
+  "n_clean_pairs": 8,
+  "n_clean_arms": 16,
+  "prob_checks_clean": {
+    "11": {
+      "n_blocked": 0,
+      "blocked_prob_absmax": 0.0,
+      "valid_query_row_sum_max_error": 2.980232238769531e-07
+    },
+    "12": {
+      "n_blocked": 0,
+      "blocked_prob_absmax": 0.0,
+      "valid_query_row_sum_max_error": 4.76837158203125e-07
+    }
+  },
+  "graph_hooks": [
+    {
+      "layer_zero_based": 11,
+      "softmax": "/model/layers.11/self_attn/Softmax",
+      "softmax_axis": -1,
+      "original_score": "/model/layers.11/self_attn/Add_2_output_0",
+      "original_score_op": "Add",
+      "original_score_inputs": [
+        "/model/layers.11/self_attn/MatMul_output_0",
+        "/model/layers.11/self_attn/Where_2_output_0"
+      ],
+      "probabilities": "/model/layers.11/self_attn/Softmax_output_0",
+      "probability_consumers": [
+        {
+          "name": "/model/layers.11/self_attn/IsNaN",
+          "op": "IsNaN"
+        },
+        {
+          "name": "/model/layers.11/self_attn/Where_3",
+          "op": "Where"
+        }
+      ]
+    },
+    {
+      "layer_zero_based": 12,
+      "softmax": "/model/layers.12/self_attn/Softmax",
+      "softmax_axis": -1,
+      "original_score": "/model/layers.12/self_attn/Add_2_output_0",
+      "original_score_op": "Add",
+      "original_score_inputs": [
+        "/model/layers.12/self_attn/MatMul_output_0",
+        "/model/layers.12/self_attn/Where_2_output_0"
+      ],
+      "probabilities": "/model/layers.12/self_attn/Softmax_output_0",
+      "probability_consumers": [
+        {
+          "name": "/model/layers.12/self_attn/IsNaN",
+          "op": "IsNaN"
+        },
+        {
+          "name": "/model/layers.12/self_attn/Where_3",
+          "op": "Where"
+        }
+      ]
+    }
+  ],
+  "token_roles": {
+    "digit": [
+      "4",
+      "7",
+      "7",
+      "4",
+      "4",
+      "7",
+      "7",
+      "4",
+      "4",
+      "7",
+      "7",
+      "4",
+      "4",
+      "7",
+      "7",
+      "4"
+    ],
+    "unit": [
+      " hours",
+      " hours",
+      " hours",
+      " hours",
+      " hours",
+      " hours",
+      " weeks",
+      " weeks",
+      " weeks",
+      " weeks",
+      " weeks",
+      " weeks",
+      " months",
+      " months",
+      " months",
+      " months"
+    ],
+    "nearby": [
+      " ",
+      " ",
+      " ",
+      " ",
+      " ",
+      " ",
+      " ",
+      " ",
+      " ",
+      " ",
+      " ",
+      " ",
+      " ",
+      " ",
+      " ",
+      " "
+    ],
+    "answer": [
+      " ",
+      " ",
+      " ",
+      " ",
+      " ",
+      " ",
+      " ",
+      " ",
+      " ",
+      " ",
+      " ",
+      " ",
+      " ",
+      " ",
+      " ",
+      " "
+    ],
+    "label": [
+      "Duration",
+      "Duration",
+      "Duration",
+      "Duration",
+      "Duration",
+      "Duration",
+      "Duration",
+      "Duration",
+      "Duration",
+      "Duration",
+      "Duration",
+      "Duration",
+      "Duration",
+      "Duration",
+      "Duration",
+      "Duration"
+    ],
+    "colon": [
+      ":",
+      ":",
+      ":",
+      ":",
+      ":",
+      ":",
+      ":",
+      ":",
+      ":",
+      ":",
+      ":",
+      ":",
+      ":",
+      ":",
+      ":",
+      ":"
+    ]
+  },
+  "conditions": [
+    {
+      "condition": "digit_to_answer_L11",
+      "n": 16,
+      "mean_margin_loss": 0.9988753795623779,
+      "median_margin_loss": 1.0269508361816406,
+      "mean_margin_after": 2.8535234928131104,
+      "n_margin_reduced": 16,
+      "n_flip": 0,
+      "n_pairs_both_flip": 0,
+      "n_pairs_any_flip": 0,
+      "median_fraction_of_swap": 0.12337569892406464,
+      "mean_fraction_of_swap": 0.13038846850395203,
+      "mean_absolute_logit_change": 0.32074180245399475,
+      "early_untouched_probability_error": 0.0,
+      "early_renormalization_probability_error": 1.7881393432617188e-07,
+      "head_edges": [
+        {
+          "layer": 11,
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "query": "answer",
+          "key": "digit",
+          "clean_mean": 0.11763215810060501,
+          "clean_min": 0.00020394960301928222,
+          "clean_max": 0.5351546406745911,
+          "intervened_max": 0.0
+        }
+      ],
+      "probability_checks": {
+        "11": {
+          "n_blocked": 64,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 2.980232238769531e-07
+        },
+        "12": {
+          "n_blocked": 0,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 4.76837158203125e-07
+        }
+      }
+    },
+    {
+      "condition": "digit_to_answer_L12",
+      "n": 16,
+      "mean_margin_loss": 1.220389485359192,
+      "median_margin_loss": 1.2249031066894531,
+      "mean_margin_after": 2.632009506225586,
+      "n_margin_reduced": 16,
+      "n_flip": 1,
+      "n_pairs_both_flip": 0,
+      "n_pairs_any_flip": 1,
+      "median_fraction_of_swap": 0.1523706316947937,
+      "mean_fraction_of_swap": 0.1599731743335724,
+      "mean_absolute_logit_change": 0.46270549297332764,
+      "early_untouched_probability_error": 0.0,
+      "early_renormalization_probability_error": 1.1920928955078125e-07,
+      "head_edges": [
+        {
+          "layer": 12,
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "query": "answer",
+          "key": "digit",
+          "clean_mean": 0.180936798453331,
+          "clean_min": 0.004685504827648401,
+          "clean_max": 0.6757077574729919,
+          "intervened_max": 0.0
+        }
+      ],
+      "probability_checks": {
+        "11": {
+          "n_blocked": 0,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 2.980232238769531e-07
+        },
+        "12": {
+          "n_blocked": 64,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 4.76837158203125e-07
+        }
+      }
+    },
+    {
+      "condition": "digit_to_answer_L11+12",
+      "n": 16,
+      "mean_margin_loss": 3.628864288330078,
+      "median_margin_loss": 3.741265296936035,
+      "mean_margin_after": 0.2235347032546997,
+      "n_margin_reduced": 16,
+      "n_flip": 8,
+      "n_pairs_both_flip": 0,
+      "n_pairs_any_flip": 8,
+      "median_fraction_of_swap": 0.47508466243743896,
+      "mean_fraction_of_swap": 0.47197625041007996,
+      "mean_absolute_logit_change": 0.9026818871498108,
+      "early_untouched_probability_error": 0.0,
+      "early_renormalization_probability_error": 1.7881393432617188e-07,
+      "head_edges": [
+        {
+          "layer": 11,
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "query": "answer",
+          "key": "digit",
+          "clean_mean": 0.11763215810060501,
+          "clean_min": 0.00020394960301928222,
+          "clean_max": 0.5351546406745911,
+          "intervened_max": 0.0
+        },
+        {
+          "layer": 12,
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "query": "answer",
+          "key": "digit",
+          "clean_mean": 0.180936798453331,
+          "clean_min": 0.004685504827648401,
+          "clean_max": 0.6757077574729919,
+          "intervened_max": 0.0
+        }
+      ],
+      "probability_checks": {
+        "11": {
+          "n_blocked": 64,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 2.980232238769531e-07
+        },
+        "12": {
+          "n_blocked": 64,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 4.76837158203125e-07
+        }
+      }
+    },
+    {
+      "condition": "unit_to_answer_L11",
+      "n": 16,
+      "mean_margin_loss": -0.008212685585021973,
+      "median_margin_loss": -0.008622169494628906,
+      "mean_margin_after": 3.8606116771698,
+      "n_margin_reduced": 3,
+      "n_flip": 0,
+      "n_pairs_both_flip": 0,
+      "n_pairs_any_flip": 0,
+      "median_fraction_of_swap": -0.0010870042024180293,
+      "mean_fraction_of_swap": -0.001053381827659905,
+      "mean_absolute_logit_change": 0.01956671103835106,
+      "early_untouched_probability_error": 0.0,
+      "early_renormalization_probability_error": 1.7881393432617188e-07,
+      "head_edges": [
+        {
+          "layer": 11,
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "query": "answer",
+          "key": "unit",
+          "clean_mean": 0.020676743239164352,
+          "clean_min": 0.002293263329192996,
+          "clean_max": 0.05199027806520462,
+          "intervened_max": 0.0
+        }
+      ],
+      "probability_checks": {
+        "11": {
+          "n_blocked": 64,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 2.980232238769531e-07
+        },
+        "12": {
+          "n_blocked": 0,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 4.76837158203125e-07
+        }
+      }
+    },
+    {
+      "condition": "unit_to_answer_L12",
+      "n": 16,
+      "mean_margin_loss": -0.037821292877197266,
+      "median_margin_loss": -0.046115875244140625,
+      "mean_margin_after": 3.8902201652526855,
+      "n_margin_reduced": 4,
+      "n_flip": 0,
+      "n_pairs_both_flip": 0,
+      "n_pairs_any_flip": 0,
+      "median_fraction_of_swap": -0.00671743880957365,
+      "mean_fraction_of_swap": -0.004868594463914633,
+      "mean_absolute_logit_change": 0.20059004426002502,
+      "early_untouched_probability_error": 0.0,
+      "early_renormalization_probability_error": 1.1920928955078125e-07,
+      "head_edges": [
+        {
+          "layer": 12,
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "query": "answer",
+          "key": "unit",
+          "clean_mean": 0.08235704898834229,
+          "clean_min": 0.013675931841135025,
+          "clean_max": 0.277484267950058,
+          "intervened_max": 0.0
+        }
+      ],
+      "probability_checks": {
+        "11": {
+          "n_blocked": 0,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 2.980232238769531e-07
+        },
+        "12": {
+          "n_blocked": 64,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 4.76837158203125e-07
+        }
+      }
+    },
+    {
+      "condition": "unit_to_answer_L11+12",
+      "n": 16,
+      "mean_margin_loss": -0.04615950584411621,
+      "median_margin_loss": -0.05269432067871094,
+      "mean_margin_after": 3.8985586166381836,
+      "n_margin_reduced": 4,
+      "n_flip": 0,
+      "n_pairs_both_flip": 0,
+      "n_pairs_any_flip": 0,
+      "median_fraction_of_swap": -0.008006091229617596,
+      "mean_fraction_of_swap": -0.005940553266555071,
+      "mean_absolute_logit_change": 0.19121184945106506,
+      "early_untouched_probability_error": 0.0,
+      "early_renormalization_probability_error": 1.7881393432617188e-07,
+      "head_edges": [
+        {
+          "layer": 11,
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "query": "answer",
+          "key": "unit",
+          "clean_mean": 0.020676743239164352,
+          "clean_min": 0.002293263329192996,
+          "clean_max": 0.05199027806520462,
+          "intervened_max": 0.0
+        },
+        {
+          "layer": 12,
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "query": "answer",
+          "key": "unit",
+          "clean_mean": 0.08235704898834229,
+          "clean_min": 0.013675931841135025,
+          "clean_max": 0.277484267950058,
+          "intervened_max": 0.0
+        }
+      ],
+      "probability_checks": {
+        "11": {
+          "n_blocked": 64,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 2.980232238769531e-07
+        },
+        "12": {
+          "n_blocked": 64,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 4.76837158203125e-07
+        }
+      }
+    },
+    {
+      "condition": "nearby_to_answer_L11",
+      "n": 16,
+      "mean_margin_loss": -0.0010939836502075195,
+      "median_margin_loss": -0.0011653900146484375,
+      "mean_margin_after": 3.8534927368164062,
+      "n_margin_reduced": 2,
+      "n_flip": 0,
+      "n_pairs_both_flip": 0,
+      "n_pairs_any_flip": 0,
+      "median_fraction_of_swap": -0.0001463063817936927,
+      "mean_fraction_of_swap": -0.00014304931391961873,
+      "mean_absolute_logit_change": 0.0022485163062810898,
+      "early_untouched_probability_error": 0.0,
+      "early_renormalization_probability_error": 1.7881393432617188e-07,
+      "head_edges": [
+        {
+          "layer": 11,
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "query": "answer",
+          "key": "nearby",
+          "clean_mean": 0.001092208782210946,
+          "clean_min": 6.224018579814583e-05,
+          "clean_max": 0.0028826750349253416,
+          "intervened_max": 0.0
+        }
+      ],
+      "probability_checks": {
+        "11": {
+          "n_blocked": 64,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 2.980232238769531e-07
+        },
+        "12": {
+          "n_blocked": 0,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 4.76837158203125e-07
+        }
+      }
+    },
+    {
+      "condition": "nearby_to_answer_L12",
+      "n": 16,
+      "mean_margin_loss": -0.006544589996337891,
+      "median_margin_loss": -0.005939483642578125,
+      "mean_margin_after": 3.858943462371826,
+      "n_margin_reduced": 0,
+      "n_flip": 0,
+      "n_pairs_both_flip": 0,
+      "n_pairs_any_flip": 0,
+      "median_fraction_of_swap": -0.0007725981413386762,
+      "mean_fraction_of_swap": -0.000853751553222537,
+      "mean_absolute_logit_change": 0.004736813250929117,
+      "early_untouched_probability_error": 0.0,
+      "early_renormalization_probability_error": 1.1920928955078125e-07,
+      "head_edges": [
+        {
+          "layer": 12,
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "query": "answer",
+          "key": "nearby",
+          "clean_mean": 0.0028206720016896725,
+          "clean_min": 0.0005134803359396756,
+          "clean_max": 0.0070373122580349445,
+          "intervened_max": 0.0
+        }
+      ],
+      "probability_checks": {
+        "11": {
+          "n_blocked": 0,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 2.980232238769531e-07
+        },
+        "12": {
+          "n_blocked": 64,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 4.76837158203125e-07
+        }
+      }
+    },
+    {
+      "condition": "nearby_to_answer_L11+12",
+      "n": 16,
+      "mean_margin_loss": -0.007657527923583984,
+      "median_margin_loss": -0.007042884826660156,
+      "mean_margin_after": 3.8600564002990723,
+      "n_margin_reduced": 0,
+      "n_flip": 0,
+      "n_pairs_both_flip": 0,
+      "n_pairs_any_flip": 0,
+      "median_fraction_of_swap": -0.000926822074688971,
+      "mean_fraction_of_swap": -0.000999308773316443,
+      "mean_absolute_logit_change": 0.0057334136217832565,
+      "early_untouched_probability_error": 0.0,
+      "early_renormalization_probability_error": 1.7881393432617188e-07,
+      "head_edges": [
+        {
+          "layer": 11,
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "query": "answer",
+          "key": "nearby",
+          "clean_mean": 0.001092208782210946,
+          "clean_min": 6.224018579814583e-05,
+          "clean_max": 0.0028826750349253416,
+          "intervened_max": 0.0
+        },
+        {
+          "layer": 12,
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "query": "answer",
+          "key": "nearby",
+          "clean_mean": 0.0028206720016896725,
+          "clean_min": 0.0005134803359396756,
+          "clean_max": 0.0070373122580349445,
+          "intervened_max": 0.0
+        }
+      ],
+      "probability_checks": {
+        "11": {
+          "n_blocked": 64,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 2.980232238769531e-07
+        },
+        "12": {
+          "n_blocked": 64,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 4.76837158203125e-07
+        }
+      }
+    },
+    {
+      "condition": "digit_to_label_L11",
+      "n": 16,
+      "mean_margin_loss": 0.00048041343688964844,
+      "median_margin_loss": 0.000385284423828125,
+      "mean_margin_after": 3.8519186973571777,
+      "n_margin_reduced": 16,
+      "n_flip": 0,
+      "n_pairs_both_flip": 0,
+      "n_pairs_any_flip": 0,
+      "median_fraction_of_swap": 5.3941741498420015e-05,
+      "mean_fraction_of_swap": 6.109241076046601e-05,
+      "mean_absolute_logit_change": 0.0006973221898078918,
+      "early_untouched_probability_error": 0.0,
+      "early_renormalization_probability_error": 1.7881393432617188e-07,
+      "head_edges": [
+        {
+          "layer": 11,
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "query": "label",
+          "key": "digit",
+          "clean_mean": 0.0039611682295799255,
+          "clean_min": 0.0002534152881707996,
+          "clean_max": 0.014782232232391834,
+          "intervened_max": 0.0
+        }
+      ],
+      "probability_checks": {
+        "11": {
+          "n_blocked": 64,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 2.980232238769531e-07
+        },
+        "12": {
+          "n_blocked": 0,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 4.76837158203125e-07
+        }
+      }
+    },
+    {
+      "condition": "digit_to_label_L12",
+      "n": 16,
+      "mean_margin_loss": 0.001044631004333496,
+      "median_margin_loss": 0.000843048095703125,
+      "mean_margin_after": 3.8513541221618652,
+      "n_margin_reduced": 16,
+      "n_flip": 0,
+      "n_pairs_both_flip": 0,
+      "n_pairs_any_flip": 0,
+      "median_fraction_of_swap": 0.00011862895917147398,
+      "mean_fraction_of_swap": 0.00013165909331291914,
+      "mean_absolute_logit_change": 0.0007321048760786653,
+      "early_untouched_probability_error": 0.0,
+      "early_renormalization_probability_error": 1.1920928955078125e-07,
+      "head_edges": [
+        {
+          "layer": 12,
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "query": "label",
+          "key": "digit",
+          "clean_mean": 0.0036007110029459,
+          "clean_min": 0.00021424377337098122,
+          "clean_max": 0.018997052684426308,
+          "intervened_max": 0.0
+        }
+      ],
+      "probability_checks": {
+        "11": {
+          "n_blocked": 0,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 2.980232238769531e-07
+        },
+        "12": {
+          "n_blocked": 64,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 4.76837158203125e-07
+        }
+      }
+    },
+    {
+      "condition": "digit_to_label_L11+12",
+      "n": 16,
+      "mean_margin_loss": 0.0015223026275634766,
+      "median_margin_loss": 0.0013360977172851562,
+      "mean_margin_after": 3.850876808166504,
+      "n_margin_reduced": 16,
+      "n_flip": 0,
+      "n_pairs_both_flip": 0,
+      "n_pairs_any_flip": 0,
+      "median_fraction_of_swap": 0.00017584061424713582,
+      "mean_fraction_of_swap": 0.00019235882791690528,
+      "mean_absolute_logit_change": 0.0013928896514698863,
+      "early_untouched_probability_error": 0.0,
+      "early_renormalization_probability_error": 1.7881393432617188e-07,
+      "head_edges": [
+        {
+          "layer": 11,
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "query": "label",
+          "key": "digit",
+          "clean_mean": 0.0039611682295799255,
+          "clean_min": 0.0002534152881707996,
+          "clean_max": 0.014782232232391834,
+          "intervened_max": 0.0
+        },
+        {
+          "layer": 12,
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "query": "label",
+          "key": "digit",
+          "clean_mean": 0.0036007110029459,
+          "clean_min": 0.00021424377337098122,
+          "clean_max": 0.018997052684426308,
+          "intervened_max": 0.0
+        }
+      ],
+      "probability_checks": {
+        "11": {
+          "n_blocked": 64,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 2.980232238769531e-07
+        },
+        "12": {
+          "n_blocked": 64,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 4.76837158203125e-07
+        }
+      }
+    },
+    {
+      "condition": "digit_to_colon_L11",
+      "n": 16,
+      "mean_margin_loss": 0.09868061542510986,
+      "median_margin_loss": 0.09191703796386719,
+      "mean_margin_after": 3.753718376159668,
+      "n_margin_reduced": 16,
+      "n_flip": 0,
+      "n_pairs_both_flip": 0,
+      "n_pairs_any_flip": 0,
+      "median_fraction_of_swap": 0.012668251059949398,
+      "mean_fraction_of_swap": 0.012698641046881676,
+      "mean_absolute_logit_change": 0.0630597397685051,
+      "early_untouched_probability_error": 0.0,
+      "early_renormalization_probability_error": 1.1920928955078125e-07,
+      "head_edges": [
+        {
+          "layer": 11,
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "query": "colon",
+          "key": "digit",
+          "clean_mean": 0.025757603347301483,
+          "clean_min": 0.0003030684601981193,
+          "clean_max": 0.1128375455737114,
+          "intervened_max": 0.0
+        }
+      ],
+      "probability_checks": {
+        "11": {
+          "n_blocked": 64,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 2.980232238769531e-07
+        },
+        "12": {
+          "n_blocked": 0,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 4.76837158203125e-07
+        }
+      }
+    },
+    {
+      "condition": "digit_to_colon_L12",
+      "n": 16,
+      "mean_margin_loss": 0.20446181297302246,
+      "median_margin_loss": 0.1856698989868164,
+      "mean_margin_after": 3.647937059402466,
+      "n_margin_reduced": 16,
+      "n_flip": 0,
+      "n_pairs_both_flip": 0,
+      "n_pairs_any_flip": 0,
+      "median_fraction_of_swap": 0.024082817137241364,
+      "mean_fraction_of_swap": 0.026197753846645355,
+      "mean_absolute_logit_change": 0.09735500812530518,
+      "early_untouched_probability_error": 0.0,
+      "early_renormalization_probability_error": 1.1920928955078125e-07,
+      "head_edges": [
+        {
+          "layer": 12,
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "query": "colon",
+          "key": "digit",
+          "clean_mean": 0.057466208934783936,
+          "clean_min": 0.0007480307831428945,
+          "clean_max": 0.3097846508026123,
+          "intervened_max": 0.0
+        }
+      ],
+      "probability_checks": {
+        "11": {
+          "n_blocked": 0,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 2.980232238769531e-07
+        },
+        "12": {
+          "n_blocked": 64,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 4.76837158203125e-07
+        }
+      }
+    },
+    {
+      "condition": "digit_to_colon_L11+12",
+      "n": 16,
+      "mean_margin_loss": 0.31796109676361084,
+      "median_margin_loss": 0.3128166198730469,
+      "mean_margin_after": 3.534437656402588,
+      "n_margin_reduced": 16,
+      "n_flip": 0,
+      "n_pairs_both_flip": 0,
+      "n_pairs_any_flip": 0,
+      "median_fraction_of_swap": 0.038174912333488464,
+      "mean_fraction_of_swap": 0.04067664220929146,
+      "mean_absolute_logit_change": 0.17342118918895721,
+      "early_untouched_probability_error": 0.0,
+      "early_renormalization_probability_error": 1.1920928955078125e-07,
+      "head_edges": [
+        {
+          "layer": 11,
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "query": "colon",
+          "key": "digit",
+          "clean_mean": 0.025757603347301483,
+          "clean_min": 0.0003030684601981193,
+          "clean_max": 0.1128375455737114,
+          "intervened_max": 0.0
+        },
+        {
+          "layer": 12,
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "query": "colon",
+          "key": "digit",
+          "clean_mean": 0.057466208934783936,
+          "clean_min": 0.0007480307831428945,
+          "clean_max": 0.3097846508026123,
+          "intervened_max": 0.0
+        }
+      ],
+      "probability_checks": {
+        "11": {
+          "n_blocked": 64,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 2.980232238769531e-07
+        },
+        "12": {
+          "n_blocked": 64,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 4.76837158203125e-07
+        }
+      }
+    },
+    {
+      "condition": "label_to_answer_L11",
+      "n": 16,
+      "mean_margin_loss": -0.004012107849121094,
+      "median_margin_loss": -0.0036029815673828125,
+      "mean_margin_after": 3.8564109802246094,
+      "n_margin_reduced": 7,
+      "n_flip": 0,
+      "n_pairs_both_flip": 0,
+      "n_pairs_any_flip": 0,
+      "median_fraction_of_swap": -0.0004904759116470814,
+      "mean_fraction_of_swap": -0.0005287135136313736,
+      "mean_absolute_logit_change": 0.02511015348136425,
+      "early_untouched_probability_error": 0.0,
+      "early_renormalization_probability_error": 2.384185791015625e-07,
+      "head_edges": [
+        {
+          "layer": 11,
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "query": "answer",
+          "key": "label",
+          "clean_mean": 0.017493244260549545,
+          "clean_min": 0.002930445596575737,
+          "clean_max": 0.0327511765062809,
+          "intervened_max": 0.0
+        }
+      ],
+      "probability_checks": {
+        "11": {
+          "n_blocked": 64,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 2.980232238769531e-07
+        },
+        "12": {
+          "n_blocked": 0,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 4.76837158203125e-07
+        }
+      }
+    },
+    {
+      "condition": "label_to_answer_L12",
+      "n": 16,
+      "mean_margin_loss": 0.003123641014099121,
+      "median_margin_loss": 0.0028944015502929688,
+      "mean_margin_after": 3.8492751121520996,
+      "n_margin_reduced": 12,
+      "n_flip": 0,
+      "n_pairs_both_flip": 0,
+      "n_pairs_any_flip": 0,
+      "median_fraction_of_swap": 0.0003594061126932502,
+      "mean_fraction_of_swap": 0.00041272788075730205,
+      "mean_absolute_logit_change": 0.014414352364838123,
+      "early_untouched_probability_error": 0.0,
+      "early_renormalization_probability_error": 1.1920928955078125e-07,
+      "head_edges": [
+        {
+          "layer": 12,
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "query": "answer",
+          "key": "label",
+          "clean_mean": 0.006806922145187855,
+          "clean_min": 0.0002786258119158447,
+          "clean_max": 0.026507223024964333,
+          "intervened_max": 0.0
+        }
+      ],
+      "probability_checks": {
+        "11": {
+          "n_blocked": 0,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 2.980232238769531e-07
+        },
+        "12": {
+          "n_blocked": 64,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 4.76837158203125e-07
+        }
+      }
+    },
+    {
+      "condition": "label_to_answer_L11+12",
+      "n": 16,
+      "mean_margin_loss": -0.0008299350738525391,
+      "median_margin_loss": 0.0013055801391601562,
+      "mean_margin_after": 3.853228807449341,
+      "n_margin_reduced": 8,
+      "n_flip": 0,
+      "n_pairs_both_flip": 0,
+      "n_pairs_any_flip": 0,
+      "median_fraction_of_swap": 0.00014774102601222694,
+      "mean_fraction_of_swap": -0.00010810917592607439,
+      "mean_absolute_logit_change": 0.028521103784441948,
+      "early_untouched_probability_error": 0.0,
+      "early_renormalization_probability_error": 2.384185791015625e-07,
+      "head_edges": [
+        {
+          "layer": 11,
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "query": "answer",
+          "key": "label",
+          "clean_mean": 0.017493244260549545,
+          "clean_min": 0.002930445596575737,
+          "clean_max": 0.0327511765062809,
+          "intervened_max": 0.0
+        },
+        {
+          "layer": 12,
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "query": "answer",
+          "key": "label",
+          "clean_mean": 0.006806922145187855,
+          "clean_min": 0.0002786258119158447,
+          "clean_max": 0.026507223024964333,
+          "intervened_max": 0.0
+        }
+      ],
+      "probability_checks": {
+        "11": {
+          "n_blocked": 64,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 2.980232238769531e-07
+        },
+        "12": {
+          "n_blocked": 64,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 4.76837158203125e-07
+        }
+      }
+    },
+    {
+      "condition": "colon_to_answer_L11",
+      "n": 16,
+      "mean_margin_loss": 0.027875065803527832,
+      "median_margin_loss": 0.024133682250976562,
+      "mean_margin_after": 3.82452392578125,
+      "n_margin_reduced": 16,
+      "n_flip": 0,
+      "n_pairs_both_flip": 0,
+      "n_pairs_any_flip": 0,
+      "median_fraction_of_swap": 0.0036480575799942017,
+      "mean_fraction_of_swap": 0.0036203674972057343,
+      "mean_absolute_logit_change": 0.054313741624355316,
+      "early_untouched_probability_error": 0.0,
+      "early_renormalization_probability_error": 2.384185791015625e-07,
+      "head_edges": [
+        {
+          "layer": 11,
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "query": "answer",
+          "key": "colon",
+          "clean_mean": 0.04147263616323471,
+          "clean_min": 0.0017552926437929273,
+          "clean_max": 0.1188788190484047,
+          "intervened_max": 0.0
+        }
+      ],
+      "probability_checks": {
+        "11": {
+          "n_blocked": 64,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 2.980232238769531e-07
+        },
+        "12": {
+          "n_blocked": 0,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 4.76837158203125e-07
+        }
+      }
+    },
+    {
+      "condition": "colon_to_answer_L12",
+      "n": 16,
+      "mean_margin_loss": -0.006228327751159668,
+      "median_margin_loss": -0.0062923431396484375,
+      "mean_margin_after": 3.8586273193359375,
+      "n_margin_reduced": 0,
+      "n_flip": 0,
+      "n_pairs_both_flip": 0,
+      "n_pairs_any_flip": 0,
+      "median_fraction_of_swap": -0.0008747442625463009,
+      "mean_fraction_of_swap": -0.0008009540033526719,
+      "mean_absolute_logit_change": 0.012095382437109947,
+      "early_untouched_probability_error": 0.0,
+      "early_renormalization_probability_error": 1.1920928955078125e-07,
+      "head_edges": [
+        {
+          "layer": 12,
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "query": "answer",
+          "key": "colon",
+          "clean_mean": 0.008951205760240555,
+          "clean_min": 0.0011180108413100243,
+          "clean_max": 0.029663491994142532,
+          "intervened_max": 0.0
+        }
+      ],
+      "probability_checks": {
+        "11": {
+          "n_blocked": 0,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 2.980232238769531e-07
+        },
+        "12": {
+          "n_blocked": 64,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 4.76837158203125e-07
+        }
+      }
+    },
+    {
+      "condition": "colon_to_answer_L11+12",
+      "n": 16,
+      "mean_margin_loss": 0.02071559429168701,
+      "median_margin_loss": 0.019378662109375,
+      "mean_margin_after": 3.8316831588745117,
+      "n_margin_reduced": 14,
+      "n_flip": 0,
+      "n_pairs_both_flip": 0,
+      "n_pairs_any_flip": 0,
+      "median_fraction_of_swap": 0.003026168327778578,
+      "mean_fraction_of_swap": 0.002700283657759428,
+      "mean_absolute_logit_change": 0.060296617448329926,
+      "early_untouched_probability_error": 0.0,
+      "early_renormalization_probability_error": 2.384185791015625e-07,
+      "head_edges": [
+        {
+          "layer": 11,
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "query": "answer",
+          "key": "colon",
+          "clean_mean": 0.04147263616323471,
+          "clean_min": 0.0017552926437929273,
+          "clean_max": 0.1188788190484047,
+          "intervened_max": 0.0
+        },
+        {
+          "layer": 12,
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "query": "answer",
+          "key": "colon",
+          "clean_mean": 0.008951205760240555,
+          "clean_min": 0.0011180108413100243,
+          "clean_max": 0.029663491994142532,
+          "intervened_max": 0.0
+        }
+      ],
+      "probability_checks": {
+        "11": {
+          "n_blocked": 64,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 2.980232238769531e-07
+        },
+        "12": {
+          "n_blocked": 64,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 4.76837158203125e-07
+        }
+      }
+    },
+    {
+      "condition": "digit_and_unit_to_answer_L11+12",
+      "n": 16,
+      "mean_margin_loss": 3.654099941253662,
+      "median_margin_loss": 3.753422737121582,
+      "mean_margin_after": 0.19829893112182617,
+      "n_margin_reduced": 16,
+      "n_flip": 8,
+      "n_pairs_both_flip": 0,
+      "n_pairs_any_flip": 8,
+      "median_fraction_of_swap": 0.4694855809211731,
+      "mean_fraction_of_swap": 0.47510209679603577,
+      "mean_absolute_logit_change": 0.8614603281021118,
+      "early_untouched_probability_error": 0.0,
+      "early_renormalization_probability_error": 1.7881393432617188e-07,
+      "head_edges": [
+        {
+          "layer": 11,
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "query": "answer",
+          "key": "digit",
+          "clean_mean": 0.11763215810060501,
+          "clean_min": 0.00020394960301928222,
+          "clean_max": 0.5351546406745911,
+          "intervened_max": 0.0
+        },
+        {
+          "layer": 11,
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "query": "answer",
+          "key": "unit",
+          "clean_mean": 0.020676743239164352,
+          "clean_min": 0.002293263329192996,
+          "clean_max": 0.05199027806520462,
+          "intervened_max": 0.0
+        },
+        {
+          "layer": 12,
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "query": "answer",
+          "key": "digit",
+          "clean_mean": 0.180936798453331,
+          "clean_min": 0.004685504827648401,
+          "clean_max": 0.6757077574729919,
+          "intervened_max": 0.0
+        },
+        {
+          "layer": 12,
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "query": "answer",
+          "key": "unit",
+          "clean_mean": 0.08235704898834229,
+          "clean_min": 0.013675931841135025,
+          "clean_max": 0.277484267950058,
+          "intervened_max": 0.0
+        }
+      ],
+      "probability_checks": {
+        "11": {
+          "n_blocked": 128,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 2.980232238769531e-07
+        },
+        "12": {
+          "n_blocked": 128,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 4.76837158203125e-07
+        }
+      }
+    },
+    {
+      "condition": "digit_to_answer_and_colon_L11+12",
+      "n": 16,
+      "mean_margin_loss": 3.8705668449401855,
+      "median_margin_loss": 3.9424915313720703,
+      "mean_margin_after": -0.018167734146118164,
+      "n_margin_reduced": 16,
+      "n_flip": 8,
+      "n_pairs_both_flip": 0,
+      "n_pairs_any_flip": 8,
+      "median_fraction_of_swap": 0.5000227689743042,
+      "mean_fraction_of_swap": 0.5028478503227234,
+      "mean_absolute_logit_change": 0.9697104692459106,
+      "early_untouched_probability_error": 0.0,
+      "early_renormalization_probability_error": 1.7881393432617188e-07,
+      "head_edges": [
+        {
+          "layer": 11,
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "query": "answer",
+          "key": "digit",
+          "clean_mean": 0.11763215810060501,
+          "clean_min": 0.00020394960301928222,
+          "clean_max": 0.5351546406745911,
+          "intervened_max": 0.0
+        },
+        {
+          "layer": 11,
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "query": "colon",
+          "key": "digit",
+          "clean_mean": 0.025757603347301483,
+          "clean_min": 0.0003030684601981193,
+          "clean_max": 0.1128375455737114,
+          "intervened_max": 0.0
+        },
+        {
+          "layer": 12,
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "query": "answer",
+          "key": "digit",
+          "clean_mean": 0.180936798453331,
+          "clean_min": 0.004685504827648401,
+          "clean_max": 0.6757077574729919,
+          "intervened_max": 0.0
+        },
+        {
+          "layer": 12,
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "query": "colon",
+          "key": "digit",
+          "clean_mean": 0.057466208934783936,
+          "clean_min": 0.0007480307831428945,
+          "clean_max": 0.3097846508026123,
+          "intervened_max": 0.0
+        }
+      ],
+      "probability_checks": {
+        "11": {
+          "n_blocked": 128,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 2.980232238769531e-07
+        },
+        "12": {
+          "n_blocked": 128,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 4.76837158203125e-07
+        }
+      }
+    },
+    {
+      "condition": "relay_label_hypothesis_joint_L11_then_L12",
+      "n": 16,
+      "mean_margin_loss": 0.003624439239501953,
+      "median_margin_loss": 0.00330352783203125,
+      "mean_margin_after": 3.8487744331359863,
+      "n_margin_reduced": 13,
+      "n_flip": 0,
+      "n_pairs_both_flip": 0,
+      "n_pairs_any_flip": 0,
+      "median_fraction_of_swap": 0.00040339530096389353,
+      "mean_fraction_of_swap": 0.0004763962351717055,
+      "mean_absolute_logit_change": 0.014589700847864151,
+      "early_untouched_probability_error": 0.0,
+      "early_renormalization_probability_error": 1.7881393432617188e-07,
+      "head_edges": [
+        {
+          "layer": 11,
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "query": "label",
+          "key": "digit",
+          "clean_mean": 0.0039611682295799255,
+          "clean_min": 0.0002534152881707996,
+          "clean_max": 0.014782232232391834,
+          "intervened_max": 0.0
+        },
+        {
+          "layer": 12,
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "query": "answer",
+          "key": "label",
+          "clean_mean": 0.006806922145187855,
+          "clean_min": 0.0002786258119158447,
+          "clean_max": 0.026507223024964333,
+          "intervened_max": 0.0
+        }
+      ],
+      "probability_checks": {
+        "11": {
+          "n_blocked": 64,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 2.980232238769531e-07
+        },
+        "12": {
+          "n_blocked": 64,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 4.76837158203125e-07
+        }
+      }
+    },
+    {
+      "condition": "relay_colon_hypothesis_joint_L11_then_L12",
+      "n": 16,
+      "mean_margin_loss": 0.09243011474609375,
+      "median_margin_loss": 0.08781909942626953,
+      "mean_margin_after": 3.7599687576293945,
+      "n_margin_reduced": 16,
+      "n_flip": 0,
+      "n_pairs_both_flip": 0,
+      "n_pairs_any_flip": 0,
+      "median_fraction_of_swap": 0.011976556852459908,
+      "mean_fraction_of_swap": 0.011894049122929573,
+      "mean_absolute_logit_change": 0.07080979645252228,
+      "early_untouched_probability_error": 0.0,
+      "early_renormalization_probability_error": 1.1920928955078125e-07,
+      "head_edges": [
+        {
+          "layer": 11,
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "query": "colon",
+          "key": "digit",
+          "clean_mean": 0.025757603347301483,
+          "clean_min": 0.0003030684601981193,
+          "clean_max": 0.1128375455737114,
+          "intervened_max": 0.0
+        },
+        {
+          "layer": 12,
+          "heads": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "query": "answer",
+          "key": "colon",
+          "clean_mean": 0.008951205760240555,
+          "clean_min": 0.0011180108413100243,
+          "clean_max": 0.029663491994142532,
+          "intervened_max": 0.0
+        }
+      ],
+      "probability_checks": {
+        "11": {
+          "n_blocked": 64,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 2.980232238769531e-07
+        },
+        "12": {
+          "n_blocked": 64,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 4.76837158203125e-07
+        }
+      }
+    },
+    {
+      "condition": "digit_to_answer_L11_head0",
+      "n": 16,
+      "mean_margin_loss": -0.0023404359817504883,
+      "median_margin_loss": -0.002193450927734375,
+      "mean_margin_after": 3.854739189147949,
+      "n_margin_reduced": 0,
+      "n_flip": 0,
+      "n_pairs_both_flip": 0,
+      "n_pairs_any_flip": 0,
+      "median_fraction_of_swap": -0.00031825387850403786,
+      "mean_fraction_of_swap": -0.0003012686502188444,
+      "mean_absolute_logit_change": 0.0013772514648735523,
+      "early_untouched_probability_error": 0.0,
+      "early_renormalization_probability_error": 5.960464477539063e-08,
+      "head_edges": [
+        {
+          "layer": 11,
+          "heads": [
+            0
+          ],
+          "query": "answer",
+          "key": "digit",
+          "clean_mean": 0.002043291227892041,
+          "clean_min": 0.0010926098329946399,
+          "clean_max": 0.003820533398538828,
+          "intervened_max": 0.0
+        }
+      ],
+      "probability_checks": {
+        "11": {
+          "n_blocked": 16,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 2.980232238769531e-07
+        },
+        "12": {
+          "n_blocked": 0,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 4.76837158203125e-07
+        }
+      }
+    },
+    {
+      "condition": "digit_to_answer_L11_head1",
+      "n": 16,
+      "mean_margin_loss": -0.00047659873962402344,
+      "median_margin_loss": -0.00039005279541015625,
+      "mean_margin_after": 3.8528757095336914,
+      "n_margin_reduced": 0,
+      "n_flip": 0,
+      "n_pairs_both_flip": 0,
+      "n_pairs_any_flip": 0,
+      "median_fraction_of_swap": -4.786912177223712e-05,
+      "mean_fraction_of_swap": -6.0711066907970235e-05,
+      "mean_absolute_logit_change": 0.0005394468316808343,
+      "early_untouched_probability_error": 0.0,
+      "early_renormalization_probability_error": 1.7881393432617188e-07,
+      "head_edges": [
+        {
+          "layer": 11,
+          "heads": [
+            1
+          ],
+          "query": "answer",
+          "key": "digit",
+          "clean_mean": 0.000585698988288641,
+          "clean_min": 0.00020394960301928222,
+          "clean_max": 0.0016126055270433426,
+          "intervened_max": 0.0
+        }
+      ],
+      "probability_checks": {
+        "11": {
+          "n_blocked": 16,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 2.980232238769531e-07
+        },
+        "12": {
+          "n_blocked": 0,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 4.76837158203125e-07
+        }
+      }
+    },
+    {
+      "condition": "digit_to_answer_L11_head2",
+      "n": 16,
+      "mean_margin_loss": 1.300724744796753,
+      "median_margin_loss": 1.3317270278930664,
+      "mean_margin_after": 2.5516741275787354,
+      "n_margin_reduced": 16,
+      "n_flip": 1,
+      "n_pairs_both_flip": 0,
+      "n_pairs_any_flip": 1,
+      "median_fraction_of_swap": 0.16157644987106323,
+      "mean_fraction_of_swap": 0.17001736164093018,
+      "mean_absolute_logit_change": 0.40145736932754517,
+      "early_untouched_probability_error": 0.0,
+      "early_renormalization_probability_error": 5.960464477539063e-08,
+      "head_edges": [
+        {
+          "layer": 11,
+          "heads": [
+            2
+          ],
+          "query": "answer",
+          "key": "digit",
+          "clean_mean": 0.3845759928226471,
+          "clean_min": 0.23545654118061066,
+          "clean_max": 0.5351546406745911,
+          "intervened_max": 0.0
+        }
+      ],
+      "probability_checks": {
+        "11": {
+          "n_blocked": 16,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 2.980232238769531e-07
+        },
+        "12": {
+          "n_blocked": 0,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 4.76837158203125e-07
+        }
+      }
+    },
+    {
+      "condition": "digit_to_answer_L11_head3",
+      "n": 16,
+      "mean_margin_loss": -0.09682607650756836,
+      "median_margin_loss": -0.09114456176757812,
+      "mean_margin_after": 3.9492249488830566,
+      "n_margin_reduced": 0,
+      "n_flip": 0,
+      "n_pairs_both_flip": 0,
+      "n_pairs_any_flip": 0,
+      "median_fraction_of_swap": -0.011565538123250008,
+      "mean_fraction_of_swap": -0.012981964275240898,
+      "mean_absolute_logit_change": 0.12667499482631683,
+      "early_untouched_probability_error": 0.0,
+      "early_renormalization_probability_error": 1.1920928955078125e-07,
+      "head_edges": [
+        {
+          "layer": 11,
+          "heads": [
+            3
+          ],
+          "query": "answer",
+          "key": "digit",
+          "clean_mean": 0.08332367241382599,
+          "clean_min": 0.05018693581223488,
+          "clean_max": 0.1262328177690506,
+          "intervened_max": 0.0
+        }
+      ],
+      "probability_checks": {
+        "11": {
+          "n_blocked": 16,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 2.980232238769531e-07
+        },
+        "12": {
+          "n_blocked": 0,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 4.76837158203125e-07
+        }
+      }
+    },
+    {
+      "condition": "digit_to_answer_L12_head0",
+      "n": 16,
+      "mean_margin_loss": -0.013272285461425781,
+      "median_margin_loss": -0.004643440246582031,
+      "mean_margin_after": 3.865671157836914,
+      "n_margin_reduced": 4,
+      "n_flip": 0,
+      "n_pairs_both_flip": 0,
+      "n_pairs_any_flip": 0,
+      "median_fraction_of_swap": -0.0006233409512788057,
+      "mean_fraction_of_swap": -0.0016888822428882122,
+      "mean_absolute_logit_change": 0.034369487315416336,
+      "early_untouched_probability_error": 0.0,
+      "early_renormalization_probability_error": 1.1920928955078125e-07,
+      "head_edges": [
+        {
+          "layer": 12,
+          "heads": [
+            0
+          ],
+          "query": "answer",
+          "key": "digit",
+          "clean_mean": 0.0534534677863121,
+          "clean_min": 0.03711633384227753,
+          "clean_max": 0.07127709686756134,
+          "intervened_max": 0.0
+        }
+      ],
+      "probability_checks": {
+        "11": {
+          "n_blocked": 0,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 2.980232238769531e-07
+        },
+        "12": {
+          "n_blocked": 16,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 4.76837158203125e-07
+        }
+      }
+    },
+    {
+      "condition": "digit_to_answer_L12_head1",
+      "n": 16,
+      "mean_margin_loss": 1.1934008598327637,
+      "median_margin_loss": 1.2016639709472656,
+      "mean_margin_after": 2.6589980125427246,
+      "n_margin_reduced": 16,
+      "n_flip": 1,
+      "n_pairs_both_flip": 0,
+      "n_pairs_any_flip": 1,
+      "median_fraction_of_swap": 0.15201900899410248,
+      "mean_fraction_of_swap": 0.15625715255737305,
+      "mean_absolute_logit_change": 0.48124900460243225,
+      "early_untouched_probability_error": 0.0,
+      "early_renormalization_probability_error": 1.1920928955078125e-07,
+      "head_edges": [
+        {
+          "layer": 12,
+          "heads": [
+            1
+          ],
+          "query": "answer",
+          "key": "digit",
+          "clean_mean": 0.5794217586517334,
+          "clean_min": 0.5142020583152771,
+          "clean_max": 0.6757077574729919,
+          "intervened_max": 0.0
+        }
+      ],
+      "probability_checks": {
+        "11": {
+          "n_blocked": 0,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 2.980232238769531e-07
+        },
+        "12": {
+          "n_blocked": 16,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 4.76837158203125e-07
+        }
+      }
+    },
+    {
+      "condition": "digit_to_answer_L12_head2",
+      "n": 16,
+      "mean_margin_loss": -0.003139972686767578,
+      "median_margin_loss": -0.00287628173828125,
+      "mean_margin_after": 3.855538845062256,
+      "n_margin_reduced": 1,
+      "n_flip": 0,
+      "n_pairs_both_flip": 0,
+      "n_pairs_any_flip": 0,
+      "median_fraction_of_swap": -0.00039145833579823375,
+      "mean_fraction_of_swap": -0.0003998754546046257,
+      "mean_absolute_logit_change": 0.005553551018238068,
+      "early_untouched_probability_error": 0.0,
+      "early_renormalization_probability_error": 5.960464477539063e-08,
+      "head_edges": [
+        {
+          "layer": 12,
+          "heads": [
+            2
+          ],
+          "query": "answer",
+          "key": "digit",
+          "clean_mean": 0.011359105817973614,
+          "clean_min": 0.004685504827648401,
+          "clean_max": 0.0188041590154171,
+          "intervened_max": 0.0
+        }
+      ],
+      "probability_checks": {
+        "11": {
+          "n_blocked": 0,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 2.980232238769531e-07
+        },
+        "12": {
+          "n_blocked": 16,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 4.76837158203125e-07
+        }
+      }
+    },
+    {
+      "condition": "digit_to_answer_L12_head3",
+      "n": 16,
+      "mean_margin_loss": -0.002315521240234375,
+      "median_margin_loss": -0.008036613464355469,
+      "mean_margin_after": 3.8547143936157227,
+      "n_margin_reduced": 8,
+      "n_flip": 0,
+      "n_pairs_both_flip": 0,
+      "n_pairs_any_flip": 0,
+      "median_fraction_of_swap": -0.0009277966455556452,
+      "mean_fraction_of_swap": -0.0002457940427120775,
+      "mean_absolute_logit_change": 0.08085831999778748,
+      "early_untouched_probability_error": 0.0,
+      "early_renormalization_probability_error": 5.960464477539063e-08,
+      "head_edges": [
+        {
+          "layer": 12,
+          "heads": [
+            3
+          ],
+          "query": "answer",
+          "key": "digit",
+          "clean_mean": 0.07951288670301437,
+          "clean_min": 0.04017827659845352,
+          "clean_max": 0.12291482836008072,
+          "intervened_max": 0.0
+        }
+      ],
+      "probability_checks": {
+        "11": {
+          "n_blocked": 0,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 2.980232238769531e-07
+        },
+        "12": {
+          "n_blocked": 16,
+          "blocked_prob_absmax": 0.0,
+          "valid_query_row_sum_max_error": 4.76837158203125e-07
+        }
+      }
+    }
+  ]
+}

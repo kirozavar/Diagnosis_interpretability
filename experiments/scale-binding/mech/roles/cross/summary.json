@@ -1,0 +1,47 @@
+{
+  "matcher": [
+    17,
+    2
+  ],
+  "writer": [
+    16,
+    3
+  ],
+  "qk": {
+    "enen": {
+      "native_gap": 0.675352702382952,
+      "zero_rope_gap": 0.6961936522275209,
+      "common_lag_gap": 0.6702288161031902
+    },
+    "enbg": {
+      "native_gap": 1.1403719242662191,
+      "zero_rope_gap": 1.1350811515003443,
+      "common_lag_gap": 1.1216256860643625
+    },
+    "bgen": {
+      "native_gap": 0.5308633767999709,
+      "zero_rope_gap": 0.5350426447112113,
+      "common_lag_gap": 0.5055798543617129
+    },
+    "bgbg": {
+      "native_gap": 0.9801686466671526,
+      "zero_rope_gap": 1.0020820191130042,
+      "common_lag_gap": 0.9777011228725314
+    }
+  },
+  "owner_gap": {
+    "en": {
+      "mean_owner_gap": 0.00830962194595486,
+      "mean_name_swap_key_signal": 0.12334167957305908,
+      "pearson": -0.0027090142351111814,
+      "n_cases": 16
+    },
+    "bg": {
+      "mean_owner_gap": 0.03121516073588282,
+      "mean_name_swap_key_signal": 0.09219461679458618,
+      "pearson": -0.08598085030047575,
+      "n_cases": 16
+    }
+  },
+  "owner_cross_lang_cos_mean": 0.9056742452085018
+}

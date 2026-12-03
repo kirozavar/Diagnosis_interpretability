@@ -1,0 +1,66 @@
+{
+  "checkpoint": "google/gemma-3-1b-pt weights via pinned public mirror; hash audited separately",
+  "dtype": "bfloat16",
+  "layers": 26,
+  "query_heads": 4,
+  "kv_heads": 1,
+  "head_dim": 256,
+  "hidden_size": 1152,
+  "layer_types": [
+    "sliding_attention",
+    "sliding_attention",
+    "sliding_attention",
+    "sliding_attention",
+    "sliding_attention",
+    "full_attention",
+    "sliding_attention",
+    "sliding_attention",
+    "sliding_attention",
+    "sliding_attention",
+    "sliding_attention",
+    "full_attention",
+    "sliding_attention",
+    "sliding_attention",
+    "sliding_attention",
+    "sliding_attention",
+    "sliding_attention",
+    "full_attention",
+    "sliding_attention",
+    "sliding_attention",
+    "sliding_attention",
+    "sliding_attention",
+    "sliding_attention",
+    "full_attention",
+    "sliding_attention",
+    "sliding_attention"
+  ],
+  "greedy": true,
+  "max_new_tokens": 10,
+  "audited_languages_shots": [
+    [
+      "bg",
+      0
+    ],
+    [
+      "bg",
+      3
+    ],
+    [
+      "en",
+      0
+    ],
+    [
+      "en",
+      3
+    ]
+  ],
+  "batch_standalone_top_token_equal": 4,
+  "batch_standalone_probe_logit_max_abs_difference": 0.125,
+  "shared_prefix_tokens": {
+    "('en', 0)": 44,
+    "('en', 3)": 151,
+    "('bg', 0)": 60,
+    "('bg', 3)": 244
+  },
+  "n_prompts": 1696
+}

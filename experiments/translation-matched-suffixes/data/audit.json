@@ -1,0 +1,1074 @@
+{
+  "n_prompts": 1248,
+  "n_notes": 624,
+  "n_distinct_bare_notes": 48,
+  "selection": "Retain order = digit_order XOR parity(global frame index), original frame IDs 0–7 and fresh 8–11.",
+  "token_insert_and_name_query_peers_verified": true,
+  "key_peers_separate": false,
+  "key_peers_in_primary": false,
+  "semantic_check": "Drafted for equivalent propositions across languages; not independently human/native-vetted.",
+  "phrases": [
+    {
+      "id": "n06_copy",
+      "cue_shift": 6,
+      "category": "neutral",
+      "en": {
+        "suffix": " There is also a copy.",
+        "token_ids": [
+          2085,
+          563,
+          992,
+          496,
+          4865,
+          236761
+        ],
+        "tokens": [
+          "▁There",
+          "▁is",
+          "▁also",
+          "▁a",
+          "▁copy",
+          "."
+        ]
+      },
+      "bg": {
+        "suffix": " Има и копие.",
+        "token_ids": [
+          5752,
+          2057,
+          1079,
+          63399,
+          236815,
+          236761
+        ],
+        "tokens": [
+          "▁И",
+          "ма",
+          "▁и",
+          "▁копи",
+          "е",
+          "."
+        ]
+      }
+    },
+    {
+      "id": "n06_folder",
+      "cue_shift": 6,
+      "category": "neutral",
+      "en": {
+        "suffix": " The folder is over there.",
+        "token_ids": [
+          669,
+          11709,
+          563,
+          1024,
+          993,
+          236761
+        ],
+        "tokens": [
+          "▁The",
+          "▁folder",
+          "▁is",
+          "▁over",
+          "▁there",
+          "."
+        ]
+      },
+      "bg": {
+        "suffix": " Папката е там.",
+        "token_ids": [
+          20203,
+          236877,
+          64505,
+          3053,
+          28456,
+          236761
+        ],
+        "tokens": [
+          "▁Па",
+          "п",
+          "ката",
+          "▁е",
+          "▁там",
+          "."
+        ]
+      }
+    },
+    {
+      "id": "c06_breath",
+      "cue_shift": 6,
+      "category": "clinical",
+      "en": {
+        "suffix": " The patient is breathing calmly.",
+        "token_ids": [
+          669,
+          6213,
+          563,
+          25638,
+          88505,
+          236761
+        ],
+        "tokens": [
+          "▁The",
+          "▁patient",
+          "▁is",
+          "▁breathing",
+          "▁calmly",
+          "."
+        ]
+      },
+      "bg": {
+        "suffix": " Дишането е спокойно.",
+        "token_ids": [
+          45259,
+          6193,
+          113478,
+          3053,
+          213479,
+          236761
+        ],
+        "tokens": [
+          "▁Ди",
+          "ша",
+          "нето",
+          "▁е",
+          "▁спокойно",
+          "."
+        ]
+      }
+    },
+    {
+      "id": "c06_cough",
+      "cue_shift": 6,
+      "category": "clinical",
+      "en": {
+        "suffix": " The patient has no cough.",
+        "token_ids": [
+          669,
+          6213,
+          815,
+          951,
+          44245,
+          236761
+        ],
+        "tokens": [
+          "▁The",
+          "▁patient",
+          "▁has",
+          "▁no",
+          "▁cough",
+          "."
+        ]
+      },
+      "bg": {
+        "suffix": " Няма кашлица.",
+        "token_ids": [
+          217026,
+          2057,
+          2475,
+          38238,
+          7484,
+          236761
+        ],
+        "tokens": [
+          "▁Ня",
+          "ма",
+          "▁ка",
+          "шли",
+          "ца",
+          "."
+        ]
+      }
+    },
+    {
+      "id": "n13_copy",
+      "cue_shift": 13,
+      "category": "neutral",
+      "en": {
+        "suffix": " A copy of the document has been kept in the archival records.",
+        "token_ids": [
+          562,
+          4865,
+          529,
+          506,
+          2354,
+          815,
+          1010,
+          7953,
+          528,
+          506,
+          83691,
+          8735,
+          236761
+        ],
+        "tokens": [
+          "▁A",
+          "▁copy",
+          "▁of",
+          "▁the",
+          "▁document",
+          "▁has",
+          "▁been",
+          "▁kept",
+          "▁in",
+          "▁the",
+          "▁archival",
+          "▁records",
+          "."
+        ]
+      },
+      "bg": {
+        "suffix": " Копие от документа е запазено в архива.",
+        "token_ids": [
+          13123,
+          4344,
+          236815,
+          2990,
+          67631,
+          3053,
+          59712,
+          13830,
+          924,
+          909,
+          50680,
+          1232,
+          236761
+        ],
+        "tokens": [
+          "▁Ко",
+          "пи",
+          "е",
+          "▁от",
+          "▁документа",
+          "▁е",
+          "▁запа",
+          "зе",
+          "но",
+          "▁в",
+          "▁архи",
+          "ва",
+          "."
+        ]
+      }
+    },
+    {
+      "id": "n13_entry",
+      "cue_shift": 13,
+      "category": "neutral",
+      "en": {
+        "suffix": " The document has now been entered into the records in the archive.",
+        "token_ids": [
+          669,
+          2354,
+          815,
+          1492,
+          1010,
+          10708,
+          1131,
+          506,
+          8735,
+          528,
+          506,
+          33563,
+          236761
+        ],
+        "tokens": [
+          "▁The",
+          "▁document",
+          "▁has",
+          "▁now",
+          "▁been",
+          "▁entered",
+          "▁into",
+          "▁the",
+          "▁records",
+          "▁in",
+          "▁the",
+          "▁archive",
+          "."
+        ]
+      },
+      "bg": {
+        "suffix": " Документът вече е вписан в архива.",
+        "token_ids": [
+          21359,
+          3115,
+          20063,
+          40699,
+          78403,
+          3053,
+          909,
+          17248,
+          236822,
+          909,
+          50680,
+          1232,
+          236761
+        ],
+        "tokens": [
+          "▁До",
+          "ку",
+          "мент",
+          "ът",
+          "▁вече",
+          "▁е",
+          "▁в",
+          "писа",
+          "н",
+          "▁в",
+          "▁архи",
+          "ва",
+          "."
+        ]
+      }
+    },
+    {
+      "id": "c13_pulse",
+      "cue_shift": 13,
+      "category": "clinical",
+      "en": {
+        "suffix": " The pulse has been mentioned in a separate note in the record.",
+        "token_ids": [
+          669,
+          18479,
+          815,
+          1010,
+          6950,
+          528,
+          496,
+          7732,
+          5433,
+          528,
+          506,
+          3423,
+          236761
+        ],
+        "tokens": [
+          "▁The",
+          "▁pulse",
+          "▁has",
+          "▁been",
+          "▁mentioned",
+          "▁in",
+          "▁a",
+          "▁separate",
+          "▁note",
+          "▁in",
+          "▁the",
+          "▁record",
+          "."
+        ]
+      },
+      "bg": {
+        "suffix": " В отделен запис е споменат пулсът.",
+        "token_ids": [
+          3122,
+          30878,
+          5993,
+          37492,
+          236843,
+          3053,
+          11394,
+          47540,
+          236827,
+          225055,
+          236843,
+          40699,
+          236761
+        ],
+        "tokens": [
+          "▁В",
+          "▁отде",
+          "лен",
+          "▁запи",
+          "с",
+          "▁е",
+          "▁спо",
+          "мена",
+          "т",
+          "▁пул",
+          "с",
+          "ът",
+          "."
+        ]
+      }
+    },
+    {
+      "id": "c13_breath",
+      "cue_shift": 13,
+      "category": "clinical",
+      "en": {
+        "suffix": " The patient is breathing calmly and shows no visible signs of effort.",
+        "token_ids": [
+          669,
+          6213,
+          563,
+          25638,
+          88505,
+          532,
+          3831,
+          951,
+          11325,
+          11005,
+          529,
+          4514,
+          236761
+        ],
+        "tokens": [
+          "▁The",
+          "▁patient",
+          "▁is",
+          "▁breathing",
+          "▁calmly",
+          "▁and",
+          "▁shows",
+          "▁no",
+          "▁visible",
+          "▁signs",
+          "▁of",
+          "▁effort",
+          "."
+        ]
+      },
+      "bg": {
+        "suffix": " Пациентът диша спокойно, без видимо усилие.",
+        "token_ids": [
+          20203,
+          2285,
+          9799,
+          40699,
+          9686,
+          6193,
+          213479,
+          236764,
+          15272,
+          196162,
+          133154,
+          236815,
+          236761
+        ],
+        "tokens": [
+          "▁Па",
+          "ци",
+          "ент",
+          "ът",
+          "▁ди",
+          "ша",
+          "▁спокойно",
+          ",",
+          "▁без",
+          "▁видимо",
+          "▁усили",
+          "е",
+          "."
+        ]
+      }
+    },
+    {
+      "id": "n20_folder",
+      "cue_shift": 20,
+      "category": "neutral",
+      "en": {
+        "suffix": " After the check, the member of staff has left the document in the folder and saved a copy.",
+        "token_ids": [
+          4210,
+          506,
+          2426,
+          236764,
+          506,
+          4374,
+          529,
+          4698,
+          815,
+          2378,
+          506,
+          2354,
+          528,
+          506,
+          11709,
+          532,
+          10683,
+          496,
+          4865,
+          236761
+        ],
+        "tokens": [
+          "▁After",
+          "▁the",
+          "▁check",
+          ",",
+          "▁the",
+          "▁member",
+          "▁of",
+          "▁staff",
+          "▁has",
+          "▁left",
+          "▁the",
+          "▁document",
+          "▁in",
+          "▁the",
+          "▁folder",
+          "▁and",
+          "▁saved",
+          "▁a",
+          "▁copy",
+          "."
+        ]
+      },
+      "bg": {
+        "suffix": " След проверката служителят е оставил документа в папката и е запазил копие.",
+        "token_ids": [
+          161238,
+          59899,
+          64505,
+          126982,
+          16686,
+          236827,
+          3053,
+          18747,
+          98697,
+          67631,
+          909,
+          187213,
+          64505,
+          1079,
+          3053,
+          59712,
+          177832,
+          63399,
+          236815,
+          236761
+        ],
+        "tokens": [
+          "▁След",
+          "▁провер",
+          "ката",
+          "▁служи",
+          "теля",
+          "т",
+          "▁е",
+          "▁оста",
+          "вил",
+          "▁документа",
+          "▁в",
+          "▁пап",
+          "ката",
+          "▁и",
+          "▁е",
+          "▁запа",
+          "зил",
+          "▁копи",
+          "е",
+          "."
+        ]
+      }
+    },
+    {
+      "id": "n20_archive",
+      "cue_shift": 20,
+      "category": "neutral",
+      "en": {
+        "suffix": " The member of staff has saved a copy in the archive and has then put the original document away.",
+        "token_ids": [
+          669,
+          4374,
+          529,
+          4698,
+          815,
+          10683,
+          496,
+          4865,
+          528,
+          506,
+          33563,
+          532,
+          815,
+          1299,
+          2247,
+          506,
+          3303,
+          2354,
+          3121,
+          236761
+        ],
+        "tokens": [
+          "▁The",
+          "▁member",
+          "▁of",
+          "▁staff",
+          "▁has",
+          "▁saved",
+          "▁a",
+          "▁copy",
+          "▁in",
+          "▁the",
+          "▁archive",
+          "▁and",
+          "▁has",
+          "▁then",
+          "▁put",
+          "▁the",
+          "▁original",
+          "▁document",
+          "▁away",
+          "."
+        ]
+      },
+      "bg": {
+        "suffix": " Служителят е запазил копие в архива и после е прибрал оригинала.",
+        "token_ids": [
+          142955,
+          3865,
+          16686,
+          236827,
+          3053,
+          59712,
+          177832,
+          63399,
+          236815,
+          909,
+          50680,
+          1232,
+          1079,
+          13318,
+          3053,
+          2994,
+          14472,
+          236853,
+          155798,
+          236761
+        ],
+        "tokens": [
+          "▁Слу",
+          "жи",
+          "теля",
+          "т",
+          "▁е",
+          "▁запа",
+          "зил",
+          "▁копи",
+          "е",
+          "▁в",
+          "▁архи",
+          "ва",
+          "▁и",
+          "▁после",
+          "▁е",
+          "▁при",
+          "бра",
+          "л",
+          "▁оригинала",
+          "."
+        ]
+      }
+    },
+    {
+      "id": "c20_pulse",
+      "cue_shift": 20,
+      "category": "clinical",
+      "en": {
+        "suffix": " At the time of the clinical examination, the pulse is regular and the patient continues to breathe calmly.",
+        "token_ids": [
+          2640,
+          506,
+          990,
+          529,
+          506,
+          9737,
+          12644,
+          236764,
+          506,
+          18479,
+          563,
+          4841,
+          532,
+          506,
+          6213,
+          9885,
+          531,
+          38893,
+          88505,
+          236761
+        ],
+        "tokens": [
+          "▁At",
+          "▁the",
+          "▁time",
+          "▁of",
+          "▁the",
+          "▁clinical",
+          "▁examination",
+          ",",
+          "▁the",
+          "▁pulse",
+          "▁is",
+          "▁regular",
+          "▁and",
+          "▁the",
+          "▁patient",
+          "▁continues",
+          "▁to",
+          "▁breathe",
+          "▁calmly",
+          "."
+        ]
+      },
+      "bg": {
+        "suffix": " При прегледа пулсът е равномерен, а дишането остава спокойно.",
+        "token_ids": [
+          15745,
+          4349,
+          90092,
+          1658,
+          225055,
+          236843,
+          40699,
+          3053,
+          59213,
+          2648,
+          17311,
+          236764,
+          1943,
+          9686,
+          6193,
+          113478,
+          18747,
+          1232,
+          213479,
+          236761
+        ],
+        "tokens": [
+          "▁При",
+          "▁пре",
+          "гле",
+          "да",
+          "▁пул",
+          "с",
+          "ът",
+          "▁е",
+          "▁равно",
+          "ме",
+          "рен",
+          ",",
+          "▁а",
+          "▁ди",
+          "ша",
+          "нето",
+          "▁оста",
+          "ва",
+          "▁спокойно",
+          "."
+        ]
+      }
+    },
+    {
+      "id": "c20_conscious",
+      "cue_shift": 20,
+      "category": "clinical",
+      "en": {
+        "suffix": " The patient is fully conscious and is breathing in a calm manner, without showing visible signs of effort.",
+        "token_ids": [
+          669,
+          6213,
+          563,
+          6340,
+          17565,
+          532,
+          563,
+          25638,
+          528,
+          496,
+          16680,
+          8155,
+          236764,
+          2180,
+          6807,
+          11325,
+          11005,
+          529,
+          4514,
+          236761
+        ],
+        "tokens": [
+          "▁The",
+          "▁patient",
+          "▁is",
+          "▁fully",
+          "▁conscious",
+          "▁and",
+          "▁is",
+          "▁breathing",
+          "▁in",
+          "▁a",
+          "▁calm",
+          "▁manner",
+          ",",
+          "▁without",
+          "▁showing",
+          "▁visible",
+          "▁signs",
+          "▁of",
+          "▁effort",
+          "."
+        ]
+      },
+      "bg": {
+        "suffix": " Пациентът е в ясно съзнание и диша спокойно, без видимо усилие.",
+        "token_ids": [
+          20203,
+          2285,
+          9799,
+          40699,
+          3053,
+          909,
+          197967,
+          21043,
+          9318,
+          2759,
+          1079,
+          9686,
+          6193,
+          213479,
+          236764,
+          15272,
+          196162,
+          133154,
+          236815,
+          236761
+        ],
+        "tokens": [
+          "▁Па",
+          "ци",
+          "ент",
+          "ът",
+          "▁е",
+          "▁в",
+          "▁ясно",
+          "▁съ",
+          "зна",
+          "ние",
+          "▁и",
+          "▁ди",
+          "ша",
+          "▁спокойно",
+          ",",
+          "▁без",
+          "▁видимо",
+          "▁усили",
+          "е",
+          "."
+        ]
+      }
+    }
+  ],
+  "cells": [
+    {
+      "lang": "bg",
+      "arm": "bare",
+      "n_prompts": 48,
+      "n_notes": 24,
+      "cue_shift": 0,
+      "category": "bare"
+    },
+    {
+      "lang": "bg",
+      "arm": "c06_breath",
+      "n_prompts": 48,
+      "n_notes": 24,
+      "cue_shift": 6,
+      "category": "clinical"
+    },
+    {
+      "lang": "bg",
+      "arm": "c06_cough",
+      "n_prompts": 48,
+      "n_notes": 24,
+      "cue_shift": 6,
+      "category": "clinical"
+    },
+    {
+      "lang": "bg",
+      "arm": "c13_breath",
+      "n_prompts": 48,
+      "n_notes": 24,
+      "cue_shift": 13,
+      "category": "clinical"
+    },
+    {
+      "lang": "bg",
+      "arm": "c13_pulse",
+      "n_prompts": 48,
+      "n_notes": 24,
+      "cue_shift": 13,
+      "category": "clinical"
+    },
+    {
+      "lang": "bg",
+      "arm": "c20_conscious",
+      "n_prompts": 48,
+      "n_notes": 24,
+      "cue_shift": 20,
+      "category": "clinical"
+    },
+    {
+      "lang": "bg",
+      "arm": "c20_pulse",
+      "n_prompts": 48,
+      "n_notes": 24,
+      "cue_shift": 20,
+      "category": "clinical"
+    },
+    {
+      "lang": "bg",
+      "arm": "n06_copy",
+      "n_prompts": 48,
+      "n_notes": 24,
+      "cue_shift": 6,
+      "category": "neutral"
+    },
+    {
+      "lang": "bg",
+      "arm": "n06_folder",
+      "n_prompts": 48,
+      "n_notes": 24,
+      "cue_shift": 6,
+      "category": "neutral"
+    },
+    {
+      "lang": "bg",
+      "arm": "n13_copy",
+      "n_prompts": 48,
+      "n_notes": 24,
+      "cue_shift": 13,
+      "category": "neutral"
+    },
+    {
+      "lang": "bg",
+      "arm": "n13_entry",
+      "n_prompts": 48,
+      "n_notes": 24,
+      "cue_shift": 13,
+      "category": "neutral"
+    },
+    {
+      "lang": "bg",
+      "arm": "n20_archive",
+      "n_prompts": 48,
+      "n_notes": 24,
+      "cue_shift": 20,
+      "category": "neutral"
+    },
+    {
+      "lang": "bg",
+      "arm": "n20_folder",
+      "n_prompts": 48,
+      "n_notes": 24,
+      "cue_shift": 20,
+      "category": "neutral"
+    },
+    {
+      "lang": "en",
+      "arm": "bare",
+      "n_prompts": 48,
+      "n_notes": 24,
+      "cue_shift": 0,
+      "category": "bare"
+    },
+    {
+      "lang": "en",
+      "arm": "c06_breath",
+      "n_prompts": 48,
+      "n_notes": 24,
+      "cue_shift": 6,
+      "category": "clinical"
+    },
+    {
+      "lang": "en",
+      "arm": "c06_cough",
+      "n_prompts": 48,
+      "n_notes": 24,
+      "cue_shift": 6,
+      "category": "clinical"
+    },
+    {
+      "lang": "en",
+      "arm": "c13_breath",
+      "n_prompts": 48,
+      "n_notes": 24,
+      "cue_shift": 13,
+      "category": "clinical"
+    },
+    {
+      "lang": "en",
+      "arm": "c13_pulse",
+      "n_prompts": 48,
+      "n_notes": 24,
+      "cue_shift": 13,
+      "category": "clinical"
+    },
+    {
+      "lang": "en",
+      "arm": "c20_conscious",
+      "n_prompts": 48,
+      "n_notes": 24,
+      "cue_shift": 20,
+      "category": "clinical"
+    },
+    {
+      "lang": "en",
+      "arm": "c20_pulse",
+      "n_prompts": 48,
+      "n_notes": 24,
+      "cue_shift": 20,
+      "category": "clinical"
+    },
+    {
+      "lang": "en",
+      "arm": "n06_copy",
+      "n_prompts": 48,
+      "n_notes": 24,
+      "cue_shift": 6,
+      "category": "neutral"
+    },
+    {
+      "lang": "en",
+      "arm": "n06_folder",
+      "n_prompts": 48,
+      "n_notes": 24,
+      "cue_shift": 6,
+      "category": "neutral"
+    },
+    {
+      "lang": "en",
+      "arm": "n13_copy",
+      "n_prompts": 48,
+      "n_notes": 24,
+      "cue_shift": 13,
+      "category": "neutral"
+    },
+    {
+      "lang": "en",
+      "arm": "n13_entry",
+      "n_prompts": 48,
+      "n_notes": 24,
+      "cue_shift": 13,
+      "category": "neutral"
+    },
+    {
+      "lang": "en",
+      "arm": "n20_archive",
+      "n_prompts": 48,
+      "n_notes": 24,
+      "cue_shift": 20,
+      "category": "neutral"
+    },
+    {
+      "lang": "en",
+      "arm": "n20_folder",
+      "n_prompts": 48,
+      "n_notes": 24,
+      "cue_shift": 20,
+      "category": "neutral"
+    }
+  ]
+}

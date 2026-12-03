@@ -1,0 +1,16 @@
+{
+  "hook": "/model/layers.9/Add_1_output_0",
+  "unique_cases": 20,
+  "language_notes": 40,
+  "model_inputs": 80,
+  "duration_tokens_full": 200,
+  "all_aligned_lexical_suffix_tokens": {
+    "bg": 222,
+    "en": 144
+  },
+  "aligned_unchanged_prefix_tokens": 594,
+  "prefix_max_abs_sae_difference": 0.0,
+  "prefix_active_state_flips": 0,
+  "total_tokens_including_bos": 2444,
+  "nonzero_sae_values": 155184
+}

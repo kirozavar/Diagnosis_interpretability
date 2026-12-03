@@ -1,0 +1,15 @@
+{
+  "pinned_gate_correct": {
+    "en": 10,
+    "bg": 10
+  },
+  "slot": 1,
+  "n": 32,
+  "path": "Fixed clean L17H2 answer Q, replace only L16H3 outputs (pre-W_O) at two digits with same requested drug spelling and opposite note drug order; recompute digit keys; score actual relative rotations.",
+  "exact_noop": true,
+  "archive_recheck_max_abs": {
+    "native_deviation": 0.012269973754882812,
+    "swap_deviation": 0.0674811601638794,
+    "h3_deviation": 0.03546786308288574
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "setting": "true greedy from unchanged raw prompt; intervention only at naturally produced standalone answer space",
+  "space_cache_logit_max_abs_difference": 1.1444091796875e-05,
+  "audited_lang_arms": [
+    "en:1.0/1.0",
+    "en:1.0/0.5",
+    "en:3.0/1.0",
+    "en:3.0/0.5",
+    "bg:1.0/1.0",
+    "bg:1.0/0.5",
+    "bg:3.0/1.0",
+    "bg:3.0/0.5"
+  ],
+  "inputs": 304,
+  "arms": [
+    [
+      1.0,
+      1.0
+    ],
+    [
+      1.0,
+      0.5
+    ],
+    [
+      3.0,
+      1.0
+    ],
+    [
+      3.0,
+      0.5
+    ]
+  ]
+}

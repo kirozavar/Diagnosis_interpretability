@@ -1,0 +1,185 @@
+{
+  "conditions": {
+    "en": {
+      "A": {
+        "n_notes": 32,
+        "mean_owner_mass": 0.22481024265289307,
+        "mean_rival_mass": 0.0,
+        "ov_cos": 0.47056777123361826,
+        "median_ov_cos": 0.4798772633075714,
+        "mean_name_only_norm_ratio": 0.5412483774125576,
+        "first_key_swap": {
+          "clean": 0.5131330657750368,
+          "remove_names": 0.08647013462905306,
+          "remove_owner": 0.08647013462905306,
+          "remove_rival": 0.5131331165321171,
+          "replay_decomposition": 0.5131331165321171,
+          "only_names_no_other": 0.5943698971532285,
+          "insert_owner_at_10pct": 0.2912922843825072,
+          "insert_rival_at_10pct": -0.138963294448331
+        },
+        "both_key_swap": {
+          "clean": 1.08620385825634,
+          "remove_names": 0.6595409368164837,
+          "remove_owner": 0.6595409368164837,
+          "remove_rival": 1.0862039141356945,
+          "replay_decomposition": 1.0862039141356945,
+          "only_names_no_other": 1.1674406928941607,
+          "insert_owner_at_10pct": 0.8643630803562701,
+          "insert_rival_at_10pct": 0.43410750199109316
+        },
+        "role_matrix_10pct_fixed_query": [
+          [
+            0.20858708024024963,
+            0.00253257155418396
+          ],
+          [
+            -0.07084345817565918,
+            0.22250217199325562
+          ]
+        ],
+        "local_first_score_additivity_abs_mean": 8.344650268554688e-07,
+        "role_matrix_mean_same_minus_other": 0.24970006942749023,
+        "fixed_query_first_key_additive_prediction": 0.5131331165321171,
+        "fixed_query_first_key_additive_mean_residual": -5.075708031654358e-08
+      },
+      "C": {
+        "n_notes": 32,
+        "mean_owner_mass": 0.12202906934544444,
+        "mean_rival_mass": 0.08973674196749926,
+        "ov_cos": 0.473086548037827,
+        "median_ov_cos": 0.4667717069387436,
+        "mean_name_only_norm_ratio": 0.43951150495558977,
+        "first_key_swap": {
+          "clean": 0.04076073970645666,
+          "remove_names": -0.00074339761340525,
+          "remove_owner": -0.21203911025077105,
+          "remove_rival": 0.25018561829347163,
+          "replay_decomposition": 0.04076072672614828,
+          "only_names_no_other": 0.052093615144258365,
+          "insert_owner_at_10pct": 0.2095148228108883,
+          "insert_rival_at_10pct": -0.23572400165721774
+        },
+        "both_key_swap": {
+          "clean": 0.06185503088636324,
+          "remove_names": 0.02035089349374175,
+          "remove_owner": -0.19094481854699552,
+          "remove_rival": 0.2712799090659246,
+          "replay_decomposition": 0.06185501778963953,
+          "only_names_no_other": 0.07318790652789176,
+          "insert_owner_at_10pct": 0.23060911503853276,
+          "insert_rival_at_10pct": -0.21462970867287368
+        },
+        "role_matrix_10pct_fixed_query": [
+          [
+            0.21161070466041565,
+            0.019545793533325195
+          ],
+          [
+            -0.11039221286773682,
+            0.18380677700042725
+          ]
+        ],
+        "local_first_score_additivity_abs_mean": 0.020288169384002686,
+        "role_matrix_mean_same_minus_other": 0.24313195049762726,
+        "fixed_query_first_key_additive_prediction": 0.03888990565610584,
+        "fixed_query_first_key_additive_mean_residual": 0.0018708340503508225
+      }
+    },
+    "bg": {
+      "A": {
+        "n_notes": 32,
+        "mean_owner_mass": 0.21756562776863575,
+        "mean_rival_mass": 0.0,
+        "ov_cos": 0.4261114578694105,
+        "median_ov_cos": 0.42482082545757294,
+        "mean_name_only_norm_ratio": 0.4738687891513109,
+        "first_key_swap": {
+          "clean": 0.25263013457879424,
+          "remove_names": 0.02196417559753172,
+          "remove_owner": 0.02196417559753172,
+          "remove_rival": 0.2526301280595362,
+          "replay_decomposition": 0.2526301280595362,
+          "only_names_no_other": 0.2953012939542532,
+          "insert_owner_at_10pct": 0.13316930131986737,
+          "insert_rival_at_10pct": -0.12536531081423163
+        },
+        "both_key_swap": {
+          "clean": 0.5019328943453729,
+          "remove_names": 0.2712669325992465,
+          "remove_owner": 0.2712669325992465,
+          "remove_rival": 0.5019328882917762,
+          "replay_decomposition": 0.5019328882917762,
+          "only_names_no_other": 0.5446040532551706,
+          "insert_owner_at_10pct": 0.3824720592238009,
+          "insert_rival_at_10pct": 0.12393744848668575
+        },
+        "role_matrix_10pct_fixed_query": [
+          [
+            0.23588153719902039,
+            0.11023604869842529
+          ],
+          [
+            0.04365271329879761,
+            0.21373304724693298
+          ]
+        ],
+        "local_first_score_additivity_abs_mean": 8.940696716308594e-07,
+        "role_matrix_mean_same_minus_other": 0.14786291122436523,
+        "fixed_query_first_key_additive_prediction": 0.2526301280595362,
+        "fixed_query_first_key_additive_mean_residual": 6.51925802230835e-09
+      },
+      "C": {
+        "n_notes": 32,
+        "mean_owner_mass": 0.09909774700645357,
+        "mean_rival_mass": 0.07725111104082316,
+        "ov_cos": 0.5983947888016701,
+        "median_ov_cos": 0.5962313413619995,
+        "mean_name_only_norm_ratio": 0.3584523117169738,
+        "first_key_swap": {
+          "clean": 0.01053825265262276,
+          "remove_names": -0.00456061732256785,
+          "remove_owner": -0.1409012480871752,
+          "remove_rival": 0.14532649121247232,
+          "replay_decomposition": 0.010538230882957578,
+          "only_names_no_other": 0.012048084754496813,
+          "insert_owner_at_10pct": 0.14457945036701858,
+          "insert_rival_at_10pct": -0.18174499203450978
+        },
+        "both_key_swap": {
+          "clean": 0.006035673402948305,
+          "remove_names": -0.009063196324859746,
+          "remove_owner": -0.14540382649283856,
+          "remove_rival": 0.1408239129523281,
+          "replay_decomposition": 0.006035652098944411,
+          "only_names_no_other": 0.007545505912275985,
+          "insert_owner_at_10pct": 0.14007687149569392,
+          "insert_rival_at_10pct": -0.18624757061479613
+        },
+        "role_matrix_10pct_fixed_query": [
+          [
+            0.2523709833621979,
+            0.1031130850315094
+          ],
+          [
+            -0.028875529766082764,
+            0.19422945380210876
+          ]
+        ],
+        "local_first_score_additivity_abs_mean": 0.02639468014240265,
+        "role_matrix_mean_same_minus_other": 0.18618144094944,
+        "fixed_query_first_key_additive_prediction": 0.00898586044786498,
+        "fixed_query_first_key_additive_mean_residual": 0.0015523922047577798
+      }
+    }
+  },
+  "audit": {
+    "weighted_head_abs_error": 9.5367431640625e-07,
+    "output_proj_max_abs_error": 4.291534423828125e-06,
+    "L11_QK_max_abs_error": 2.86102294921875e-06,
+    "non_focal_key_max_error": 0,
+    "recomputed_full_write_key_abs_error": 9.5367431640625e-06,
+    "num_KV_heads": 1
+  },
+  "matrix_definition": "Rows written owner/rival; columns clean query for owner/rival; score change at first key. Baseline subtracts both name writes; other attention-weighted values stay fixed. All interventions recompute the full L10 block tail and L11 key pipeline."
+}

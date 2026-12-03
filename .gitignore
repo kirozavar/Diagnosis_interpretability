@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.onnx
+*.onnx.data
+*.safetensors
+*.pt
+*.pth
+*.bin
+.env
+.env.*

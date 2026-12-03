@@ -1,0 +1,98 @@
+{
+  "L11H0": {
+    "pairs": 32,
+    "target_digit_top_count": 38,
+    "target_vs_rival_wins": 42,
+    "both_query_directions_top_correct": 7,
+    "mean_relative_qk_shift_when_changing_target": 0.1447075672235168,
+    "positive_relative_qk_shift_pairs": 32,
+    "mean_paired_qk_shift_when_both_greedy_first_digits_correct": 0.19350567712005237,
+    "n_queries_preferring_earlier_digit": 41,
+    "n_queries_preferring_later_digit": 23,
+    "mean_probability_to_either_candidate_digit": 0.004332430260546971
+  },
+  "L11H1": {
+    "pairs": 32,
+    "target_digit_top_count": 38,
+    "target_vs_rival_wins": 42,
+    "both_query_directions_top_correct": 7,
+    "mean_relative_qk_shift_when_changing_target": 0.47860925533145193,
+    "positive_relative_qk_shift_pairs": 32,
+    "mean_paired_qk_shift_when_both_greedy_first_digits_correct": 0.5852030176126392,
+    "n_queries_preferring_earlier_digit": 33,
+    "n_queries_preferring_later_digit": 31,
+    "mean_probability_to_either_candidate_digit": 0.0008162423589510581
+  },
+  "L11H2": {
+    "pairs": 32,
+    "target_digit_top_count": 38,
+    "target_vs_rival_wins": 42,
+    "both_query_directions_top_correct": 7,
+    "mean_relative_qk_shift_when_changing_target": 1.4477862427974224,
+    "positive_relative_qk_shift_pairs": 32,
+    "mean_paired_qk_shift_when_both_greedy_first_digits_correct": 1.5947703065662888,
+    "n_queries_preferring_earlier_digit": 44,
+    "n_queries_preferring_later_digit": 20,
+    "mean_probability_to_either_candidate_digit": 0.3553453782806173
+  },
+  "L11H3": {
+    "pairs": 32,
+    "target_digit_top_count": 38,
+    "target_vs_rival_wins": 42,
+    "both_query_directions_top_correct": 7,
+    "mean_relative_qk_shift_when_changing_target": 0.6453851028190479,
+    "positive_relative_qk_shift_pairs": 32,
+    "mean_paired_qk_shift_when_both_greedy_first_digits_correct": 0.7050165520042518,
+    "n_queries_preferring_earlier_digit": 51,
+    "n_queries_preferring_later_digit": 13,
+    "mean_probability_to_either_candidate_digit": 0.11106806952739134
+  },
+  "L12H0": {
+    "pairs": 32,
+    "target_digit_top_count": 38,
+    "target_vs_rival_wins": 42,
+    "both_query_directions_top_correct": 7,
+    "mean_relative_qk_shift_when_changing_target": 0.12470024979885713,
+    "positive_relative_qk_shift_pairs": 20,
+    "mean_paired_qk_shift_when_both_greedy_first_digits_correct": 0.19655139302500269,
+    "n_queries_preferring_earlier_digit": 54,
+    "n_queries_preferring_later_digit": 10,
+    "mean_probability_to_either_candidate_digit": 0.12031272694002837
+  },
+  "L12H1": {
+    "pairs": 32,
+    "target_digit_top_count": 38,
+    "target_vs_rival_wins": 42,
+    "both_query_directions_top_correct": 7,
+    "mean_relative_qk_shift_when_changing_target": 0.27482636310097375,
+    "positive_relative_qk_shift_pairs": 32,
+    "mean_paired_qk_shift_when_both_greedy_first_digits_correct": 0.331890955491021,
+    "n_queries_preferring_earlier_digit": 53,
+    "n_queries_preferring_later_digit": 11,
+    "mean_probability_to_either_candidate_digit": 0.6342070697573945
+  },
+  "L12H2": {
+    "pairs": 32,
+    "target_digit_top_count": 38,
+    "target_vs_rival_wins": 42,
+    "both_query_directions_top_correct": 7,
+    "mean_relative_qk_shift_when_changing_target": 0.21392631314702223,
+    "positive_relative_qk_shift_pairs": 32,
+    "mean_paired_qk_shift_when_both_greedy_first_digits_correct": 0.2972389626621525,
+    "n_queries_preferring_earlier_digit": 57,
+    "n_queries_preferring_later_digit": 7,
+    "mean_probability_to_either_candidate_digit": 0.02413167206759681
+  },
+  "L12H3": {
+    "pairs": 32,
+    "target_digit_top_count": 38,
+    "target_vs_rival_wins": 42,
+    "both_query_directions_top_correct": 7,
+    "mean_relative_qk_shift_when_changing_target": 0.24192708328632573,
+    "positive_relative_qk_shift_pairs": 31,
+    "mean_paired_qk_shift_when_both_greedy_first_digits_correct": 0.3003915907355437,
+    "n_queries_preferring_earlier_digit": 35,
+    "n_queries_preferring_later_digit": 29,
+    "mean_probability_to_either_candidate_digit": 0.14808368156081997
+  }
+}

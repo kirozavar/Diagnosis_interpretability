@@ -1,0 +1,7 @@
+{
+  "notes": 384,
+  "note_tokens": 28818,
+  "note_token_mean_l0": 63.11374835172462,
+  "sampled_reconstruction_error_ratio_to_decoder_bias": 0.11479316822504775,
+  "hook": "/model/layers.9/Add_1_output_0"
+}
