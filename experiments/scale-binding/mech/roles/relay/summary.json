@@ -1,0 +1,20 @@
+{
+  "writer": [
+    16,
+    3
+  ],
+  "matcher": [
+    17,
+    2
+  ],
+  "by_language": {
+    "en": {
+      "edge_shift": 0.25983965396881104,
+      "full_query_shift": 1.416130542755127
+    },
+    "bg": {
+      "edge_shift": 0.503127932548523,
+      "full_query_shift": 2.2907817363739014
+    }
+  }
+}

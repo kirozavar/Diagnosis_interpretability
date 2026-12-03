@@ -1,0 +1,118 @@
+{
+  "location": "final unpadded input token, before o_proj; all donor vectors measured in an unpatched donor run",
+  "semantics": "At L12, unselected recipient heads can naturally respond to the L11 patch; they are not forcibly reset to clean.",
+  "scope": "Eight synthetic English 4/7 pairs and two directional arms per pair.",
+  "baseline_margin_max_error": 0.0,
+  "joint_self_patch_max_logit_error": 0.0,
+  "head_layout": {
+    "11": {
+      "weighted_value_matmul": "/model/layers.11/self_attn/MatMul_1",
+      "transpose": "/model/layers.11/self_attn/Transpose_4",
+      "transpose_perm": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "transpose_output_order": "B,T,H,D",
+      "flatten": "/model/layers.11/self_attn/Reshape_7",
+      "reshape_shape_input": "/model/layers.11/self_attn/Concat_11_output_0",
+      "reshape_last_axis_constant": [
+        -1
+      ],
+      "o_proj": "/model/layers.11/self_attn/o_proj/MatMul",
+      "o_proj_shape": [
+        1024,
+        640
+      ],
+      "heads": 4,
+      "head_dim": 256
+    },
+    "12": {
+      "weighted_value_matmul": "/model/layers.12/self_attn/MatMul_1",
+      "transpose": "/model/layers.12/self_attn/Transpose_4",
+      "transpose_perm": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "transpose_output_order": "B,T,H,D",
+      "flatten": "/model/layers.12/self_attn/Reshape_7",
+      "reshape_shape_input": "/model/layers.12/self_attn/Concat_11_output_0",
+      "reshape_last_axis_constant": [
+        -1
+      ],
+      "o_proj": "/model/layers.12/self_attn/o_proj/MatMul",
+      "o_proj_shape": [
+        1024,
+        640
+      ],
+      "heads": 4,
+      "head_dim": 256
+    }
+  },
+  "conditions": [
+    {
+      "condition": "L11H2",
+      "n": 16,
+      "mean_shift": 4.208642482757568,
+      "median_shift": 4.061236381530762,
+      "median_recovery": 0.5411165952682495,
+      "mean_recovery": 0.5461891889572144,
+      "pooled_recovery": 0.5462365746498108,
+      "positive_shifts": 16,
+      "flip_arms": 12,
+      "both_directions_flip_pairs": 5
+    },
+    {
+      "condition": "L12H1",
+      "n": 16,
+      "mean_shift": 3.9226317405700684,
+      "median_shift": 3.7467851638793945,
+      "median_recovery": 0.5271170139312744,
+      "mean_recovery": 0.5102823972702026,
+      "pooled_recovery": 0.50911545753479,
+      "positive_shifts": 16,
+      "flip_arms": 9,
+      "both_directions_flip_pairs": 2
+    },
+    {
+      "condition": "L11H2_L12H1",
+      "n": 16,
+      "mean_shift": 7.421618461608887,
+      "median_shift": 7.492250442504883,
+      "median_recovery": 0.9727344512939453,
+      "mean_recovery": 0.965407133102417,
+      "pooled_recovery": 0.9632463455200195,
+      "positive_shifts": 16,
+      "flip_arms": 16,
+      "both_directions_flip_pairs": 8,
+      "mean_joint_minus_sum_of_single_shifts": -0.7096558809280396
+    },
+    {
+      "condition": "L11H2H3_L12H1",
+      "n": 16,
+      "mean_shift": 6.87869930267334,
+      "median_shift": 6.812991142272949,
+      "median_recovery": 0.9124524593353271,
+      "mean_recovery": 0.8945062160491943,
+      "pooled_recovery": 0.8927813172340393,
+      "positive_shifts": 16,
+      "flip_arms": 16,
+      "both_directions_flip_pairs": 8
+    },
+    {
+      "condition": "all_heads_L11_L12",
+      "n": 16,
+      "mean_shift": 7.039320468902588,
+      "median_shift": 7.052425384521484,
+      "median_recovery": 0.926877498626709,
+      "mean_recovery": 0.9156488180160522,
+      "pooled_recovery": 0.9136282205581665,
+      "positive_shifts": 16,
+      "flip_arms": 16,
+      "both_directions_flip_pairs": 8
+    }
+  ]
+}

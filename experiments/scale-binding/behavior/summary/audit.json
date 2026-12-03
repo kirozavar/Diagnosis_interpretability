@@ -1,0 +1,7 @@
+{
+  "n_prompts": 1696,
+  "unrestricted_both_queries": true,
+  "exact_abstention": "NONE; clear alternate abstentions separately",
+  "chance_reference": 0.25,
+  "frame_bootstrap": "8 or 4 wording frames, exploratory; language/prompt/template cells separate."
+}

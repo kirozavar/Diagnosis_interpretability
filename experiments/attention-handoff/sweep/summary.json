@@ -1,0 +1,1766 @@
+{
+  "mean_clean_margin": 3.8523988723754883,
+  "mean_donor_margin": -3.8523988723754883,
+  "pairs": 8,
+  "directions": 16,
+  "digit_L12_by_direction": {
+    "7_to_4": {
+      "flips": 5,
+      "n": 8,
+      "mean_margin": -0.3087174892425537
+    },
+    "4_to_7": {
+      "flips": 3,
+      "n": 8,
+      "mean_margin": 0.018837928771972656
+    }
+  },
+  "what_answer_means": "last input, the fixed whitespace prefix preceding either output digit",
+  "layer_sweeps": [
+    {
+      "role": "answer_space",
+      "layer": 0,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.8523988723754883,
+      "mean_recov": 0.0,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "answer_space",
+      "layer": 1,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.8523755073547363,
+      "mean_recov": 3.4240965760545805e-06,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "answer_space",
+      "layer": 2,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.852346897125244,
+      "mean_recov": 6.762487828382291e-06,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "answer_space",
+      "layer": 3,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.852240562438965,
+      "mean_recov": 1.8818300304701552e-05,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "answer_space",
+      "layer": 4,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.851243257522583,
+      "mean_recov": 0.0001610273466212675,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "answer_space",
+      "layer": 5,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.8515255451202393,
+      "mean_recov": 0.00012007607438135892,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "answer_space",
+      "layer": 6,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.854616403579712,
+      "mean_recov": -0.0003303235280327499,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "answer_space",
+      "layer": 7,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.8539252281188965,
+      "mean_recov": -0.0002505703014321625,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "answer_space",
+      "layer": 8,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.855743885040283,
+      "mean_recov": -0.0005191662930883467,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "answer_space",
+      "layer": 9,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.8559579849243164,
+      "mean_recov": -0.0005568026681430638,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "answer_space",
+      "layer": 10,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.8621652126312256,
+      "mean_recov": -0.0014301990158855915,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "answer_space",
+      "layer": 11,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.856586456298828,
+      "mean_recov": -0.0007010292029008269,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "answer_space",
+      "layer": 12,
+      "directions": 16,
+      "flips": 3,
+      "mean_margin": 0.3756256103515625,
+      "mean_recov": 0.45030295848846436,
+      "donor_argmax_matches": 3
+    },
+    {
+      "role": "answer_space",
+      "layer": 13,
+      "directions": 16,
+      "flips": 16,
+      "mean_margin": -3.1896755695343018,
+      "mean_recov": 0.9159711599349976,
+      "donor_argmax_matches": 16
+    },
+    {
+      "role": "answer_space",
+      "layer": 14,
+      "directions": 16,
+      "flips": 16,
+      "mean_margin": -3.0017271041870117,
+      "mean_recov": 0.8915865421295166,
+      "donor_argmax_matches": 16
+    },
+    {
+      "role": "answer_space",
+      "layer": 15,
+      "directions": 16,
+      "flips": 16,
+      "mean_margin": -3.004000186920166,
+      "mean_recov": 0.891884446144104,
+      "donor_argmax_matches": 16
+    },
+    {
+      "role": "answer_space",
+      "layer": 16,
+      "directions": 16,
+      "flips": 16,
+      "mean_margin": -3.8110485076904297,
+      "mean_recov": 0.9947040677070618,
+      "donor_argmax_matches": 16
+    },
+    {
+      "role": "answer_space",
+      "layer": 17,
+      "directions": 16,
+      "flips": 16,
+      "mean_margin": -3.8250672817230225,
+      "mean_recov": 0.99651038646698,
+      "donor_argmax_matches": 16
+    },
+    {
+      "role": "cue_colon",
+      "layer": 0,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.8523988723754883,
+      "mean_recov": 0.0,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "cue_colon",
+      "layer": 1,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.8524012565612793,
+      "mean_recov": -3.75070555946877e-07,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "cue_colon",
+      "layer": 2,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.852414608001709,
+      "mean_recov": -2.0249217413947918e-06,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "cue_colon",
+      "layer": 3,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.8524537086486816,
+      "mean_recov": -6.442457561206538e-06,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "cue_colon",
+      "layer": 4,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.8525071144104004,
+      "mean_recov": -1.2645843526115641e-05,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "cue_colon",
+      "layer": 5,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.852463483810425,
+      "mean_recov": -7.340102911257418e-06,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "cue_colon",
+      "layer": 6,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.8522610664367676,
+      "mean_recov": 2.1547328287851997e-05,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "cue_colon",
+      "layer": 7,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.8519127368927,
+      "mean_recov": 6.766559818061069e-05,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "cue_colon",
+      "layer": 8,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.852379322052002,
+      "mean_recov": -5.6547414715169e-06,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "cue_colon",
+      "layer": 9,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.851889133453369,
+      "mean_recov": 6.719763041473925e-05,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "cue_colon",
+      "layer": 10,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.852442502975464,
+      "mean_recov": -7.779975931043737e-06,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "cue_colon",
+      "layer": 11,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.8507747650146484,
+      "mean_recov": 0.00021260678477119654,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "cue_colon",
+      "layer": 12,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.6036670207977295,
+      "mean_recov": 0.03182779625058174,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "cue_colon",
+      "layer": 13,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 2.9052066802978516,
+      "mean_recov": 0.12059962004423141,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "cue_colon",
+      "layer": 14,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.015305280685425,
+      "mean_recov": 0.10666054487228394,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "cue_colon",
+      "layer": 15,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.0152621269226074,
+      "mean_recov": 0.10667023062705994,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "cue_colon",
+      "layer": 16,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.813335418701172,
+      "mean_recov": 0.005003505386412144,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "cue_colon",
+      "layer": 17,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.82712984085083,
+      "mean_recov": 0.0032253144308924675,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "cue_Duration",
+      "layer": 0,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.8523988723754883,
+      "mean_recov": 0.0,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "cue_Duration",
+      "layer": 1,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.8524680137634277,
+      "mean_recov": -9.572927410772536e-06,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "cue_Duration",
+      "layer": 2,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.8529529571533203,
+      "mean_recov": -7.999558874871582e-05,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "cue_Duration",
+      "layer": 3,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.8529584407806396,
+      "mean_recov": -8.17125037428923e-05,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "cue_Duration",
+      "layer": 4,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.8528833389282227,
+      "mean_recov": -7.29890089132823e-05,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "cue_Duration",
+      "layer": 5,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.852776050567627,
+      "mean_recov": -6.0187263443367556e-05,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "cue_Duration",
+      "layer": 6,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.8521130084991455,
+      "mean_recov": 2.7579255402088165e-05,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "cue_Duration",
+      "layer": 7,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.855268955230713,
+      "mean_recov": -0.00044623640133067966,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "cue_Duration",
+      "layer": 8,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.851992607116699,
+      "mean_recov": 4.0793198422761634e-05,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "cue_Duration",
+      "layer": 9,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.8517494201660156,
+      "mean_recov": 7.39445531507954e-05,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "cue_Duration",
+      "layer": 10,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.85178804397583,
+      "mean_recov": 7.892465509939939e-05,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "cue_Duration",
+      "layer": 11,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.8521084785461426,
+      "mean_recov": 3.666299016913399e-05,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "cue_Duration",
+      "layer": 12,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.8504741191864014,
+      "mean_recov": 0.00024312766618095338,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "cue_Duration",
+      "layer": 13,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.8471217155456543,
+      "mean_recov": 0.0006656841142103076,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "cue_Duration",
+      "layer": 14,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.8477141857147217,
+      "mean_recov": 0.0005898319650441408,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "cue_Duration",
+      "layer": 15,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.847693681716919,
+      "mean_recov": 0.0005923639982938766,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "cue_Duration",
+      "layer": 16,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.8522677421569824,
+      "mean_recov": 1.65652218129253e-05,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "cue_Duration",
+      "layer": 17,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.8523082733154297,
+      "mean_recov": 1.1589436326175928e-05,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "time_unit",
+      "layer": 0,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.8523988723754883,
+      "mean_recov": 0.0,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "time_unit",
+      "layer": 1,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.848496437072754,
+      "mean_recov": 0.0005147868068888783,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "time_unit",
+      "layer": 2,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.8280396461486816,
+      "mean_recov": 0.0031499164178967476,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "time_unit",
+      "layer": 3,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.8306121826171875,
+      "mean_recov": 0.002784473355859518,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "time_unit",
+      "layer": 4,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.8295578956604004,
+      "mean_recov": 0.0029022814705967903,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "time_unit",
+      "layer": 5,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.8212509155273438,
+      "mean_recov": 0.003941451199352741,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "time_unit",
+      "layer": 6,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.8205676078796387,
+      "mean_recov": 0.004036448895931244,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "time_unit",
+      "layer": 7,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.815547466278076,
+      "mean_recov": 0.0047678654082119465,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "time_unit",
+      "layer": 8,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.816404104232788,
+      "mean_recov": 0.004636748228222132,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "time_unit",
+      "layer": 9,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.816953182220459,
+      "mean_recov": 0.004536006599664688,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "time_unit",
+      "layer": 10,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.814157009124756,
+      "mean_recov": 0.004936906509101391,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "time_unit",
+      "layer": 11,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.8274855613708496,
+      "mean_recov": 0.0032104437705129385,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "time_unit",
+      "layer": 12,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.82529354095459,
+      "mean_recov": 0.00350497430190444,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "time_unit",
+      "layer": 13,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.854461431503296,
+      "mean_recov": -0.0002729471307247877,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "time_unit",
+      "layer": 14,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.8526268005371094,
+      "mean_recov": -3.012920933542773e-05,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "time_unit",
+      "layer": 15,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.8526411056518555,
+      "mean_recov": -3.1839586881687865e-05,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "time_unit",
+      "layer": 16,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.8524293899536133,
+      "mean_recov": -4.313915269449353e-06,
+      "donor_argmax_matches": 0
+    },
+    {
+      "role": "time_unit",
+      "layer": 17,
+      "directions": 16,
+      "flips": 0,
+      "mean_margin": 3.852428913116455,
+      "mean_recov": -4.195947894913843e-06,
+      "donor_argmax_matches": 0
+    }
+  ],
+  "relay_summaries": [
+    {
+      "layer": 11,
+      "from_answer": 1,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": 0.00021260677294776542,
+      "max_abs_recovery": 0.0016499815974384546,
+      "tokens": [
+        ":"
+      ]
+    },
+    {
+      "layer": 11,
+      "from_answer": 2,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": 3.6662991419689206e-05,
+      "max_abs_recovery": 9.697762288851663e-05,
+      "tokens": [
+        "Duration"
+      ]
+    },
+    {
+      "layer": 11,
+      "from_answer": 3,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": 6.879478846144593e-06,
+      "max_abs_recovery": 9.561023762216792e-05,
+      "tokens": [
+        "\n"
+      ]
+    },
+    {
+      "layer": 11,
+      "from_answer": 4,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": -2.0251347958577526e-06,
+      "max_abs_recovery": 3.6451168853091076e-05,
+      "tokens": [
+        "icone",
+        "ine",
+        "razole",
+        "▁D",
+        "▁metformin",
+        "▁saline",
+        "▁solution"
+      ]
+    },
+    {
+      "layer": 11,
+      "from_answer": 5,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": 1.3624802521761126e-06,
+      "max_abs_recovery": 3.6533892853185534e-05,
+      "tokens": [
+        ":",
+        "ep",
+        "eth",
+        "iz",
+        "op",
+        "▁glucose",
+        "▁normal",
+        "▁vitamin"
+      ]
+    },
+    {
+      "layer": 11,
+      "from_answer": 6,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": -4.926076826450299e-07,
+      "max_abs_recovery": 5.488114766194485e-05,
+      "tokens": [
+        ":",
+        "Medicine",
+        "ir",
+        "▁om",
+        "▁pant",
+        "▁sim"
+      ]
+    },
+    {
+      "layer": 11,
+      "from_answer": 7,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": -8.631521097868244e-08,
+      "max_abs_recovery": 7.148428994696587e-05,
+      "tokens": [
+        "\n",
+        ":",
+        "Medicine",
+        "▁cet"
+      ]
+    },
+    {
+      "layer": 11,
+      "from_answer": 8,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": -1.432966278969161e-06,
+      "max_abs_recovery": 9.203778608934954e-05,
+      "tokens": [
+        "\n",
+        ".",
+        ":",
+        "Medicine"
+      ]
+    },
+    {
+      "layer": 11,
+      "from_answer": 9,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": -1.2041835759646347e-05,
+      "max_abs_recovery": 0.0001810088288038969,
+      "tokens": [
+        "\n",
+        ".",
+        "Medicine",
+        "▁September"
+      ]
+    },
+    {
+      "layer": 11,
+      "from_answer": 10,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": -5.522415855807594e-05,
+      "max_abs_recovery": 0.0008336369646713138,
+      "tokens": [
+        "\n",
+        ".",
+        "0",
+        "7",
+        "▁February"
+      ]
+    },
+    {
+      "layer": 11,
+      "from_answer": 11,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": 1.638567732697993e-05,
+      "max_abs_recovery": 0.00029425849788822234,
+      "tokens": [
+        ".",
+        "0",
+        "1",
+        "3",
+        "▁July",
+        "▁ago",
+        "▁earlier"
+      ]
+    },
+    {
+      "layer": 11,
+      "from_answer": 12,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": -0.00017501888253335096,
+      "max_abs_recovery": 0.001216418924741447,
+      "tokens": [
+        "2",
+        "6",
+        ":",
+        "▁",
+        "▁April",
+        "▁days"
+      ]
+    },
+    {
+      "layer": 11,
+      "from_answer": 13,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": -0.00010798701271141908,
+      "max_abs_recovery": 0.0009471668745391071,
+      "tokens": [
+        "0",
+        "3",
+        "4",
+        "8",
+        "▁",
+        "▁dated",
+        "▁five"
+      ]
+    },
+    {
+      "layer": 11,
+      "from_answer": 14,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": -7.312845291984615e-06,
+      "max_abs_recovery": 0.0004849109973292798,
+      "tokens": [
+        "0",
+        "1",
+        "▁",
+        "▁are",
+        "▁began",
+        "▁on"
+      ]
+    },
+    {
+      "layer": 11,
+      "from_answer": 15,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": -5.491852022032617e-07,
+      "max_abs_recovery": 8.905751019483432e-05,
+      "tokens": [
+        "comfort",
+        "▁",
+        "▁dated",
+        "▁is",
+        "▁tests",
+        "▁was"
+      ]
+    },
+    {
+      "layer": 11,
+      "from_answer": 16,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": 7.329787479193328e-06,
+      "max_abs_recovery": 7.350191299337894e-05,
+      "tokens": [
+        "up",
+        "▁Dis",
+        "▁at",
+        "▁is",
+        "▁started",
+        "▁visit"
+      ]
+    },
+    {
+      "layer": 11,
+      "from_answer": 17,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": -2.3101924000457075e-06,
+      "max_abs_recovery": 7.572971662739292e-05,
+      "tokens": [
+        "-",
+        ".",
+        "▁entry",
+        "▁place",
+        "▁previous",
+        "▁reading",
+        "▁reportedly"
+      ]
+    },
+    {
+      "layer": 11,
+      "from_answer": 18,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": 0.0004347664264301443,
+      "max_abs_recovery": 0.00462086359038949,
+      "tokens": [
+        "▁Follow",
+        "▁The",
+        "▁first",
+        "▁glucose",
+        "▁hours",
+        "▁symptoms",
+        "▁took"
+      ]
+    },
+    {
+      "layer": 11,
+      "from_answer": 19,
+      "n_directions": 14,
+      "flips": 0,
+      "mean_recovery": 1.7476346637782366e-06,
+      "max_abs_recovery": 5.59417276235763e-05,
+      "tokens": [
+        ",",
+        ".",
+        "▁The",
+        "▁blood",
+        "▁examination"
+      ]
+    },
+    {
+      "layer": 11,
+      "from_answer": 20,
+      "n_directions": 14,
+      "flips": 0,
+      "mean_recovery": 0.0012198159674657713,
+      "max_abs_recovery": 0.004538916051387787,
+      "tokens": [
+        ".",
+        "▁The",
+        "▁a",
+        "▁history",
+        "▁months",
+        "▁weeks"
+      ]
+    },
+    {
+      "layer": 11,
+      "from_answer": 21,
+      "n_directions": 8,
+      "flips": 0,
+      "mean_recovery": 0.0006329629260051206,
+      "max_abs_recovery": 0.002693385351449251,
+      "tokens": [
+        ".",
+        "▁current",
+        "▁weeks",
+        "▁with"
+      ]
+    },
+    {
+      "layer": 11,
+      "from_answer": 22,
+      "n_directions": 6,
+      "flips": 0,
+      "mean_recovery": 0.0013171646309662795,
+      "max_abs_recovery": 0.0064779529348015785,
+      "tokens": [
+        ",",
+        "▁hours",
+        "▁the"
+      ]
+    },
+    {
+      "layer": 11,
+      "from_answer": 23,
+      "n_directions": 4,
+      "flips": 0,
+      "mean_recovery": 0.002384478559406489,
+      "max_abs_recovery": 0.0075875865295529366,
+      "tokens": [
+        "▁In",
+        "▁hours"
+      ]
+    },
+    {
+      "layer": 11,
+      "from_answer": 24,
+      "n_directions": 2,
+      "flips": 0,
+      "mean_recovery": -1.5935929241095437e-05,
+      "max_abs_recovery": 1.906863326439634e-05,
+      "tokens": [
+        "."
+      ]
+    },
+    {
+      "layer": 11,
+      "from_answer": 25,
+      "n_directions": 2,
+      "flips": 0,
+      "mean_recovery": 0.0024399678804911673,
+      "max_abs_recovery": 0.0032424849923700094,
+      "tokens": [
+        "▁weeks"
+      ]
+    },
+    {
+      "layer": 12,
+      "from_answer": 1,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": 0.03182779613416642,
+      "max_abs_recovery": 0.06858567893505096,
+      "tokens": [
+        ":"
+      ]
+    },
+    {
+      "layer": 12,
+      "from_answer": 2,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": 0.00024312767261847057,
+      "max_abs_recovery": 0.0007731541409157217,
+      "tokens": [
+        "Duration"
+      ]
+    },
+    {
+      "layer": 12,
+      "from_answer": 3,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": -0.00021435110267020718,
+      "max_abs_recovery": 0.0006210761494003236,
+      "tokens": [
+        "\n"
+      ]
+    },
+    {
+      "layer": 12,
+      "from_answer": 4,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": 2.314329663022363e-06,
+      "max_abs_recovery": 0.00011819014616776258,
+      "tokens": [
+        "icone",
+        "ine",
+        "razole",
+        "▁D",
+        "▁metformin",
+        "▁saline",
+        "▁solution"
+      ]
+    },
+    {
+      "layer": 12,
+      "from_answer": 5,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": -2.7980789241155435e-07,
+      "max_abs_recovery": 2.206267527071759e-05,
+      "tokens": [
+        ":",
+        "ep",
+        "eth",
+        "iz",
+        "op",
+        "▁glucose",
+        "▁normal",
+        "▁vitamin"
+      ]
+    },
+    {
+      "layer": 12,
+      "from_answer": 6,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": -4.155360146640419e-06,
+      "max_abs_recovery": 3.5346587537787855e-05,
+      "tokens": [
+        ":",
+        "Medicine",
+        "ir",
+        "▁om",
+        "▁pant",
+        "▁sim"
+      ]
+    },
+    {
+      "layer": 12,
+      "from_answer": 7,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": -7.656215647244835e-06,
+      "max_abs_recovery": 4.795404674950987e-05,
+      "tokens": [
+        "\n",
+        ":",
+        "Medicine",
+        "▁cet"
+      ]
+    },
+    {
+      "layer": 12,
+      "from_answer": 8,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": 1.1243508780012235e-05,
+      "max_abs_recovery": 6.428660708479583e-05,
+      "tokens": [
+        "\n",
+        ".",
+        ":",
+        "Medicine"
+      ]
+    },
+    {
+      "layer": 12,
+      "from_answer": 9,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": -8.128927981410072e-06,
+      "max_abs_recovery": 0.00012952926044818014,
+      "tokens": [
+        "\n",
+        ".",
+        "Medicine",
+        "▁September"
+      ]
+    },
+    {
+      "layer": 12,
+      "from_answer": 10,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": -7.486175803705919e-06,
+      "max_abs_recovery": 8.872516627889127e-05,
+      "tokens": [
+        "\n",
+        ".",
+        "0",
+        "7",
+        "▁February"
+      ]
+    },
+    {
+      "layer": 12,
+      "from_answer": 11,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": -1.4421635469830107e-05,
+      "max_abs_recovery": 0.00010580594971543178,
+      "tokens": [
+        ".",
+        "0",
+        "1",
+        "3",
+        "▁July",
+        "▁ago",
+        "▁earlier"
+      ]
+    },
+    {
+      "layer": 12,
+      "from_answer": 12,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": -0.00014693195362269762,
+      "max_abs_recovery": 0.0009286828571930528,
+      "tokens": [
+        "2",
+        "6",
+        ":",
+        "▁",
+        "▁April",
+        "▁days"
+      ]
+    },
+    {
+      "layer": 12,
+      "from_answer": 13,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": -0.0001480349242513057,
+      "max_abs_recovery": 0.0020146656315773726,
+      "tokens": [
+        "0",
+        "3",
+        "4",
+        "8",
+        "▁",
+        "▁dated",
+        "▁five"
+      ]
+    },
+    {
+      "layer": 12,
+      "from_answer": 14,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": -6.488776483593028e-05,
+      "max_abs_recovery": 0.0006404336891137064,
+      "tokens": [
+        "0",
+        "1",
+        "▁",
+        "▁are",
+        "▁began",
+        "▁on"
+      ]
+    },
+    {
+      "layer": 12,
+      "from_answer": 15,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": 5.650159504000385e-05,
+      "max_abs_recovery": 0.0008896879735402763,
+      "tokens": [
+        "comfort",
+        "▁",
+        "▁dated",
+        "▁is",
+        "▁tests",
+        "▁was"
+      ]
+    },
+    {
+      "layer": 12,
+      "from_answer": 16,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": 8.872223986600147e-06,
+      "max_abs_recovery": 9.056037379195914e-05,
+      "tokens": [
+        "up",
+        "▁Dis",
+        "▁at",
+        "▁is",
+        "▁started",
+        "▁visit"
+      ]
+    },
+    {
+      "layer": 12,
+      "from_answer": 17,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": -1.955131514819186e-05,
+      "max_abs_recovery": 8.580885332776234e-05,
+      "tokens": [
+        "-",
+        ".",
+        "▁entry",
+        "▁place",
+        "▁previous",
+        "▁reading",
+        "▁reportedly"
+      ]
+    },
+    {
+      "layer": 12,
+      "from_answer": 18,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": 0.00035772697135172393,
+      "max_abs_recovery": 0.003024976933375001,
+      "tokens": [
+        "▁Follow",
+        "▁The",
+        "▁first",
+        "▁glucose",
+        "▁hours",
+        "▁symptoms",
+        "▁took"
+      ]
+    },
+    {
+      "layer": 12,
+      "from_answer": 19,
+      "n_directions": 14,
+      "flips": 0,
+      "mean_recovery": -6.706760219442133e-06,
+      "max_abs_recovery": 3.807070606853813e-05,
+      "tokens": [
+        ",",
+        ".",
+        "▁The",
+        "▁blood",
+        "▁examination"
+      ]
+    },
+    {
+      "layer": 12,
+      "from_answer": 20,
+      "n_directions": 14,
+      "flips": 0,
+      "mean_recovery": 0.001413943953066012,
+      "max_abs_recovery": 0.005772117525339127,
+      "tokens": [
+        ".",
+        "▁The",
+        "▁a",
+        "▁history",
+        "▁months",
+        "▁weeks"
+      ]
+    },
+    {
+      "layer": 12,
+      "from_answer": 21,
+      "n_directions": 8,
+      "flips": 0,
+      "mean_recovery": 0.0004759049760707512,
+      "max_abs_recovery": 0.0025538483168929815,
+      "tokens": [
+        ".",
+        "▁current",
+        "▁weeks",
+        "▁with"
+      ]
+    },
+    {
+      "layer": 12,
+      "from_answer": 22,
+      "n_directions": 6,
+      "flips": 0,
+      "mean_recovery": 0.0015831954159655954,
+      "max_abs_recovery": 0.0069266436621546745,
+      "tokens": [
+        ",",
+        "▁hours",
+        "▁the"
+      ]
+    },
+    {
+      "layer": 12,
+      "from_answer": 23,
+      "n_directions": 4,
+      "flips": 0,
+      "mean_recovery": 0.0022200305164119527,
+      "max_abs_recovery": 0.0064880866557359695,
+      "tokens": [
+        "▁In",
+        "▁hours"
+      ]
+    },
+    {
+      "layer": 12,
+      "from_answer": 24,
+      "n_directions": 2,
+      "flips": 0,
+      "mean_recovery": 9.125702490564436e-06,
+      "max_abs_recovery": 4.413026545080356e-05,
+      "tokens": [
+        "."
+      ]
+    },
+    {
+      "layer": 12,
+      "from_answer": 25,
+      "n_directions": 2,
+      "flips": 0,
+      "mean_recovery": 0.004097849479876459,
+      "max_abs_recovery": 0.005044198594987392,
+      "tokens": [
+        "▁weeks"
+      ]
+    },
+    {
+      "layer": 13,
+      "from_answer": 1,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": 0.1205996097996831,
+      "max_abs_recovery": 0.239583358168602,
+      "tokens": [
+        ":"
+      ]
+    },
+    {
+      "layer": 13,
+      "from_answer": 2,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": 0.00066568409147294,
+      "max_abs_recovery": 0.0015205440577119589,
+      "tokens": [
+        "Duration"
+      ]
+    },
+    {
+      "layer": 13,
+      "from_answer": 3,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": -0.0003241645254092873,
+      "max_abs_recovery": 0.001136820879764855,
+      "tokens": [
+        "\n"
+      ]
+    },
+    {
+      "layer": 13,
+      "from_answer": 4,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": 0.00018001556843216804,
+      "max_abs_recovery": 0.0005379341309890151,
+      "tokens": [
+        "icone",
+        "ine",
+        "razole",
+        "▁D",
+        "▁metformin",
+        "▁saline",
+        "▁solution"
+      ]
+    },
+    {
+      "layer": 13,
+      "from_answer": 5,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": 2.505720608780848e-07,
+      "max_abs_recovery": 1.542014979349915e-05,
+      "tokens": [
+        ":",
+        "ep",
+        "eth",
+        "iz",
+        "op",
+        "▁glucose",
+        "▁normal",
+        "▁vitamin"
+      ]
+    },
+    {
+      "layer": 13,
+      "from_answer": 6,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": 1.63044846344107e-05,
+      "max_abs_recovery": 8.281614282168448e-05,
+      "tokens": [
+        ":",
+        "Medicine",
+        "ir",
+        "▁om",
+        "▁pant",
+        "▁sim"
+      ]
+    },
+    {
+      "layer": 13,
+      "from_answer": 7,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": -4.819432238178933e-06,
+      "max_abs_recovery": 7.022098725428805e-05,
+      "tokens": [
+        "\n",
+        ":",
+        "Medicine",
+        "▁cet"
+      ]
+    },
+    {
+      "layer": 13,
+      "from_answer": 8,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": 6.574082500776512e-05,
+      "max_abs_recovery": 0.00043896041461266577,
+      "tokens": [
+        "\n",
+        ".",
+        ":",
+        "Medicine"
+      ]
+    },
+    {
+      "layer": 13,
+      "from_answer": 9,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": -5.780022851453737e-07,
+      "max_abs_recovery": 0.00015254906611517072,
+      "tokens": [
+        "\n",
+        ".",
+        "Medicine",
+        "▁September"
+      ]
+    },
+    {
+      "layer": 13,
+      "from_answer": 10,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": -6.238958413007367e-06,
+      "max_abs_recovery": 0.00029321032343432307,
+      "tokens": [
+        "\n",
+        ".",
+        "0",
+        "7",
+        "▁February"
+      ]
+    },
+    {
+      "layer": 13,
+      "from_answer": 11,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": -5.8010523957818805e-06,
+      "max_abs_recovery": 5.219127342570573e-05,
+      "tokens": [
+        ".",
+        "0",
+        "1",
+        "3",
+        "▁July",
+        "▁ago",
+        "▁earlier"
+      ]
+    },
+    {
+      "layer": 13,
+      "from_answer": 12,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": 0.0004504875684787635,
+      "max_abs_recovery": 0.004667086061090231,
+      "tokens": [
+        "2",
+        "6",
+        ":",
+        "▁",
+        "▁April",
+        "▁days"
+      ]
+    },
+    {
+      "layer": 13,
+      "from_answer": 13,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": 0.0002294567489844468,
+      "max_abs_recovery": 0.0013727046316489577,
+      "tokens": [
+        "0",
+        "3",
+        "4",
+        "8",
+        "▁",
+        "▁dated",
+        "▁five"
+      ]
+    },
+    {
+      "layer": 13,
+      "from_answer": 14,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": 4.554463963302169e-05,
+      "max_abs_recovery": 0.0006671333103440702,
+      "tokens": [
+        "0",
+        "1",
+        "▁",
+        "▁are",
+        "▁began",
+        "▁on"
+      ]
+    },
+    {
+      "layer": 13,
+      "from_answer": 15,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": 0.0006005955988817036,
+      "max_abs_recovery": 0.006508124526590109,
+      "tokens": [
+        "comfort",
+        "▁",
+        "▁dated",
+        "▁is",
+        "▁tests",
+        "▁was"
+      ]
+    },
+    {
+      "layer": 13,
+      "from_answer": 16,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": -3.692023462065208e-06,
+      "max_abs_recovery": 4.5066899474477395e-05,
+      "tokens": [
+        "up",
+        "▁Dis",
+        "▁at",
+        "▁is",
+        "▁started",
+        "▁visit"
+      ]
+    },
+    {
+      "layer": 13,
+      "from_answer": 17,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": -6.314390454065233e-06,
+      "max_abs_recovery": 5.629388033412397e-05,
+      "tokens": [
+        "-",
+        ".",
+        "▁entry",
+        "▁place",
+        "▁previous",
+        "▁reading",
+        "▁reportedly"
+      ]
+    },
+    {
+      "layer": 13,
+      "from_answer": 18,
+      "n_directions": 16,
+      "flips": 0,
+      "mean_recovery": -6.56188756167353e-05,
+      "max_abs_recovery": 0.000401503435568884,
+      "tokens": [
+        "▁Follow",
+        "▁The",
+        "▁first",
+        "▁glucose",
+        "▁hours",
+        "▁symptoms",
+        "▁took"
+      ]
+    },
+    {
+      "layer": 13,
+      "from_answer": 19,
+      "n_directions": 14,
+      "flips": 0,
+      "mean_recovery": 1.4562512790559725e-06,
+      "max_abs_recovery": 5.76977436139714e-05,
+      "tokens": [
+        ",",
+        ".",
+        "▁The",
+        "▁blood",
+        "▁examination"
+      ]
+    },
+    {
+      "layer": 13,
+      "from_answer": 20,
+      "n_directions": 14,
+      "flips": 0,
+      "mean_recovery": -8.828835811312632e-05,
+      "max_abs_recovery": 0.0002944062289316207,
+      "tokens": [
+        ".",
+        "▁The",
+        "▁a",
+        "▁history",
+        "▁months",
+        "▁weeks"
+      ]
+    },
+    {
+      "layer": 13,
+      "from_answer": 21,
+      "n_directions": 8,
+      "flips": 0,
+      "mean_recovery": -6.631629787534621e-06,
+      "max_abs_recovery": 0.00019015351426787674,
+      "tokens": [
+        ".",
+        "▁current",
+        "▁weeks",
+        "▁with"
+      ]
+    },
+    {
+      "layer": 13,
+      "from_answer": 22,
+      "n_directions": 6,
+      "flips": 0,
+      "mean_recovery": -0.00014806126509370188,
+      "max_abs_recovery": 0.0005179099389351904,
+      "tokens": [
+        ",",
+        "▁hours",
+        "▁the"
+      ]
+    },
+    {
+      "layer": 13,
+      "from_answer": 23,
+      "n_directions": 4,
+      "flips": 0,
+      "mean_recovery": -0.00016705582731901814,
+      "max_abs_recovery": 0.00046878409921191633,
+      "tokens": [
+        "▁In",
+        "▁hours"
+      ]
+    },
+    {
+      "layer": 13,
+      "from_answer": 24,
+      "n_directions": 2,
+      "flips": 0,
+      "mean_recovery": 7.899862794147339e-06,
+      "max_abs_recovery": 4.494749373407103e-05,
+      "tokens": [
+        "."
+      ]
+    },
+    {
+      "layer": 13,
+      "from_answer": 25,
+      "n_directions": 2,
+      "flips": 0,
+      "mean_recovery": -0.0003685694537125528,
+      "max_abs_recovery": 0.0003745624562725425,
+      "tokens": [
+        "▁weeks"
+      ]
+    }
+  ]
+}

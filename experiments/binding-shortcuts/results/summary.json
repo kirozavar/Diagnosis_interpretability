@@ -1,0 +1,774 @@
+{
+  "total_notes": 256,
+  "total_prompts": 512,
+  "readouts": {
+    "en": {
+      "A": {
+        "name_attention": {
+          "0": {
+            "n_notes": 32,
+            "owner_visible": 32,
+            "rival_visible": 0,
+            "contested": 0,
+            "owner_wins": 32,
+            "rival_wins": 0,
+            "ties": 0,
+            "contested_owner_wins": 0,
+            "mean_owner_mass": 0.22481024265289307,
+            "mean_rival_mass": 0.0,
+            "mean_owner_gap_tokens": 3.25,
+            "owner_win_frame_bootstrap95": [
+              1.0,
+              1.0
+            ],
+            "n_nearest_prior_is_owner": 32,
+            "n_nearest_prior_is_rival": 0,
+            "owner_wins_by_frame": {
+              "0": 4,
+              "1": 4,
+              "2": 4,
+              "3": 4,
+              "4": 4,
+              "5": 4,
+              "6": 4,
+              "7": 4
+            }
+          },
+          "1": {
+            "n_notes": 32,
+            "owner_visible": 32,
+            "rival_visible": 32,
+            "contested": 32,
+            "owner_wins": 32,
+            "rival_wins": 0,
+            "ties": 0,
+            "contested_owner_wins": 32,
+            "mean_owner_mass": 0.29143973533064127,
+            "mean_rival_mass": 0.05568723031319678,
+            "mean_owner_gap_tokens": 3.25,
+            "owner_win_frame_bootstrap95": [
+              1.0,
+              1.0
+            ],
+            "n_nearest_prior_is_owner": 32,
+            "n_nearest_prior_is_rival": 0,
+            "owner_wins_by_frame": {
+              "0": 4,
+              "1": 4,
+              "2": 4,
+              "3": 4,
+              "4": 4,
+              "5": 4,
+              "6": 4,
+              "7": 4
+            }
+          }
+        },
+        "fixed_query_keys": {
+          "key_swap_first": 0.5131330699659884,
+          "key_swap_second": 0.5730708027258515,
+          "key_swap_both": 1.086203871294856,
+          "donorward_queries": 64,
+          "donor_preferred_before": 13,
+          "donor_preferred_after": 36,
+          "mean_total_shift_frame_bootstrap95": [
+            0.9998755568638444,
+            1.1760789332911372
+          ],
+          "by_requested_slot": {
+            "0": {
+              "key_swap_first": 0.5468125035986304,
+              "key_swap_second": 0.5946108317002654,
+              "key_swap_both": 1.1414233315736055
+            },
+            "1": {
+              "key_swap_first": 0.47945363633334637,
+              "key_swap_second": 0.5515307737514377,
+              "key_swap_both": 1.0309844110161066
+            }
+          }
+        },
+        "digit_attention_both": 19,
+        "digit_attention_correct": 51,
+        "exact_greedy_both": 5,
+        "exact_greedy_correct": 37,
+        "forced_next_digit_both": 5,
+        "forced_next_digit_correct": 37
+      },
+      "B": {
+        "name_attention": {
+          "0": {
+            "n_notes": 32,
+            "owner_visible": 0,
+            "rival_visible": 0,
+            "contested": 0,
+            "owner_wins": 0,
+            "rival_wins": 0,
+            "ties": 32,
+            "contested_owner_wins": 0,
+            "mean_owner_mass": 0.0,
+            "mean_rival_mass": 0.0,
+            "mean_owner_gap_tokens": null,
+            "owner_win_frame_bootstrap95": [
+              0.0,
+              0.0
+            ],
+            "n_nearest_prior_is_owner": 0,
+            "n_nearest_prior_is_rival": 0,
+            "owner_wins_by_frame": {
+              "0": 0,
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0
+            }
+          },
+          "1": {
+            "n_notes": 32,
+            "owner_visible": 0,
+            "rival_visible": 32,
+            "contested": 0,
+            "owner_wins": 0,
+            "rival_wins": 32,
+            "ties": 0,
+            "contested_owner_wins": 0,
+            "mean_owner_mass": 0.0,
+            "mean_rival_mass": 0.11496582883410156,
+            "mean_owner_gap_tokens": null,
+            "owner_win_frame_bootstrap95": [
+              0.0,
+              0.0
+            ],
+            "n_nearest_prior_is_owner": 0,
+            "n_nearest_prior_is_rival": 32,
+            "owner_wins_by_frame": {
+              "0": 0,
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0
+            }
+          }
+        },
+        "fixed_query_keys": {
+          "key_swap_first": 0.0,
+          "key_swap_second": -0.2461744516622275,
+          "key_swap_both": -0.2461744516622275,
+          "donorward_queries": 0,
+          "donor_preferred_before": 32,
+          "donor_preferred_after": 29,
+          "mean_total_shift_frame_bootstrap95": [
+            -0.2992907067295164,
+            -0.19719411769183354
+          ],
+          "by_requested_slot": {
+            "0": {
+              "key_swap_first": 0.0,
+              "key_swap_second": -0.25198272429406643,
+              "key_swap_both": -0.25198272429406643
+            },
+            "1": {
+              "key_swap_first": 0.0,
+              "key_swap_second": -0.2403661790303886,
+              "key_swap_both": -0.2403661790303886
+            }
+          }
+        },
+        "digit_attention_both": 0,
+        "digit_attention_correct": 32,
+        "exact_greedy_both": 0,
+        "exact_greedy_correct": 26,
+        "forced_next_digit_both": 0,
+        "forced_next_digit_correct": 26
+      },
+      "C": {
+        "name_attention": {
+          "0": {
+            "n_notes": 32,
+            "owner_visible": 32,
+            "rival_visible": 32,
+            "contested": 32,
+            "owner_wins": 23,
+            "rival_wins": 9,
+            "ties": 0,
+            "contested_owner_wins": 23,
+            "mean_owner_mass": 0.12202906934544444,
+            "mean_rival_mass": 0.08973674196749926,
+            "mean_owner_gap_tokens": 15.125,
+            "owner_win_frame_bootstrap95": [
+              0.46875,
+              0.9375
+            ],
+            "n_nearest_prior_is_owner": 0,
+            "n_nearest_prior_is_rival": 32,
+            "owner_wins_by_frame": {
+              "0": 4,
+              "1": 4,
+              "2": 4,
+              "3": 0,
+              "4": 2,
+              "5": 2,
+              "6": 3,
+              "7": 4
+            }
+          },
+          "1": {
+            "n_notes": 32,
+            "owner_visible": 32,
+            "rival_visible": 32,
+            "contested": 32,
+            "owner_wins": 17,
+            "rival_wins": 15,
+            "ties": 0,
+            "contested_owner_wins": 17,
+            "mean_owner_mass": 0.056739130057394505,
+            "mean_rival_mass": 0.05494805064518005,
+            "mean_owner_gap_tokens": 18.0,
+            "owner_win_frame_bootstrap95": [
+              0.25,
+              0.8125
+            ],
+            "n_nearest_prior_is_owner": 32,
+            "n_nearest_prior_is_rival": 0,
+            "owner_wins_by_frame": {
+              "0": 0,
+              "1": 0,
+              "2": 4,
+              "3": 2,
+              "4": 4,
+              "5": 4,
+              "6": 1,
+              "7": 2
+            }
+          }
+        },
+        "fixed_query_keys": {
+          "key_swap_first": 0.04076074264594354,
+          "key_swap_second": 0.021094289579195902,
+          "key_swap_both": 0.061855031875893474,
+          "donorward_queries": 47,
+          "donor_preferred_before": 32,
+          "donor_preferred_after": 32,
+          "mean_total_shift_frame_bootstrap95": [
+            0.019316862247069366,
+            0.10466943801293375
+          ],
+          "by_requested_slot": {
+            "0": {
+              "key_swap_first": 0.03939270711271092,
+              "key_swap_second": 0.01874612702522427,
+              "key_swap_both": 0.058138833730481565
+            },
+            "1": {
+              "key_swap_first": 0.04212877817917615,
+              "key_swap_second": 0.023442452133167535,
+              "key_swap_both": 0.06557123002130538
+            }
+          }
+        },
+        "digit_attention_both": 0,
+        "digit_attention_correct": 32,
+        "exact_greedy_both": 0,
+        "exact_greedy_correct": 32,
+        "forced_next_digit_both": 0,
+        "forced_next_digit_correct": 32
+      },
+      "D": {
+        "name_attention": {
+          "0": {
+            "n_notes": 32,
+            "owner_visible": 32,
+            "rival_visible": 0,
+            "contested": 0,
+            "owner_wins": 32,
+            "rival_wins": 0,
+            "ties": 0,
+            "contested_owner_wins": 0,
+            "mean_owner_mass": 0.15072806226089597,
+            "mean_rival_mass": 0.0,
+            "mean_owner_gap_tokens": 28.625,
+            "owner_win_frame_bootstrap95": [
+              1.0,
+              1.0
+            ],
+            "n_nearest_prior_is_owner": 32,
+            "n_nearest_prior_is_rival": 0,
+            "owner_wins_by_frame": {
+              "0": 4,
+              "1": 4,
+              "2": 4,
+              "3": 4,
+              "4": 4,
+              "5": 4,
+              "6": 4,
+              "7": 4
+            }
+          },
+          "1": {
+            "n_notes": 32,
+            "owner_visible": 32,
+            "rival_visible": 32,
+            "contested": 32,
+            "owner_wins": 32,
+            "rival_wins": 0,
+            "ties": 0,
+            "contested_owner_wins": 32,
+            "mean_owner_mass": 0.23996036360040307,
+            "mean_rival_mass": 0.0267375536786858,
+            "mean_owner_gap_tokens": 3.625,
+            "owner_win_frame_bootstrap95": [
+              1.0,
+              1.0
+            ],
+            "n_nearest_prior_is_owner": 32,
+            "n_nearest_prior_is_rival": 0,
+            "owner_wins_by_frame": {
+              "0": 4,
+              "1": 4,
+              "2": 4,
+              "3": 4,
+              "4": 4,
+              "5": 4,
+              "6": 4,
+              "7": 4
+            }
+          }
+        },
+        "fixed_query_keys": {
+          "key_swap_first": 0.299885906977579,
+          "key_swap_second": 0.5010124738328159,
+          "key_swap_both": 0.8008983819745481,
+          "donorward_queries": 64,
+          "donor_preferred_before": 30,
+          "donor_preferred_after": 32,
+          "mean_total_shift_frame_bootstrap95": [
+            0.6656534452922642,
+            0.9313973323442042
+          ],
+          "by_requested_slot": {
+            "0": {
+              "key_swap_first": 0.32568827271461487,
+              "key_swap_second": 0.5351455947384238,
+              "key_swap_both": 0.8608338674530387
+            },
+            "1": {
+              "key_swap_first": 0.2740835412405431,
+              "key_swap_second": 0.46687935292720795,
+              "key_swap_both": 0.7409628964960575
+            }
+          }
+        },
+        "digit_attention_both": 2,
+        "digit_attention_correct": 34,
+        "exact_greedy_both": 4,
+        "exact_greedy_correct": 36,
+        "forced_next_digit_both": 4,
+        "forced_next_digit_correct": 36
+      }
+    },
+    "bg": {
+      "A": {
+        "name_attention": {
+          "0": {
+            "n_notes": 32,
+            "owner_visible": 32,
+            "rival_visible": 0,
+            "contested": 0,
+            "owner_wins": 32,
+            "rival_wins": 0,
+            "ties": 0,
+            "contested_owner_wins": 0,
+            "mean_owner_mass": 0.21756562776863575,
+            "mean_rival_mass": 0.0,
+            "mean_owner_gap_tokens": 3.0,
+            "owner_win_frame_bootstrap95": [
+              1.0,
+              1.0
+            ],
+            "n_nearest_prior_is_owner": 32,
+            "n_nearest_prior_is_rival": 0,
+            "owner_wins_by_frame": {
+              "0": 4,
+              "1": 4,
+              "2": 4,
+              "3": 4,
+              "4": 4,
+              "5": 4,
+              "6": 4,
+              "7": 4
+            }
+          },
+          "1": {
+            "n_notes": 32,
+            "owner_visible": 32,
+            "rival_visible": 32,
+            "contested": 32,
+            "owner_wins": 32,
+            "rival_wins": 0,
+            "ties": 0,
+            "contested_owner_wins": 32,
+            "mean_owner_mass": 0.22277065832167864,
+            "mean_rival_mass": 0.04595172835979611,
+            "mean_owner_gap_tokens": 3.0,
+            "owner_win_frame_bootstrap95": [
+              1.0,
+              1.0
+            ],
+            "n_nearest_prior_is_owner": 32,
+            "n_nearest_prior_is_rival": 0,
+            "owner_wins_by_frame": {
+              "0": 4,
+              "1": 4,
+              "2": 4,
+              "3": 4,
+              "4": 4,
+              "5": 4,
+              "6": 4,
+              "7": 4
+            }
+          }
+        },
+        "fixed_query_keys": {
+          "key_swap_first": 0.252630140632391,
+          "key_swap_second": 0.24930274626240134,
+          "key_swap_both": 0.5019328845664859,
+          "donorward_queries": 64,
+          "donor_preferred_before": 13,
+          "donor_preferred_after": 35,
+          "mean_total_shift_frame_bootstrap95": [
+            0.47250550691969695,
+            0.5376339534064755
+          ],
+          "by_requested_slot": {
+            "0": {
+              "key_swap_first": 0.3056775974109769,
+              "key_swap_second": 0.2899867109954357,
+              "key_swap_both": 0.5956643037497997
+            },
+            "1": {
+              "key_swap_first": 0.19958268385380507,
+              "key_swap_second": 0.20861878152936697,
+              "key_swap_both": 0.40820146538317204
+            }
+          }
+        },
+        "digit_attention_both": 19,
+        "digit_attention_correct": 51,
+        "exact_greedy_both": 11,
+        "exact_greedy_correct": 43,
+        "forced_next_digit_both": 11,
+        "forced_next_digit_correct": 43
+      },
+      "B": {
+        "name_attention": {
+          "0": {
+            "n_notes": 32,
+            "owner_visible": 0,
+            "rival_visible": 0,
+            "contested": 0,
+            "owner_wins": 0,
+            "rival_wins": 0,
+            "ties": 32,
+            "contested_owner_wins": 0,
+            "mean_owner_mass": 0.0,
+            "mean_rival_mass": 0.0,
+            "mean_owner_gap_tokens": null,
+            "owner_win_frame_bootstrap95": [
+              0.0,
+              0.0
+            ],
+            "n_nearest_prior_is_owner": 0,
+            "n_nearest_prior_is_rival": 0,
+            "owner_wins_by_frame": {
+              "0": 0,
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0
+            }
+          },
+          "1": {
+            "n_notes": 32,
+            "owner_visible": 0,
+            "rival_visible": 32,
+            "contested": 0,
+            "owner_wins": 0,
+            "rival_wins": 32,
+            "ties": 0,
+            "contested_owner_wins": 0,
+            "mean_owner_mass": 0.0,
+            "mean_rival_mass": 0.11079764156602323,
+            "mean_owner_gap_tokens": null,
+            "owner_win_frame_bootstrap95": [
+              0.0,
+              0.0
+            ],
+            "n_nearest_prior_is_owner": 0,
+            "n_nearest_prior_is_rival": 32,
+            "owner_wins_by_frame": {
+              "0": 0,
+              "1": 0,
+              "2": 0,
+              "3": 0,
+              "4": 0,
+              "5": 0,
+              "6": 0,
+              "7": 0
+            }
+          }
+        },
+        "fixed_query_keys": {
+          "key_swap_first": 0.0,
+          "key_swap_second": -0.15836715372279286,
+          "key_swap_both": -0.15836715372279286,
+          "donorward_queries": 6,
+          "donor_preferred_before": 29,
+          "donor_preferred_after": 22,
+          "mean_total_shift_frame_bootstrap95": [
+            -0.19771374575793743,
+            -0.12222589878365397
+          ],
+          "by_requested_slot": {
+            "0": {
+              "key_swap_first": 0.0,
+              "key_swap_second": -0.18080253107473254,
+              "key_swap_both": -0.18080253107473254
+            },
+            "1": {
+              "key_swap_first": 0.0,
+              "key_swap_second": -0.13593177637085319,
+              "key_swap_both": -0.13593177637085319
+            }
+          }
+        },
+        "digit_attention_both": 3,
+        "digit_attention_correct": 35,
+        "exact_greedy_both": 5,
+        "exact_greedy_correct": 29,
+        "forced_next_digit_both": 5,
+        "forced_next_digit_correct": 37
+      },
+      "C": {
+        "name_attention": {
+          "0": {
+            "n_notes": 32,
+            "owner_visible": 32,
+            "rival_visible": 32,
+            "contested": 32,
+            "owner_wins": 24,
+            "rival_wins": 8,
+            "ties": 0,
+            "contested_owner_wins": 24,
+            "mean_owner_mass": 0.09909774700645357,
+            "mean_rival_mass": 0.07725111104082316,
+            "mean_owner_gap_tokens": 23.375,
+            "owner_win_frame_bootstrap95": [
+              0.375,
+              1.0
+            ],
+            "n_nearest_prior_is_owner": 0,
+            "n_nearest_prior_is_rival": 32,
+            "owner_wins_by_frame": {
+              "0": 4,
+              "1": 0,
+              "2": 4,
+              "3": 0,
+              "4": 4,
+              "5": 4,
+              "6": 4,
+              "7": 4
+            }
+          },
+          "1": {
+            "n_notes": 32,
+            "owner_visible": 32,
+            "rival_visible": 32,
+            "contested": 32,
+            "owner_wins": 13,
+            "rival_wins": 19,
+            "ties": 0,
+            "contested_owner_wins": 13,
+            "mean_owner_mass": 0.03428095098934136,
+            "mean_rival_mass": 0.04144045547582209,
+            "mean_owner_gap_tokens": 21.25,
+            "owner_win_frame_bootstrap95": [
+              0.125,
+              0.71875
+            ],
+            "n_nearest_prior_is_owner": 32,
+            "n_nearest_prior_is_rival": 0,
+            "owner_wins_by_frame": {
+              "0": 0,
+              "1": 4,
+              "2": 0,
+              "3": 4,
+              "4": 0,
+              "5": 0,
+              "6": 2,
+              "7": 3
+            }
+          }
+        },
+        "fixed_query_keys": {
+          "key_swap_first": 0.010538248345255852,
+          "key_swap_second": -0.004502580028201919,
+          "key_swap_both": 0.006035668222466484,
+          "donorward_queries": 33,
+          "donor_preferred_before": 29,
+          "donor_preferred_after": 30,
+          "mean_total_shift_frame_bootstrap95": [
+            -0.02202931086285389,
+            0.03220766011945669
+          ],
+          "by_requested_slot": {
+            "0": {
+              "key_swap_first": 0.01390320307109505,
+              "key_swap_second": -0.0067344994022278115,
+              "key_swap_both": 0.0071687037125229836
+            },
+            "1": {
+              "key_swap_first": 0.007173293619416654,
+              "key_swap_second": -0.0022706606541760266,
+              "key_swap_both": 0.004902632732409984
+            }
+          }
+        },
+        "digit_attention_both": 3,
+        "digit_attention_correct": 35,
+        "exact_greedy_both": 0,
+        "exact_greedy_correct": 32,
+        "forced_next_digit_both": 0,
+        "forced_next_digit_correct": 32
+      },
+      "D": {
+        "name_attention": {
+          "0": {
+            "n_notes": 32,
+            "owner_visible": 32,
+            "rival_visible": 0,
+            "contested": 0,
+            "owner_wins": 32,
+            "rival_wins": 0,
+            "ties": 0,
+            "contested_owner_wins": 0,
+            "mean_owner_mass": 0.10380295105278492,
+            "mean_rival_mass": 0.0,
+            "mean_owner_gap_tokens": 44.625,
+            "owner_win_frame_bootstrap95": [
+              1.0,
+              1.0
+            ],
+            "n_nearest_prior_is_owner": 32,
+            "n_nearest_prior_is_rival": 0,
+            "owner_wins_by_frame": {
+              "0": 4,
+              "1": 4,
+              "2": 4,
+              "3": 4,
+              "4": 4,
+              "5": 4,
+              "6": 4,
+              "7": 4
+            }
+          },
+          "1": {
+            "n_notes": 32,
+            "owner_visible": 32,
+            "rival_visible": 32,
+            "contested": 32,
+            "owner_wins": 32,
+            "rival_wins": 0,
+            "ties": 0,
+            "contested_owner_wins": 32,
+            "mean_owner_mass": 0.20843233354389668,
+            "mean_rival_mass": 0.021804889431223273,
+            "mean_owner_gap_tokens": 4.75,
+            "owner_win_frame_bootstrap95": [
+              1.0,
+              1.0
+            ],
+            "n_nearest_prior_is_owner": 32,
+            "n_nearest_prior_is_rival": 0,
+            "owner_wins_by_frame": {
+              "0": 4,
+              "1": 4,
+              "2": 4,
+              "3": 4,
+              "4": 4,
+              "5": 4,
+              "6": 4,
+              "7": 4
+            }
+          }
+        },
+        "fixed_query_keys": {
+          "key_swap_first": 0.11814487923402339,
+          "key_swap_second": 0.2662929797079414,
+          "key_swap_both": 0.3844378574285656,
+          "donorward_queries": 64,
+          "donor_preferred_before": 25,
+          "donor_preferred_after": 32,
+          "mean_total_shift_frame_bootstrap95": [
+            0.3283676051942166,
+            0.45222154463408515
+          ],
+          "by_requested_slot": {
+            "0": {
+              "key_swap_first": 0.12855271203443408,
+              "key_swap_second": 0.27878737868741155,
+              "key_swap_both": 0.40734008979052305
+            },
+            "1": {
+              "key_swap_first": 0.1077370464336127,
+              "key_swap_second": 0.2537985807284713,
+              "key_swap_both": 0.3615356250666082
+            }
+          }
+        },
+        "digit_attention_both": 7,
+        "digit_attention_correct": 39,
+        "exact_greedy_both": 2,
+        "exact_greedy_correct": 34,
+        "forced_next_digit_both": 2,
+        "forced_next_digit_correct": 34
+      }
+    }
+  },
+  "preregistered_C_verdict": {
+    "en": "mixed",
+    "bg": "attachment over nearest-preceding"
+  },
+  "paired_A_Baseline_vs_D_gap": {
+    "en": {
+      "n": 32,
+      "mean_paired_mass_delta": -0.0740821803919971,
+      "mean_paired_token_gap_delta": 25.375,
+      "n_mass_dropped": 32,
+      "bootstrap95": [
+        -0.09278061019722372,
+        -0.057225140021182605
+      ],
+      "corr_of_paired_changes": 0.08020833412890206
+    },
+    "bg": {
+      "n": 32,
+      "mean_paired_mass_delta": -0.11376267671585083,
+      "mean_paired_token_gap_delta": 41.625,
+      "n_mass_dropped": 32,
+      "bootstrap95": [
+        -0.1347612198558636,
+        -0.09428505995310843
+      ],
+      "corr_of_paired_changes": 0.25564221186194314
+    }
+  }
+}

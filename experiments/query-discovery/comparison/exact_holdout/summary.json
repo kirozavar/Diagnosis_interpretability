@@ -1,0 +1,385 @@
+{
+  "max_onnx_error": 1.71661376953125e-05,
+  "results": {
+    "bg_A": {
+      "n_notes": 16,
+      "clean_switch_contrast": 0.7159781455993652,
+      "clean_both_margin_positive": 6,
+      "L11H2_suffix": {
+        "swap_toward_donor": 0.6127259135246277,
+        "normalized_aggregate": 0.8557885702107538,
+        "per_prompt_conditional_margin_flips": 10,
+        "paired_directions_positive": 16
+      },
+      "L12H1_suffix": {
+        "swap_toward_donor": 0.1250227689743042,
+        "normalized_aggregate": 0.17461813568296022,
+        "per_prompt_conditional_margin_flips": 4,
+        "paired_directions_positive": 16
+      },
+      "L10H3_note_null": {
+        "swap_toward_donor": 0.0,
+        "normalized_aggregate": 0.0,
+        "per_prompt_conditional_margin_flips": 0,
+        "paired_directions_positive": 0
+      },
+      "L11H2_answer": {
+        "swap_toward_donor": 0.588663637638092,
+        "normalized_aggregate": 0.8221810138426856,
+        "per_prompt_conditional_margin_flips": 10,
+        "paired_directions_positive": 16
+      },
+      "top_edge_1_L10H3_to_L11H2.q_at_answer_space": {
+        "swap_toward_donor": 0.2969415783882141,
+        "normalized_aggregate": 0.41473553377755135,
+        "per_prompt_conditional_margin_flips": 5,
+        "paired_directions_positive": 16
+      },
+      "top_edge_2_L3MLP_to_L5H1.q_at_query_name": {
+        "swap_toward_donor": 0.12688064575195312,
+        "normalized_aggregate": 0.17721301485499646,
+        "per_prompt_conditional_margin_flips": 0,
+        "paired_directions_positive": 16
+      },
+      "early_edge_L7MLP_to_L9H2.v_at_query_name": {
+        "swap_toward_donor": 0.14150303602218628,
+        "normalized_aggregate": 0.19763597100262068,
+        "per_prompt_conditional_margin_flips": 4,
+        "paired_directions_positive": 16
+      },
+      "novel_head_L9H2_answer_space": {
+        "swap_toward_donor": 0.19668084383010864,
+        "normalized_aggregate": 0.2747023006763169,
+        "per_prompt_conditional_margin_flips": 5,
+        "paired_directions_positive": 16
+      },
+      "novel_head_L5H1_query_name": {
+        "swap_toward_donor": 0.11796581745147705,
+        "normalized_aggregate": 0.16476175729180195,
+        "per_prompt_conditional_margin_flips": 3,
+        "paired_directions_positive": 16
+      },
+      "L11H2_plus_novel_head_L9H2_answer_space": {
+        "swap_toward_donor": 0.6773817539215088,
+        "normalized_aggregate": 0.9460927796259112,
+        "per_prompt_conditional_margin_flips": 10,
+        "paired_directions_positive": 16
+      }
+    },
+    "bg_C": {
+      "n_notes": 16,
+      "clean_switch_contrast": 0.6580619812011719,
+      "clean_both_margin_positive": 0,
+      "L11H2_suffix": {
+        "swap_toward_donor": 0.46584784984588623,
+        "normalized_aggregate": 0.7079087732671717,
+        "per_prompt_conditional_margin_flips": 0,
+        "paired_directions_positive": 16
+      },
+      "L12H1_suffix": {
+        "swap_toward_donor": 0.1595749855041504,
+        "normalized_aggregate": 0.24249233364443182,
+        "per_prompt_conditional_margin_flips": 0,
+        "paired_directions_positive": 16
+      },
+      "L10H3_note_null": {
+        "swap_toward_donor": 0.0,
+        "normalized_aggregate": 0.0,
+        "per_prompt_conditional_margin_flips": 0,
+        "paired_directions_positive": 0
+      },
+      "L11H2_answer": {
+        "swap_toward_donor": 0.461995005607605,
+        "normalized_aggregate": 0.7020539383909059,
+        "per_prompt_conditional_margin_flips": 0,
+        "paired_directions_positive": 16
+      },
+      "top_edge_1_L10H3_to_L11H2.q_at_answer_space": {
+        "swap_toward_donor": 0.005807816982269287,
+        "normalized_aggregate": 0.008825638234970175,
+        "per_prompt_conditional_margin_flips": 0,
+        "paired_directions_positive": 8
+      },
+      "top_edge_2_L3MLP_to_L5H1.q_at_query_name": {
+        "swap_toward_donor": 0.10841631889343262,
+        "normalized_aggregate": 0.1647509231509446,
+        "per_prompt_conditional_margin_flips": 0,
+        "paired_directions_positive": 16
+      },
+      "early_edge_L7MLP_to_L9H2.v_at_query_name": {
+        "swap_toward_donor": 0.23759710788726807,
+        "normalized_aggregate": 0.36105581947399235,
+        "per_prompt_conditional_margin_flips": 0,
+        "paired_directions_positive": 16
+      },
+      "novel_head_L9H2_answer_space": {
+        "swap_toward_donor": 0.2820500135421753,
+        "normalized_aggregate": 0.42860706377132524,
+        "per_prompt_conditional_margin_flips": 0,
+        "paired_directions_positive": 16
+      },
+      "novel_head_L5H1_query_name": {
+        "swap_toward_donor": 0.18012332916259766,
+        "normalized_aggregate": 0.27371787811509096,
+        "per_prompt_conditional_margin_flips": 0,
+        "paired_directions_positive": 16
+      },
+      "L11H2_plus_novel_head_L9H2_answer_space": {
+        "swap_toward_donor": 0.5744117498397827,
+        "normalized_aggregate": 0.8728839626797753,
+        "per_prompt_conditional_margin_flips": 0,
+        "paired_directions_positive": 16
+      }
+    },
+    "en_A": {
+      "n_notes": 16,
+      "clean_switch_contrast": 0.9895446300506592,
+      "clean_both_margin_positive": 2,
+      "L11H2_suffix": {
+        "swap_toward_donor": 0.8382384777069092,
+        "normalized_aggregate": 0.8470951711030922,
+        "per_prompt_conditional_margin_flips": 4,
+        "paired_directions_positive": 16
+      },
+      "L12H1_suffix": {
+        "swap_toward_donor": 0.20991253852844238,
+        "normalized_aggregate": 0.21213044076414828,
+        "per_prompt_conditional_margin_flips": 0,
+        "paired_directions_positive": 16
+      },
+      "L10H3_note_null": {
+        "swap_toward_donor": 0.0,
+        "normalized_aggregate": 0.0,
+        "per_prompt_conditional_margin_flips": 0,
+        "paired_directions_positive": 0
+      },
+      "L11H2_answer": {
+        "swap_toward_donor": 0.785517692565918,
+        "normalized_aggregate": 0.7938173465967915,
+        "per_prompt_conditional_margin_flips": 4,
+        "paired_directions_positive": 16
+      },
+      "top_edge_1_L10H3_to_L11H2.q_at_answer_space": {
+        "swap_toward_donor": 0.4964142441749573,
+        "normalized_aggregate": 0.5016592775098417,
+        "per_prompt_conditional_margin_flips": 2,
+        "paired_directions_positive": 16
+      },
+      "top_edge_2_L3MLP_to_L5H1.q_at_query_name": {
+        "swap_toward_donor": 0.1041446328163147,
+        "normalized_aggregate": 0.10524500831355436,
+        "per_prompt_conditional_margin_flips": 0,
+        "paired_directions_positive": 16
+      },
+      "early_edge_L7MLP_to_L9H2.v_at_query_name": {
+        "swap_toward_donor": 0.18057316541671753,
+        "normalized_aggregate": 0.18248107253886384,
+        "per_prompt_conditional_margin_flips": 0,
+        "paired_directions_positive": 16
+      },
+      "novel_head_L9H2_answer_space": {
+        "swap_toward_donor": 0.27773505449295044,
+        "normalized_aggregate": 0.2806695585612262,
+        "per_prompt_conditional_margin_flips": 0,
+        "paired_directions_positive": 16
+      },
+      "novel_head_L5H1_query_name": {
+        "swap_toward_donor": 0.11187982559204102,
+        "normalized_aggregate": 0.1130619298962932,
+        "per_prompt_conditional_margin_flips": 0,
+        "paired_directions_positive": 16
+      },
+      "L11H2_plus_novel_head_L9H2_answer_space": {
+        "swap_toward_donor": 0.94541996717453,
+        "normalized_aggregate": 0.9554091230085598,
+        "per_prompt_conditional_margin_flips": 4,
+        "paired_directions_positive": 16
+      }
+    },
+    "en_C": {
+      "n_notes": 16,
+      "clean_switch_contrast": 0.6194111108779907,
+      "clean_both_margin_positive": 0,
+      "L11H2_suffix": {
+        "swap_toward_donor": 0.34397464990615845,
+        "normalized_aggregate": 0.5553252821354593,
+        "per_prompt_conditional_margin_flips": 0,
+        "paired_directions_positive": 14
+      },
+      "L12H1_suffix": {
+        "swap_toward_donor": 0.25211215019226074,
+        "normalized_aggregate": 0.4070190956615256,
+        "per_prompt_conditional_margin_flips": 0,
+        "paired_directions_positive": 16
+      },
+      "L10H3_note_null": {
+        "swap_toward_donor": 0.0,
+        "normalized_aggregate": 0.0,
+        "per_prompt_conditional_margin_flips": 0,
+        "paired_directions_positive": 0
+      },
+      "L11H2_answer": {
+        "swap_toward_donor": 0.3292611837387085,
+        "normalized_aggregate": 0.5315713230781312,
+        "per_prompt_conditional_margin_flips": 0,
+        "paired_directions_positive": 15
+      },
+      "top_edge_1_L10H3_to_L11H2.q_at_answer_space": {
+        "swap_toward_donor": 0.0072245001792907715,
+        "normalized_aggregate": 0.01166349788115736,
+        "per_prompt_conditional_margin_flips": 0,
+        "paired_directions_positive": 9
+      },
+      "top_edge_2_L3MLP_to_L5H1.q_at_query_name": {
+        "swap_toward_donor": 0.1021985411643982,
+        "normalized_aggregate": 0.16499307062725402,
+        "per_prompt_conditional_margin_flips": 0,
+        "paired_directions_positive": 16
+      },
+      "early_edge_L7MLP_to_L9H2.v_at_query_name": {
+        "swap_toward_donor": 0.17982631921768188,
+        "normalized_aggregate": 0.29031820072259473,
+        "per_prompt_conditional_margin_flips": 0,
+        "paired_directions_positive": 16
+      },
+      "novel_head_L9H2_answer_space": {
+        "swap_toward_donor": 0.26022398471832275,
+        "normalized_aggregate": 0.4201151386346066,
+        "per_prompt_conditional_margin_flips": 0,
+        "paired_directions_positive": 16
+      },
+      "novel_head_L5H1_query_name": {
+        "swap_toward_donor": 0.1368376612663269,
+        "normalized_aggregate": 0.22091573570962417,
+        "per_prompt_conditional_margin_flips": 0,
+        "paired_directions_positive": 16
+      },
+      "L11H2_plus_novel_head_L9H2_answer_space": {
+        "swap_toward_donor": 0.4744873046875,
+        "normalized_aggregate": 0.7660296955521722,
+        "per_prompt_conditional_margin_flips": 0,
+        "paired_directions_positive": 16
+      }
+    }
+  },
+  "frames": [
+    4,
+    5,
+    6,
+    7
+  ],
+  "controls": [
+    {
+      "name": "L11H2_suffix",
+      "patch": [
+        [
+          11,
+          2,
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "name": "L12H1_suffix",
+      "patch": [
+        [
+          12,
+          1,
+          "suffix"
+        ]
+      ]
+    },
+    {
+      "name": "L10H3_note_null",
+      "patch": [
+        [
+          10,
+          3,
+          "note"
+        ]
+      ]
+    },
+    {
+      "name": "L11H2_answer",
+      "patch": [
+        [
+          11,
+          2,
+          "answer"
+        ]
+      ]
+    },
+    {
+      "name": "top_edge_1_L10H3_to_L11H2.q_at_answer_space",
+      "edges": [
+        [
+          "L10H3",
+          "L11H2.q",
+          "answer_space"
+        ]
+      ],
+      "screen_signed_estimate": 0.22271503508090973
+    },
+    {
+      "name": "top_edge_2_L3MLP_to_L5H1.q_at_query_name",
+      "edges": [
+        [
+          "L3MLP",
+          "L5H1.q",
+          "query_name"
+        ]
+      ],
+      "screen_signed_estimate": 0.15108457207679749
+    },
+    {
+      "name": "early_edge_L7MLP_to_L9H2.v_at_query_name",
+      "edges": [
+        [
+          "L7MLP",
+          "L9H2.v",
+          "query_name"
+        ]
+      ],
+      "screen_signed_estimate": 0.1257455199956894
+    },
+    {
+      "name": "novel_head_L9H2_answer_space",
+      "patch": [
+        [
+          9,
+          2,
+          "answer_space"
+        ]
+      ],
+      "screen_condition": "A",
+      "screen_signed_estimate": 0.37736276257783175
+    },
+    {
+      "name": "novel_head_L5H1_query_name",
+      "patch": [
+        [
+          5,
+          1,
+          "query_name"
+        ]
+      ],
+      "screen_condition": "C",
+      "screen_signed_estimate": 0.07169871858786792
+    },
+    {
+      "name": "L11H2_plus_novel_head_L9H2_answer_space",
+      "patch": [
+        [
+          11,
+          2,
+          "answer"
+        ],
+        [
+          9,
+          2,
+          "answer_space"
+        ]
+      ]
+    }
+  ]
+}

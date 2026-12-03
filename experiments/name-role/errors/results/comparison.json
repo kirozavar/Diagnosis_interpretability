@@ -1,0 +1,1123 @@
+{
+  "method": "Frozen outcomes. One focal query per note, split by language. No causal inference or model fitted; frames repeat across languages; do not pool as 32 independent observations.",
+  "languages": {
+    "en": {
+      "outcomes_by_stratum": {
+        "frame": {
+          "0": {
+            "correct": 4,
+            "n": 4
+          },
+          "1": {
+            "correct": 0,
+            "n": 4
+          },
+          "2": {
+            "correct": 4,
+            "n": 4
+          },
+          "3": {
+            "correct": 2,
+            "n": 4
+          }
+        },
+        "digit_order": {
+          "0": {
+            "correct": 5,
+            "n": 8
+          },
+          "1": {
+            "correct": 5,
+            "n": 8
+          }
+        },
+        "name_order": {
+          "0": {
+            "correct": 4,
+            "n": 8
+          },
+          "1": {
+            "correct": 6,
+            "n": 8
+          }
+        },
+        "name_order_digit_order": {
+          "0:0": {
+            "correct": 2,
+            "n": 4
+          },
+          "1:0": {
+            "correct": 3,
+            "n": 4
+          },
+          "0:1": {
+            "correct": 2,
+            "n": 4
+          },
+          "1:1": {
+            "correct": 3,
+            "n": 4
+          }
+        }
+      },
+      "metrics": {
+        "fixed_q_h3_shift": {
+          "n": 16,
+          "correct": 10,
+          "correct_mean": 0.15107460021972657,
+          "wrong_mean": 0.08657773335774739,
+          "raw_delta": 0.06449686686197918,
+          "auc": 0.6833333333333333,
+          "within_frame": {
+            "strata_count": 4,
+            "mixed_strata": 1,
+            "informative_notes": 4,
+            "equal_stratum_delta": 0.025722503662109375,
+            "within_stratum_auc": 1.0,
+            "permutation_n": 6,
+            "permutation_two_sided": 0.3333333333333333,
+            "frame_deltas": {
+              "0": null,
+              "1": null,
+              "2": null,
+              "3": 0.025722503662109375
+            },
+            "drop_one_frame_delta": {
+              "0": 0.025722503662109375,
+              "1": 0.025722503662109375,
+              "2": 0.025722503662109375,
+              "3": null
+            }
+          },
+          "within_frame_digit_order": {
+            "strata_count": 8,
+            "mixed_strata": 2,
+            "informative_notes": 4,
+            "equal_stratum_delta": 0.025722503662109375,
+            "within_stratum_auc": 1.0,
+            "permutation_n": 4,
+            "permutation_two_sided": 0.5
+          },
+          "within_frame_name_order": {
+            "strata_count": 8,
+            "mixed_strata": 0,
+            "informative_notes": 0,
+            "equal_stratum_delta": null,
+            "within_stratum_auc": null
+          }
+        },
+        "name_swap_key_shift": {
+          "n": 16,
+          "correct": 10,
+          "correct_mean": 0.3133441925048828,
+          "wrong_mean": 0.15218544006347656,
+          "raw_delta": 0.16115875244140626,
+          "auc": 0.6666666666666666,
+          "within_frame": {
+            "strata_count": 4,
+            "mixed_strata": 1,
+            "informative_notes": 4,
+            "equal_stratum_delta": -0.012560367584228516,
+            "within_stratum_auc": 0.0,
+            "frame_deltas": {
+              "0": null,
+              "1": null,
+              "2": null,
+              "3": -0.012560367584228516
+            },
+            "drop_one_frame_delta": {
+              "0": -0.012560367584228516,
+              "1": -0.012560367584228516,
+              "2": -0.012560367584228516,
+              "3": null
+            }
+          },
+          "within_frame_digit_order": {
+            "strata_count": 8,
+            "mixed_strata": 2,
+            "informative_notes": 4,
+            "equal_stratum_delta": -0.012560367584228516,
+            "within_stratum_auc": 0.0
+          },
+          "within_frame_name_order": {
+            "strata_count": 8,
+            "mixed_strata": 0,
+            "informative_notes": 0,
+            "equal_stratum_delta": null,
+            "within_stratum_auc": null
+          }
+        },
+        "native_key_margin": {
+          "n": 16,
+          "correct": 10,
+          "correct_mean": 1.1323010444641113,
+          "wrong_mean": -0.31887324651082355,
+          "raw_delta": 1.4511742909749348,
+          "auc": 0.9666666666666667,
+          "within_frame": {
+            "strata_count": 4,
+            "mixed_strata": 1,
+            "informative_notes": 4,
+            "equal_stratum_delta": 0.9080796241760254,
+            "within_stratum_auc": 1.0,
+            "frame_deltas": {
+              "0": null,
+              "1": null,
+              "2": null,
+              "3": 0.9080796241760254
+            },
+            "drop_one_frame_delta": {
+              "0": 0.9080796241760254,
+              "1": 0.9080796241760254,
+              "2": 0.9080796241760254,
+              "3": null
+            }
+          },
+          "within_frame_digit_order": {
+            "strata_count": 8,
+            "mixed_strata": 2,
+            "informative_notes": 4,
+            "equal_stratum_delta": 0.9080796241760254,
+            "within_stratum_auc": 1.0
+          },
+          "within_frame_name_order": {
+            "strata_count": 8,
+            "mixed_strata": 0,
+            "informative_notes": 0,
+            "equal_stratum_delta": null,
+            "within_stratum_auc": null
+          }
+        },
+        "restricted_digit_margin": {
+          "n": 16,
+          "correct": 10,
+          "correct_mean": 0.863261604309082,
+          "wrong_mean": -0.3094520568847656,
+          "raw_delta": 1.1727136611938476,
+          "auc": 1.0,
+          "within_frame": {
+            "strata_count": 4,
+            "mixed_strata": 1,
+            "informative_notes": 4,
+            "equal_stratum_delta": 1.0967130661010742,
+            "within_stratum_auc": 1.0,
+            "frame_deltas": {
+              "0": null,
+              "1": null,
+              "2": null,
+              "3": 1.0967130661010742
+            },
+            "drop_one_frame_delta": {
+              "0": 1.0967130661010742,
+              "1": 1.0967130661010742,
+              "2": 1.0967130661010742,
+              "3": null
+            }
+          },
+          "within_frame_digit_order": {
+            "strata_count": 8,
+            "mixed_strata": 2,
+            "informative_notes": 4,
+            "equal_stratum_delta": 1.0967130661010742,
+            "within_stratum_auc": 1.0
+          },
+          "within_frame_name_order": {
+            "strata_count": 8,
+            "mixed_strata": 0,
+            "informative_notes": 0,
+            "equal_stratum_delta": null,
+            "within_stratum_auc": null
+          }
+        },
+        "first_key_h3_shift": {
+          "n": 16,
+          "correct": 10,
+          "correct_mean": -0.08964128494262695,
+          "wrong_mean": -0.15872685114542642,
+          "raw_delta": 0.06908556620279947,
+          "auc": 0.6833333333333333,
+          "within_frame": {
+            "strata_count": 4,
+            "mixed_strata": 1,
+            "informative_notes": 4,
+            "equal_stratum_delta": 0.06230974197387695,
+            "within_stratum_auc": 1.0,
+            "frame_deltas": {
+              "0": null,
+              "1": null,
+              "2": null,
+              "3": 0.06230974197387695
+            },
+            "drop_one_frame_delta": {
+              "0": 0.06230974197387695,
+              "1": 0.06230974197387695,
+              "2": 0.06230974197387695,
+              "3": null
+            }
+          },
+          "within_frame_digit_order": {
+            "strata_count": 8,
+            "mixed_strata": 2,
+            "informative_notes": 4,
+            "equal_stratum_delta": 0.06230974197387695,
+            "within_stratum_auc": 1.0
+          },
+          "within_frame_name_order": {
+            "strata_count": 8,
+            "mixed_strata": 0,
+            "informative_notes": 0,
+            "equal_stratum_delta": null,
+            "within_stratum_auc": null
+          }
+        },
+        "second_key_h3_shift": {
+          "n": 16,
+          "correct": 10,
+          "correct_mean": 0.06143331527709961,
+          "wrong_mean": -0.07214911778767903,
+          "raw_delta": 0.13358243306477863,
+          "auc": 0.7333333333333333,
+          "within_frame": {
+            "strata_count": 4,
+            "mixed_strata": 1,
+            "informative_notes": 4,
+            "equal_stratum_delta": 0.08803224563598633,
+            "within_stratum_auc": 1.0,
+            "frame_deltas": {
+              "0": null,
+              "1": null,
+              "2": null,
+              "3": 0.08803224563598633
+            },
+            "drop_one_frame_delta": {
+              "0": 0.08803224563598633,
+              "1": 0.08803224563598633,
+              "2": 0.08803224563598633,
+              "3": null
+            }
+          },
+          "within_frame_digit_order": {
+            "strata_count": 8,
+            "mixed_strata": 2,
+            "informative_notes": 4,
+            "equal_stratum_delta": 0.08803224563598633,
+            "within_stratum_auc": 1.0
+          },
+          "within_frame_name_order": {
+            "strata_count": 8,
+            "mixed_strata": 0,
+            "informative_notes": 0,
+            "equal_stratum_delta": null,
+            "within_stratum_auc": null
+          }
+        },
+        "owner_mass": {
+          "n": 16,
+          "correct": 10,
+          "correct_mean": 0.039631085097789766,
+          "wrong_mean": 0.03819795480618874,
+          "raw_delta": 0.0014331302916010258,
+          "auc": 0.5666666666666667,
+          "within_frame": {
+            "strata_count": 4,
+            "mixed_strata": 1,
+            "informative_notes": 4,
+            "equal_stratum_delta": 0.010557247325778008,
+            "within_stratum_auc": 1.0,
+            "frame_deltas": {
+              "0": null,
+              "1": null,
+              "2": null,
+              "3": 0.010557247325778008
+            },
+            "drop_one_frame_delta": {
+              "0": 0.010557247325778008,
+              "1": 0.010557247325778008,
+              "2": 0.010557247325778008,
+              "3": null
+            }
+          },
+          "within_frame_digit_order": {
+            "strata_count": 8,
+            "mixed_strata": 2,
+            "informative_notes": 4,
+            "equal_stratum_delta": 0.010557247325778008,
+            "within_stratum_auc": 1.0
+          },
+          "within_frame_name_order": {
+            "strata_count": 8,
+            "mixed_strata": 0,
+            "informative_notes": 0,
+            "equal_stratum_delta": null,
+            "within_stratum_auc": null
+          }
+        },
+        "rival_mass": {
+          "n": 16,
+          "correct": 10,
+          "correct_mean": 0.024914424866437912,
+          "wrong_mean": 0.0405667300025622,
+          "raw_delta": -0.01565230513612429,
+          "auc": 0.03333333333333333,
+          "within_frame": {
+            "strata_count": 4,
+            "mixed_strata": 1,
+            "informative_notes": 4,
+            "equal_stratum_delta": -0.004046231508255005,
+            "within_stratum_auc": 0.0,
+            "frame_deltas": {
+              "0": null,
+              "1": null,
+              "2": null,
+              "3": -0.004046231508255005
+            },
+            "drop_one_frame_delta": {
+              "0": -0.004046231508255005,
+              "1": -0.004046231508255005,
+              "2": -0.004046231508255005,
+              "3": null
+            }
+          },
+          "within_frame_digit_order": {
+            "strata_count": 8,
+            "mixed_strata": 2,
+            "informative_notes": 4,
+            "equal_stratum_delta": -0.004046231508255005,
+            "within_stratum_auc": 0.0
+          },
+          "within_frame_name_order": {
+            "strata_count": 8,
+            "mixed_strata": 0,
+            "informative_notes": 0,
+            "equal_stratum_delta": null,
+            "within_stratum_auc": null
+          }
+        },
+        "owner_minus_rival_mass": {
+          "n": 16,
+          "correct": 10,
+          "correct_mean": 0.014716660231351852,
+          "wrong_mean": -0.0023687751963734627,
+          "raw_delta": 0.017085435427725316,
+          "auc": 0.8,
+          "within_frame": {
+            "strata_count": 4,
+            "mixed_strata": 1,
+            "informative_notes": 4,
+            "equal_stratum_delta": 0.014603478834033012,
+            "within_stratum_auc": 1.0,
+            "frame_deltas": {
+              "0": null,
+              "1": null,
+              "2": null,
+              "3": 0.014603478834033012
+            },
+            "drop_one_frame_delta": {
+              "0": 0.014603478834033012,
+              "1": 0.014603478834033012,
+              "2": 0.014603478834033012,
+              "3": null
+            }
+          },
+          "within_frame_digit_order": {
+            "strata_count": 8,
+            "mixed_strata": 2,
+            "informative_notes": 4,
+            "equal_stratum_delta": 0.014603478834033012,
+            "within_stratum_auc": 1.0
+          },
+          "within_frame_name_order": {
+            "strata_count": 8,
+            "mixed_strata": 0,
+            "informative_notes": 0,
+            "equal_stratum_delta": null,
+            "within_stratum_auc": null
+          }
+        },
+        "owner_write_norm": {
+          "n": 16,
+          "correct": 10,
+          "correct_mean": 0.6046825230121613,
+          "wrong_mean": 0.6032341172297796,
+          "raw_delta": 0.001448405782381701,
+          "auc": 0.55,
+          "within_frame": {
+            "strata_count": 4,
+            "mixed_strata": 1,
+            "informative_notes": 4,
+            "equal_stratum_delta": 0.16958855092525482,
+            "within_stratum_auc": 1.0,
+            "frame_deltas": {
+              "0": null,
+              "1": null,
+              "2": null,
+              "3": 0.16958855092525482
+            },
+            "drop_one_frame_delta": {
+              "0": 0.16958855092525482,
+              "1": 0.16958855092525482,
+              "2": 0.16958855092525482,
+              "3": null
+            }
+          },
+          "within_frame_digit_order": {
+            "strata_count": 8,
+            "mixed_strata": 2,
+            "informative_notes": 4,
+            "equal_stratum_delta": 0.16958855092525482,
+            "within_stratum_auc": 1.0
+          },
+          "within_frame_name_order": {
+            "strata_count": 8,
+            "mixed_strata": 0,
+            "informative_notes": 0,
+            "equal_stratum_delta": null,
+            "within_stratum_auc": null
+          }
+        },
+        "rival_write_norm": {
+          "n": 16,
+          "correct": 10,
+          "correct_mean": 0.37629757076501846,
+          "wrong_mean": 0.6051019132137299,
+          "raw_delta": -0.2288043424487114,
+          "auc": 0.016666666666666666,
+          "within_frame": {
+            "strata_count": 4,
+            "mixed_strata": 1,
+            "informative_notes": 4,
+            "equal_stratum_delta": -0.09461462497711182,
+            "within_stratum_auc": 0.0,
+            "frame_deltas": {
+              "0": null,
+              "1": null,
+              "2": null,
+              "3": -0.09461462497711182
+            },
+            "drop_one_frame_delta": {
+              "0": -0.09461462497711182,
+              "1": -0.09461462497711182,
+              "2": -0.09461462497711182,
+              "3": null
+            }
+          },
+          "within_frame_digit_order": {
+            "strata_count": 8,
+            "mixed_strata": 2,
+            "informative_notes": 4,
+            "equal_stratum_delta": -0.09461462497711182,
+            "within_stratum_auc": 0.0
+          },
+          "within_frame_name_order": {
+            "strata_count": 8,
+            "mixed_strata": 0,
+            "informative_notes": 0,
+            "equal_stratum_delta": null,
+            "within_stratum_auc": null
+          }
+        },
+        "owner_rival_write_cos": {
+          "n": 16,
+          "correct": 10,
+          "correct_mean": 0.6578260123729706,
+          "wrong_mean": 0.643588254849116,
+          "raw_delta": 0.014237757523854588,
+          "auc": 0.6666666666666666,
+          "within_frame": {
+            "strata_count": 4,
+            "mixed_strata": 1,
+            "informative_notes": 4,
+            "equal_stratum_delta": 0.01205819845199585,
+            "within_stratum_auc": 1.0,
+            "frame_deltas": {
+              "0": null,
+              "1": null,
+              "2": null,
+              "3": 0.01205819845199585
+            },
+            "drop_one_frame_delta": {
+              "0": 0.01205819845199585,
+              "1": 0.01205819845199585,
+              "2": 0.01205819845199585,
+              "3": null
+            }
+          },
+          "within_frame_digit_order": {
+            "strata_count": 8,
+            "mixed_strata": 2,
+            "informative_notes": 4,
+            "equal_stratum_delta": 0.01205819845199585,
+            "within_stratum_auc": 1.0
+          },
+          "within_frame_name_order": {
+            "strata_count": 8,
+            "mixed_strata": 0,
+            "informative_notes": 0,
+            "equal_stratum_delta": null,
+            "within_stratum_auc": null
+          }
+        }
+      }
+    },
+    "bg": {
+      "outcomes_by_stratum": {
+        "frame": {
+          "0": {
+            "correct": 1,
+            "n": 4
+          },
+          "1": {
+            "correct": 4,
+            "n": 4
+          },
+          "2": {
+            "correct": 4,
+            "n": 4
+          },
+          "3": {
+            "correct": 1,
+            "n": 4
+          }
+        },
+        "digit_order": {
+          "0": {
+            "correct": 6,
+            "n": 8
+          },
+          "1": {
+            "correct": 4,
+            "n": 8
+          }
+        },
+        "name_order": {
+          "0": {
+            "correct": 5,
+            "n": 8
+          },
+          "1": {
+            "correct": 5,
+            "n": 8
+          }
+        },
+        "name_order_digit_order": {
+          "0:0": {
+            "correct": 3,
+            "n": 4
+          },
+          "1:0": {
+            "correct": 3,
+            "n": 4
+          },
+          "0:1": {
+            "correct": 2,
+            "n": 4
+          },
+          "1:1": {
+            "correct": 2,
+            "n": 4
+          }
+        }
+      },
+      "metrics": {
+        "fixed_q_h3_shift": {
+          "n": 16,
+          "correct": 10,
+          "correct_mean": 0.2317136764526367,
+          "wrong_mean": 0.11244487762451172,
+          "raw_delta": 0.119268798828125,
+          "auc": 0.85,
+          "within_frame": {
+            "strata_count": 4,
+            "mixed_strata": 2,
+            "informative_notes": 8,
+            "equal_stratum_delta": 0.05908393859863282,
+            "within_stratum_auc": 0.8333333333333333,
+            "permutation_n": 16,
+            "permutation_two_sided": 0.3125,
+            "frame_deltas": {
+              "0": 0.02545483907063803,
+              "1": null,
+              "2": null,
+              "3": 0.09271303812662761
+            },
+            "drop_one_frame_delta": {
+              "0": 0.09271303812662761,
+              "1": 0.05908393859863282,
+              "2": 0.05908393859863282,
+              "3": 0.02545483907063803
+            }
+          },
+          "within_frame_digit_order": {
+            "strata_count": 8,
+            "mixed_strata": 2,
+            "informative_notes": 4,
+            "equal_stratum_delta": 0.08006429672241211,
+            "within_stratum_auc": 1.0,
+            "permutation_n": 4,
+            "permutation_two_sided": 0.5
+          },
+          "within_frame_name_order": {
+            "strata_count": 8,
+            "mixed_strata": 2,
+            "informative_notes": 4,
+            "equal_stratum_delta": 6.866455078125e-05,
+            "within_stratum_auc": 0.5,
+            "permutation_n": 4,
+            "permutation_two_sided": 1.0
+          }
+        },
+        "name_swap_key_shift": {
+          "n": 16,
+          "correct": 10,
+          "correct_mean": 0.4242832183837891,
+          "wrong_mean": 0.18299070994059244,
+          "raw_delta": 0.24129250844319663,
+          "auc": 0.8,
+          "within_frame": {
+            "strata_count": 4,
+            "mixed_strata": 2,
+            "informative_notes": 8,
+            "equal_stratum_delta": 0.10210975011189777,
+            "within_stratum_auc": 0.5,
+            "frame_deltas": {
+              "0": -0.012599627176920591,
+              "1": null,
+              "2": null,
+              "3": 0.21681912740071613
+            },
+            "drop_one_frame_delta": {
+              "0": 0.21681912740071613,
+              "1": 0.10210975011189777,
+              "2": 0.10210975011189777,
+              "3": -0.012599627176920591
+            }
+          },
+          "within_frame_digit_order": {
+            "strata_count": 8,
+            "mixed_strata": 2,
+            "informative_notes": 4,
+            "equal_stratum_delta": 0.16831350326538086,
+            "within_stratum_auc": 0.5
+          },
+          "within_frame_name_order": {
+            "strata_count": 8,
+            "mixed_strata": 2,
+            "informative_notes": 4,
+            "equal_stratum_delta": -0.05275583267211914,
+            "within_stratum_auc": 0.0
+          }
+        },
+        "native_key_margin": {
+          "n": 16,
+          "correct": 10,
+          "correct_mean": 0.8855484962463379,
+          "wrong_mean": -0.6153610547383627,
+          "raw_delta": 1.5009095509847006,
+          "auc": 1.0,
+          "within_frame": {
+            "strata_count": 4,
+            "mixed_strata": 2,
+            "informative_notes": 8,
+            "equal_stratum_delta": 0.8865874608357748,
+            "within_stratum_auc": 1.0,
+            "frame_deltas": {
+              "0": 0.8613637288411459,
+              "1": null,
+              "2": null,
+              "3": 0.9118111928304037
+            },
+            "drop_one_frame_delta": {
+              "0": 0.9118111928304037,
+              "1": 0.8865874608357748,
+              "2": 0.8865874608357748,
+              "3": 0.8613637288411459
+            }
+          },
+          "within_frame_digit_order": {
+            "strata_count": 8,
+            "mixed_strata": 2,
+            "informative_notes": 4,
+            "equal_stratum_delta": 0.7873640060424805,
+            "within_stratum_auc": 1.0
+          },
+          "within_frame_name_order": {
+            "strata_count": 8,
+            "mixed_strata": 2,
+            "informative_notes": 4,
+            "equal_stratum_delta": 0.573333740234375,
+            "within_stratum_auc": 1.0
+          }
+        },
+        "restricted_digit_margin": {
+          "n": 16,
+          "correct": 10,
+          "correct_mean": 0.7963945388793945,
+          "wrong_mean": -0.7512219746907552,
+          "raw_delta": 1.5476165135701496,
+          "auc": 1.0,
+          "within_frame": {
+            "strata_count": 4,
+            "mixed_strata": 2,
+            "informative_notes": 8,
+            "equal_stratum_delta": 0.9577506383260093,
+            "within_stratum_auc": 1.0,
+            "frame_deltas": {
+              "0": 0.9084294637044271,
+              "1": null,
+              "2": null,
+              "3": 1.0070718129475913
+            },
+            "drop_one_frame_delta": {
+              "0": 1.0070718129475913,
+              "1": 0.9577506383260093,
+              "2": 0.9577506383260093,
+              "3": 0.9084294637044271
+            }
+          },
+          "within_frame_digit_order": {
+            "strata_count": 8,
+            "mixed_strata": 2,
+            "informative_notes": 4,
+            "equal_stratum_delta": 0.5206670761108398,
+            "within_stratum_auc": 1.0
+          },
+          "within_frame_name_order": {
+            "strata_count": 8,
+            "mixed_strata": 2,
+            "informative_notes": 4,
+            "equal_stratum_delta": 0.7845964431762695,
+            "within_stratum_auc": 1.0
+          }
+        },
+        "first_key_h3_shift": {
+          "n": 16,
+          "correct": 10,
+          "correct_mean": -0.13307065963745118,
+          "wrong_mean": -0.058104356129964195,
+          "raw_delta": -0.07496630350748698,
+          "auc": 0.31666666666666665,
+          "within_frame": {
+            "strata_count": 4,
+            "mixed_strata": 2,
+            "informative_notes": 8,
+            "equal_stratum_delta": -0.05601755777994792,
+            "within_stratum_auc": 0.16666666666666666,
+            "frame_deltas": {
+              "0": -0.03697681427001953,
+              "1": null,
+              "2": null,
+              "3": -0.07505830128987631
+            },
+            "drop_one_frame_delta": {
+              "0": -0.07505830128987631,
+              "1": -0.05601755777994792,
+              "2": -0.05601755777994792,
+              "3": -0.03697681427001953
+            }
+          },
+          "within_frame_digit_order": {
+            "strata_count": 8,
+            "mixed_strata": 2,
+            "informative_notes": 4,
+            "equal_stratum_delta": -0.0829019546508789,
+            "within_stratum_auc": 0.0
+          },
+          "within_frame_name_order": {
+            "strata_count": 8,
+            "mixed_strata": 2,
+            "informative_notes": 4,
+            "equal_stratum_delta": -0.0005869865417480469,
+            "within_stratum_auc": 0.5
+          }
+        },
+        "second_key_h3_shift": {
+          "n": 16,
+          "correct": 10,
+          "correct_mean": 0.09864301681518554,
+          "wrong_mean": 0.054340521494547524,
+          "raw_delta": 0.04430249532063802,
+          "auc": 0.75,
+          "within_frame": {
+            "strata_count": 4,
+            "mixed_strata": 2,
+            "informative_notes": 8,
+            "equal_stratum_delta": 0.003066380818684894,
+            "within_stratum_auc": 0.5,
+            "frame_deltas": {
+              "0": -0.01152197519938151,
+              "1": null,
+              "2": null,
+              "3": 0.017654736836751297
+            },
+            "drop_one_frame_delta": {
+              "0": 0.017654736836751297,
+              "1": 0.003066380818684894,
+              "2": 0.003066380818684894,
+              "3": -0.01152197519938151
+            }
+          },
+          "within_frame_digit_order": {
+            "strata_count": 8,
+            "mixed_strata": 2,
+            "informative_notes": 4,
+            "equal_stratum_delta": -0.002837657928466797,
+            "within_stratum_auc": 0.5
+          },
+          "within_frame_name_order": {
+            "strata_count": 8,
+            "mixed_strata": 2,
+            "informative_notes": 4,
+            "equal_stratum_delta": -0.0005183219909667969,
+            "within_stratum_auc": 0.5
+          }
+        },
+        "owner_mass": {
+          "n": 16,
+          "correct": 10,
+          "correct_mean": 0.07519455291330815,
+          "wrong_mean": 0.06456120622654755,
+          "raw_delta": 0.010633346686760595,
+          "auc": 0.5666666666666667,
+          "within_frame": {
+            "strata_count": 4,
+            "mixed_strata": 2,
+            "informative_notes": 8,
+            "equal_stratum_delta": -0.0011585311343272515,
+            "within_stratum_auc": 0.16666666666666666,
+            "frame_deltas": {
+              "0": 2.2965172926589505e-05,
+              "1": null,
+              "2": null,
+              "3": -0.0023400274415810926
+            },
+            "drop_one_frame_delta": {
+              "0": -0.0023400274415810926,
+              "1": -0.0011585311343272515,
+              "2": -0.0011585311343272515,
+              "3": 2.2965172926589505e-05
+            }
+          },
+          "within_frame_digit_order": {
+            "strata_count": 8,
+            "mixed_strata": 2,
+            "informative_notes": 4,
+            "equal_stratum_delta": -0.004645410925149918,
+            "within_stratum_auc": 0.0
+          },
+          "within_frame_name_order": {
+            "strata_count": 8,
+            "mixed_strata": 2,
+            "informative_notes": 4,
+            "equal_stratum_delta": 0.0026354268193244934,
+            "within_stratum_auc": 0.5
+          }
+        },
+        "rival_mass": {
+          "n": 16,
+          "correct": 10,
+          "correct_mean": 0.04192450772970915,
+          "wrong_mean": 0.03677085290352503,
+          "raw_delta": 0.005153654826184115,
+          "auc": 0.65,
+          "within_frame": {
+            "strata_count": 4,
+            "mixed_strata": 2,
+            "informative_notes": 8,
+            "equal_stratum_delta": 0.00832595614095529,
+            "within_stratum_auc": 1.0,
+            "frame_deltas": {
+              "0": 0.012376615156730015,
+              "1": null,
+              "2": null,
+              "3": 0.004275297125180565
+            },
+            "drop_one_frame_delta": {
+              "0": 0.004275297125180565,
+              "1": 0.00832595614095529,
+              "2": 0.00832595614095529,
+              "3": 0.012376615156730015
+            }
+          },
+          "within_frame_digit_order": {
+            "strata_count": 8,
+            "mixed_strata": 2,
+            "informative_notes": 4,
+            "equal_stratum_delta": 0.012032748199999332,
+            "within_stratum_auc": 1.0
+          },
+          "within_frame_name_order": {
+            "strata_count": 8,
+            "mixed_strata": 2,
+            "informative_notes": 4,
+            "equal_stratum_delta": 0.001425858587026596,
+            "within_stratum_auc": 1.0
+          }
+        },
+        "owner_minus_rival_mass": {
+          "n": 16,
+          "correct": 10,
+          "correct_mean": 0.033270045183598995,
+          "wrong_mean": 0.027790353323022526,
+          "raw_delta": 0.0054796918605764695,
+          "auc": 0.55,
+          "within_frame": {
+            "strata_count": 4,
+            "mixed_strata": 2,
+            "informative_notes": 8,
+            "equal_stratum_delta": -0.009484487275282541,
+            "within_stratum_auc": 0.16666666666666666,
+            "frame_deltas": {
+              "0": -0.012353649983803429,
+              "1": null,
+              "2": null,
+              "3": -0.006615324566761653
+            },
+            "drop_one_frame_delta": {
+              "0": -0.006615324566761653,
+              "1": -0.009484487275282541,
+              "2": -0.009484487275282541,
+              "3": -0.012353649983803429
+            }
+          },
+          "within_frame_digit_order": {
+            "strata_count": 8,
+            "mixed_strata": 2,
+            "informative_notes": 4,
+            "equal_stratum_delta": -0.01667815912514925,
+            "within_stratum_auc": 0.0
+          },
+          "within_frame_name_order": {
+            "strata_count": 8,
+            "mixed_strata": 2,
+            "informative_notes": 4,
+            "equal_stratum_delta": 0.0012095682322978973,
+            "within_stratum_auc": 0.5
+          }
+        },
+        "owner_write_norm": {
+          "n": 16,
+          "correct": 10,
+          "correct_mean": 1.0645703375339508,
+          "wrong_mean": 0.9148565332094828,
+          "raw_delta": 0.14971380432446801,
+          "auc": 0.6166666666666667,
+          "within_frame": {
+            "strata_count": 4,
+            "mixed_strata": 2,
+            "informative_notes": 8,
+            "equal_stratum_delta": 0.011451145013173403,
+            "within_stratum_auc": 0.5,
+            "frame_deltas": {
+              "0": 0.08209307988484693,
+              "1": null,
+              "2": null,
+              "3": -0.059190789858500126
+            },
+            "drop_one_frame_delta": {
+              "0": -0.059190789858500126,
+              "1": 0.011451145013173403,
+              "2": 0.011451145013173403,
+              "3": 0.08209307988484693
+            }
+          },
+          "within_frame_digit_order": {
+            "strata_count": 8,
+            "mixed_strata": 2,
+            "informative_notes": 4,
+            "equal_stratum_delta": -0.028075575828552246,
+            "within_stratum_auc": 0.5
+          },
+          "within_frame_name_order": {
+            "strata_count": 8,
+            "mixed_strata": 2,
+            "informative_notes": 4,
+            "equal_stratum_delta": 0.04057064652442932,
+            "within_stratum_auc": 0.5
+          }
+        },
+        "rival_write_norm": {
+          "n": 16,
+          "correct": 10,
+          "correct_mean": 0.5965415924787522,
+          "wrong_mean": 0.528159980972608,
+          "raw_delta": 0.06838161150614419,
+          "auc": 0.65,
+          "within_frame": {
+            "strata_count": 4,
+            "mixed_strata": 2,
+            "informative_notes": 8,
+            "equal_stratum_delta": 0.1079130421082179,
+            "within_stratum_auc": 1.0,
+            "frame_deltas": {
+              "0": 0.16156789660453796,
+              "1": null,
+              "2": null,
+              "3": 0.05425818761189782
+            },
+            "drop_one_frame_delta": {
+              "0": 0.05425818761189782,
+              "1": 0.1079130421082179,
+              "2": 0.1079130421082179,
+              "3": 0.16156789660453796
+            }
+          },
+          "within_frame_digit_order": {
+            "strata_count": 8,
+            "mixed_strata": 2,
+            "informative_notes": 4,
+            "equal_stratum_delta": 0.15416109561920166,
+            "within_stratum_auc": 1.0
+          },
+          "within_frame_name_order": {
+            "strata_count": 8,
+            "mixed_strata": 2,
+            "informative_notes": 4,
+            "equal_stratum_delta": 0.021919935941696167,
+            "within_stratum_auc": 1.0
+          }
+        },
+        "owner_rival_write_cos": {
+          "n": 16,
+          "correct": 10,
+          "correct_mean": 0.6347776591777802,
+          "wrong_mean": 0.6570015947024027,
+          "raw_delta": -0.02222393552462254,
+          "auc": 0.36666666666666664,
+          "within_frame": {
+            "strata_count": 4,
+            "mixed_strata": 2,
+            "informative_notes": 8,
+            "equal_stratum_delta": 0.040108164151509584,
+            "within_stratum_auc": 0.8333333333333333,
+            "frame_deltas": {
+              "0": 0.02093462149302161,
+              "1": null,
+              "2": null,
+              "3": 0.05928170680999756
+            },
+            "drop_one_frame_delta": {
+              "0": 0.05928170680999756,
+              "1": 0.040108164151509584,
+              "2": 0.040108164151509584,
+              "3": 0.02093462149302161
+            }
+          },
+          "within_frame_digit_order": {
+            "strata_count": 8,
+            "mixed_strata": 2,
+            "informative_notes": 4,
+            "equal_stratum_delta": 0.061817824840545654,
+            "within_stratum_auc": 1.0
+          },
+          "within_frame_name_order": {
+            "strata_count": 8,
+            "mixed_strata": 2,
+            "informative_notes": 4,
+            "equal_stratum_delta": -0.0010469257831573486,
+            "within_stratum_auc": 0.5
+          }
+        }
+      }
+    }
+  }
+}

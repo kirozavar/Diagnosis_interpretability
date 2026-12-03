@@ -1,0 +1,331 @@
+{
+  "n_prompts": 512,
+  "n_notes": 256,
+  "paired_name_swaps_verified": true,
+  "both_same_note_query_swaps_verified": true,
+  "transcription": "Synthetic English and Bulgarian clinical-text templates; not native-vetted.",
+  "groups": [
+    {
+      "lang": "en",
+      "condition": "A",
+      "notes": 32,
+      "prompts": 64,
+      "distinct_frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "focal_owner_precedes": 32,
+      "focal_rival_precedes": 0,
+      "focal_nearest_owner": 32,
+      "focal_nearest_rival": 0,
+      "focal_nearest_unqueried": 0,
+      "focal_first_owner": 32,
+      "focal_first_queried_rival": 0,
+      "focal_unqueried_precedes": 0,
+      "mention_token_lengths": [
+        1
+      ],
+      "input_token_range": [
+        73,
+        79
+      ],
+      "focal_owner_distance": [
+        3,
+        5
+      ],
+      "focal_rival_distance": null,
+      "second_owner_precedes": 32,
+      "median_focal_owner_tokens": 3
+    },
+    {
+      "lang": "en",
+      "condition": "C",
+      "notes": 32,
+      "prompts": 64,
+      "distinct_frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "focal_owner_precedes": 32,
+      "focal_rival_precedes": 32,
+      "focal_nearest_owner": 0,
+      "focal_nearest_rival": 32,
+      "focal_nearest_unqueried": 0,
+      "focal_first_owner": 32,
+      "focal_first_queried_rival": 0,
+      "focal_unqueried_precedes": 0,
+      "mention_token_lengths": [
+        1
+      ],
+      "input_token_range": [
+        84,
+        96
+      ],
+      "focal_owner_distance": [
+        11,
+        20
+      ],
+      "focal_rival_distance": [
+        6,
+        13
+      ],
+      "second_owner_precedes": 32,
+      "median_focal_owner_tokens": 16
+    },
+    {
+      "lang": "en",
+      "condition": "P",
+      "notes": 32,
+      "prompts": 64,
+      "distinct_frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "focal_owner_precedes": 32,
+      "focal_rival_precedes": 32,
+      "focal_nearest_owner": 32,
+      "focal_nearest_rival": 0,
+      "focal_nearest_unqueried": 0,
+      "focal_first_owner": 0,
+      "focal_first_queried_rival": 32,
+      "focal_unqueried_precedes": 0,
+      "mention_token_lengths": [
+        1
+      ],
+      "input_token_range": [
+        84,
+        90
+      ],
+      "focal_owner_distance": [
+        3,
+        8
+      ],
+      "focal_rival_distance": [
+        8,
+        13
+      ],
+      "second_owner_precedes": 32,
+      "median_focal_owner_tokens": 5
+    },
+    {
+      "lang": "en",
+      "condition": "Q",
+      "notes": 32,
+      "prompts": 64,
+      "distinct_frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "focal_owner_precedes": 32,
+      "focal_rival_precedes": 32,
+      "focal_nearest_owner": 0,
+      "focal_nearest_rival": 0,
+      "focal_nearest_unqueried": 32,
+      "focal_first_owner": 0,
+      "focal_first_queried_rival": 32,
+      "focal_unqueried_precedes": 32,
+      "mention_token_lengths": [
+        1
+      ],
+      "input_token_range": [
+        88,
+        101
+      ],
+      "focal_owner_distance": [
+        13,
+        27
+      ],
+      "focal_rival_distance": [
+        18,
+        33
+      ],
+      "second_owner_precedes": 32,
+      "median_focal_owner_tokens": 16
+    },
+    {
+      "lang": "bg",
+      "condition": "A",
+      "notes": 32,
+      "prompts": 64,
+      "distinct_frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "focal_owner_precedes": 32,
+      "focal_rival_precedes": 0,
+      "focal_nearest_owner": 32,
+      "focal_nearest_rival": 0,
+      "focal_nearest_unqueried": 0,
+      "focal_first_owner": 32,
+      "focal_first_queried_rival": 0,
+      "focal_unqueried_precedes": 0,
+      "mention_token_lengths": [
+        3
+      ],
+      "input_token_range": [
+        111,
+        124
+      ],
+      "focal_owner_distance": [
+        3,
+        3
+      ],
+      "focal_rival_distance": null,
+      "second_owner_precedes": 32,
+      "median_focal_owner_tokens": 3
+    },
+    {
+      "lang": "bg",
+      "condition": "C",
+      "notes": 32,
+      "prompts": 64,
+      "distinct_frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "focal_owner_precedes": 32,
+      "focal_rival_precedes": 32,
+      "focal_nearest_owner": 0,
+      "focal_nearest_rival": 32,
+      "focal_nearest_unqueried": 0,
+      "focal_first_owner": 32,
+      "focal_first_queried_rival": 0,
+      "focal_unqueried_precedes": 0,
+      "mention_token_lengths": [
+        3
+      ],
+      "input_token_range": [
+        129,
+        148
+      ],
+      "focal_owner_distance": [
+        18,
+        30
+      ],
+      "focal_rival_distance": [
+        6,
+        16
+      ],
+      "second_owner_precedes": 32,
+      "median_focal_owner_tokens": 23
+    },
+    {
+      "lang": "bg",
+      "condition": "P",
+      "notes": 32,
+      "prompts": 64,
+      "distinct_frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "focal_owner_precedes": 32,
+      "focal_rival_precedes": 32,
+      "focal_nearest_owner": 32,
+      "focal_nearest_rival": 0,
+      "focal_nearest_unqueried": 0,
+      "focal_first_owner": 0,
+      "focal_first_queried_rival": 32,
+      "focal_unqueried_precedes": 0,
+      "mention_token_lengths": [
+        3
+      ],
+      "input_token_range": [
+        129,
+        138
+      ],
+      "focal_owner_distance": [
+        3,
+        10
+      ],
+      "focal_rival_distance": [
+        12,
+        20
+      ],
+      "second_owner_precedes": 32,
+      "median_focal_owner_tokens": 6
+    },
+    {
+      "lang": "bg",
+      "condition": "Q",
+      "notes": 32,
+      "prompts": 64,
+      "distinct_frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "focal_owner_precedes": 32,
+      "focal_rival_precedes": 32,
+      "focal_nearest_owner": 0,
+      "focal_nearest_rival": 0,
+      "focal_nearest_unqueried": 32,
+      "focal_first_owner": 0,
+      "focal_first_queried_rival": 32,
+      "focal_unqueried_precedes": 32,
+      "mention_token_lengths": [
+        3
+      ],
+      "input_token_range": [
+        129,
+        154
+      ],
+      "focal_owner_distance": [
+        18,
+        39
+      ],
+      "focal_rival_distance": [
+        27,
+        51
+      ],
+      "second_owner_precedes": 32,
+      "median_focal_owner_tokens": 25
+    }
+  ]
+}

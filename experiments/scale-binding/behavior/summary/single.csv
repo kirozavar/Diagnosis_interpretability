@@ -1,0 +1,9 @@
+cohort,lang,shot,condition,n_prompts,exact,clear_abstention,valid_duration,malformed,native_space
+single_archive,bg,0,single_explicit,20,19,0,20,0,20
+single_archive,bg,0,single_none,20,0,0,7,13,20
+single_archive,bg,3,single_explicit,20,16,0,18,2,20
+single_archive,bg,3,single_none,20,8,8,3,9,12
+single_archive,en,0,single_explicit,20,20,0,20,0,20
+single_archive,en,0,single_none,20,0,0,10,10,20
+single_archive,en,3,single_explicit,20,18,2,18,0,18
+single_archive,en,3,single_none,20,8,8,4,8,12

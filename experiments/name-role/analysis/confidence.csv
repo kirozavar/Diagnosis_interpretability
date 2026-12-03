@@ -1,0 +1,5 @@
+lang,feature,n_correct,n_wrong,auc,mean_correct,mean_wrong,within_frame_equal_weight_auc,n_mixed_frames,n_informative_cross_label_pairs
+en,absolute native_key_margin,10,6,0.85,1.1323010444641113,0.46313873926798504,1.0,1,4
+en,absolute restricted_digit_margin,10,6,0.8666666666666667,0.863261604309082,0.3380349477132161,1.0,1,4
+bg,absolute native_key_margin,10,6,0.6,0.9015374183654785,0.6153610547383627,0.16666666666666666,2,6
+bg,absolute restricted_digit_margin,10,6,0.5166666666666667,0.7963945388793945,0.7512219746907552,0.16666666666666666,2,6

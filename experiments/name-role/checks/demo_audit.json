@@ -1,0 +1,122 @@
+{
+  "inputs_sha": "ade5819ed8c3a76db4909371ece30619713c8c50e829ab55131fd7b95373c083",
+  "gate_csv_sha": "f92ad2c784fcf851e5aba2eaeac61b9ff4c7aabac5a0ade2027661e4ffe46b92",
+  "demo_text": {
+    "en": [
+      "Note: Nine days of dexpanthenol use had elapsed when it was stopped. Use of calcium carbonate spanned two days.\nMedicine: calcium carbonate\nDuration: 2 days",
+      "Note: The recorded six-week treatment consists of ferrous gluconate; zinc sulfate was used over three days.\nMedicine: ferrous gluconate\nDuration: 6 weeks",
+      "Note: Sodium alginate remains on the treatment list. The onset of nausea was five days before this visit.\nMedicine: sodium alginate\nDuration: NONE"
+    ],
+    "bg": [
+      "Извлечение: До спирането на декспантенол са минали девет дни от началото на употребата му. Използването на калциев карбонат е продължило два дни.\nЛекарство: калциев карбонат\nПродължителност: 2 дни",
+      "Извлечение: Шестседмичното лечение в документа е с железен глюконат; цинков сулфат е използван в течение на три дни.\nЛекарство: железен глюконат\nПродължителност: 6 седмици",
+      "Извлечение: Натриев алгинат фигурира сред текущите лекарства. Гаденето е започнало пет дни преди този преглед.\nЛекарство: натриев алгинат\nПродължителност: NONE"
+    ]
+  },
+  "clause": [
+    {
+      "cohort": "factorial",
+      "lang": "bg",
+      "shot": 0,
+      "queries": 32,
+      "both_exact": 9,
+      "first_duration": 22,
+      "second_duration": 9,
+      "other_duration": 1,
+      "no_valid_amount": 0,
+      "requested_second": 16,
+      "wrong_first_when_requested_second": 6
+    },
+    {
+      "cohort": "factorial",
+      "lang": "bg",
+      "shot": 3,
+      "queries": 32,
+      "both_exact": 1,
+      "first_duration": 31,
+      "second_duration": 1,
+      "other_duration": 0,
+      "no_valid_amount": 0,
+      "requested_second": 16,
+      "wrong_first_when_requested_second": 15
+    },
+    {
+      "cohort": "factorial",
+      "lang": "en",
+      "shot": 0,
+      "queries": 32,
+      "both_exact": 4,
+      "first_duration": 8,
+      "second_duration": 11,
+      "other_duration": 13,
+      "no_valid_amount": 0,
+      "requested_second": 16,
+      "wrong_first_when_requested_second": 0
+    },
+    {
+      "cohort": "factorial",
+      "lang": "en",
+      "shot": 3,
+      "queries": 32,
+      "both_exact": 3,
+      "first_duration": 29,
+      "second_duration": 3,
+      "other_duration": 0,
+      "no_valid_amount": 0,
+      "requested_second": 16,
+      "wrong_first_when_requested_second": 13
+    },
+    {
+      "cohort": "original",
+      "lang": "bg",
+      "shot": 0,
+      "queries": 32,
+      "both_exact": 10,
+      "first_duration": 22,
+      "second_duration": 10,
+      "other_duration": 0,
+      "no_valid_amount": 0,
+      "requested_second": 16,
+      "wrong_first_when_requested_second": 6
+    },
+    {
+      "cohort": "original",
+      "lang": "bg",
+      "shot": 3,
+      "queries": 32,
+      "both_exact": 0,
+      "first_duration": 32,
+      "second_duration": 0,
+      "other_duration": 0,
+      "no_valid_amount": 0,
+      "requested_second": 16,
+      "wrong_first_when_requested_second": 16
+    },
+    {
+      "cohort": "original",
+      "lang": "en",
+      "shot": 0,
+      "queries": 32,
+      "both_exact": 10,
+      "first_duration": 15,
+      "second_duration": 13,
+      "other_duration": 4,
+      "no_valid_amount": 0,
+      "requested_second": 16,
+      "wrong_first_when_requested_second": 2
+    },
+    {
+      "cohort": "original",
+      "lang": "en",
+      "shot": 3,
+      "queries": 32,
+      "both_exact": 1,
+      "first_duration": 31,
+      "second_duration": 1,
+      "other_duration": 0,
+      "no_valid_amount": 0,
+      "requested_second": 16,
+      "wrong_first_when_requested_second": 15
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "eager_vs_sdpa_candidate_margin_max": 0.125,
+  "eager_mixture_max": 0.015176773071289062,
+  "exact_symmetric_product_error_max": 2.9802322387695312e-08,
+  "note": "Descriptive actual attention and value decomposition projected through EAP gradient in eager backend; not ablation nor causal localization."
+}

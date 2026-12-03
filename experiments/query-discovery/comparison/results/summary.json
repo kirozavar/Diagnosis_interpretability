@@ -1,0 +1,90 @@
+{
+  "en_A": {
+    "n_notes": 32,
+    "margin": {
+      "clean_total": 1.0515862107276917,
+      "whole_write_removed_total": 0.5574674010276794,
+      "q_sensitive_clean_keys": 0.811469316482544,
+      "q_sensitive_cut_keys": 0.26524239778518677,
+      "interaction": 0.5462269186973572
+    },
+    "margin_both_wins": {
+      "clean": 9,
+      "delete_l10h3_owner_write": 5,
+      "exact_q0k1": 5
+    },
+    "rank": {
+      "clean_total": 1.8016750738024712,
+      "whole_write_removed_total": 0.601123034954071,
+      "q_sensitive_clean_keys": 1.8016750682145357,
+      "q_sensitive_cut_keys": 0.6011230293661356,
+      "interaction": 1.2005520388484001
+    }
+  },
+  "en_C": {
+    "n_notes": 32,
+    "margin": {
+      "clean_total": 0.3233042359352112,
+      "whole_write_removed_total": 0.053707659244537354,
+      "q_sensitive_clean_keys": 0.1766725778579712,
+      "q_sensitive_cut_keys": -0.11472246050834656,
+      "interaction": 0.29139503836631775
+    },
+    "margin_both_wins": {
+      "clean": 0,
+      "delete_l10h3_owner_write": 0,
+      "exact_q0k1": 0
+    },
+    "rank": {
+      "clean_total": 0.2882930710911751,
+      "whole_write_removed_total": -0.11330531910061836,
+      "q_sensitive_clean_keys": 0.28829305432736874,
+      "q_sensitive_cut_keys": -0.11330532096326351,
+      "interaction": 0.40159837529063225
+    }
+  },
+  "bg_A": {
+    "n_notes": 32,
+    "margin": {
+      "clean_total": 0.8051816821098328,
+      "whole_write_removed_total": 0.3925062417984009,
+      "q_sensitive_clean_keys": 0.6611989736557007,
+      "q_sensitive_cut_keys": 0.2182237207889557,
+      "interaction": 0.442975252866745
+    },
+    "margin_both_wins": {
+      "clean": 16,
+      "delete_l10h3_owner_write": 13,
+      "exact_q0k1": 11
+    },
+    "rank": {
+      "clean_total": 0.9290108978748322,
+      "whole_write_removed_total": 0.3496006689965725,
+      "q_sensitive_clean_keys": 0.9290109258145094,
+      "q_sensitive_cut_keys": 0.3496006727218628,
+      "interaction": 0.5794102530926466
+    }
+  },
+  "bg_C": {
+    "n_notes": 32,
+    "margin": {
+      "clean_total": 0.4285163879394531,
+      "whole_write_removed_total": 0.1854429841041565,
+      "q_sensitive_clean_keys": 0.29889020323753357,
+      "q_sensitive_cut_keys": 0.04956948757171631,
+      "interaction": 0.24932071566581726
+    },
+    "margin_both_wins": {
+      "clean": 0,
+      "delete_l10h3_owner_write": 0,
+      "exact_q0k1": 0
+    },
+    "rank": {
+      "clean_total": 0.2867061123251915,
+      "whole_write_removed_total": 0.058782510459423065,
+      "q_sensitive_clean_keys": 0.2867061151191592,
+      "q_sensitive_cut_keys": 0.058782524429261684,
+      "interaction": 0.22792359068989754
+    }
+  }
+}
